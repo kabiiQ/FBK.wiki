@@ -12,7 +12,6 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 
 #### ⚙️ Currently supported websites: 
 Twitch
-<br />Mixer
 
 # User Commands
 
@@ -21,8 +20,8 @@ Twitch
 | Command | Description | Usage Example
 | ---     | ---         | ---
 | twitch | Display current information on a Twitch livestream. | `twitch kabiiTV`
-| track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be `Twitch`. If the target is not `Twitch` or the `track` cmmand is overloaded, you can specify the target. | `track kabiiTV` <br /> `track twitch kabiiTV` <br /> `track mixer kabiiTV` <br /> `track https://twitch.tv/kabiitv`
-| untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitck kabii` <br /> `untrack mixer kabiiTV` <br /> `untrack https://twitch.tv/kabiiTV`
+| track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be `Twitch`. If the target is not `Twitch` or the `track` cmmand is overloaded, you can specify the target. | `track kabiiTV` <br /> `track twitch kabiiTV` <br /> `track https://twitch.tv/kabiitv`
+| untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitck kabii` <br /> `untrack https://twitch.tv/kabiiTV`
 | follow | "Follow" a tracked livestream. You will be assigned a role that will be mentioned when the stream goes live. <br /> This requires the bot to have the `Manage Roles` permission. <br /> <br /> If the server has a **default** stream, users can use this command without specifying the stream name, and can use the command in any channel. | `follow` (to follow **default** channel) <br /> `follow kabiiTV` <br /> `follow twitch kabiiTV`
 | unfollow | Un-"follow" a tracked livestream if you no longer wish to be mentioned when the stream goes live. Removes the relevant role from you (deleting it if empty). | `unfollow` (to unfollow **default** channel) <br /> `unfollow kabiiTV` <br /> `unfollow twitch kabiiTV`
 
@@ -40,8 +39,8 @@ The `setmention` command can be used if you have an existing role you would like
 
 | Command | Description | Usage Example
 | ---     | ---         | ---
-| setfollow | Set a stream as the **default** channel in this server. Users will be able to "follow" this channel by simply using the `follow` command in any channel. | `setfollow kabiiTV` <br /> `setfollow twitch kabiiTV` <br /> `setfollow mixer kabiiTV` <br /> `setfollow none` 
-| setmention | Set the role to be mentioned when a stream goes live. A new role is automatically created when a user follows a stream, so this command is not required unless you have an existing roile you would like to use for livestream announcements. <br /> **The platform (twitch/mixer) must be specified.** | `setmention twitch kabiiTV role name` <br /> `setmention twitch kabiiTV roleID`
+| setfollow | Set a stream as the **default** channel in this server. Users will be able to "follow" this channel by simply using the `follow` command in any channel. | `setfollow kabiiTV` <br /> `setfollow twitch kabiiTV` <br /> `setfollow none` 
+| setmention | Set the role to be mentioned when a stream goes live. A new role is automatically created when a user follows a stream, so this command is not required unless you have an existing roile you would like to use for livestream announcements. <br /> **The platform (twitch) must be specified.** | `setmention twitch kabiiTV role name` <br /> `setmention twitch kabiiTV roleID`
 
 # Configuration
 
@@ -55,7 +54,8 @@ These settings are all of type `toggle` and allow you adjust the content include
 | ---           | ---         | ---
 | thumbnail | If enabled, the stream announcement will feature a stream thumbnail. | `enabled`
 | summary | If enabled, stream announcements will be changed to a stream summary when the stream ends. <br />If disabled, the announcement will be deleted when the stream ends. | `enabled`
-| viewers | If enabled, the stream summary will include viewer statistics. <br /> **summary** must be enabled. | `enabled`
+| peak | If enabled, the stream summary will include the peak viewer count. <br /> **summary** must be enabled. | `enabled`
+| average | If enabled, the stream summary will include the average viewer count. <br /> **summary** must be enabled. | `enabled`
 | title | If enabled, the stream summary will include stream's ending title. <br /> **summary** must be enabled. | `enabled`
 | game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. | `enabled`
 

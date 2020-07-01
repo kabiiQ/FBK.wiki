@@ -2,7 +2,9 @@
 <br> FBK (Fubuki) </br>
 </h1>
 
-## *Badges will go here on release*
+[![Discord](https://img.shields.io/discord/581785820156002304?label=Discord&logo=discord&logoColor=ffffff&color=7289da&labelColor=6A7EC2)](https://discord.com/invite/ucVhtnh)
+![License](https://img.shields.io/github/license/kabiiQ/FBK)
+![Commit](https://img.shields.io/github/last-commit/kabiiQ/fbk)
 
 FBK is a publicly-hosted chat bot for your [Discord](https://discord.com/) server. 
 

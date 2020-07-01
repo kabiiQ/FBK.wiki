@@ -31,12 +31,26 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
  
 | Command | Description | Usage Example 
 | ---     | ---         | ---   
-| `volume` | Set the volume for the current track. See the `volume` configuration setting to change the default volume when a track starts. | `volume 25`
 | `seek` | Skip directly to a specific time in the current track. | `seek 2m` <br /> `seek 2:10` <br /> `seek 2m10s` <br /> `seek 1h4m`
 | `ff` | Skip forwards in the current track (fast-forward). <br /> If no time is provided, `10` seconds will be used. | `ff` <br /> `ff 25` <br /> `ff 1:30` <br /> `ff 10m39s`
 | `back` | Skip backwards in the current track (rewind). <br /> If no time is provided, `10` seconds will be used. | `back` <br /> `back 25` <br /> `back 1:30` <br /> `back 10m39s`
 | `sample` | Play the current track for a specified amount of time and then skip it. Useful for videos which undesirably loop. `sample 2m` will play **2 more minutes of audio** from the current track. | `sample` <br /> `sample 25` <br /> `sample 1:30` <br /> `sample 10m39s` <br />
 | `sampleto` | Similar to `sample`, this time only plays the current track until a specific timestamp. ``sampleto 2m`` will play the current track **until it reaches 2:00**. | `sampleto 2m` <br /> `sampleto 1:45`
+
+## Audio Manipulation/Filters
+
+> 🔐 The permission required to manipulate the current track is linked to the user's ability to `fskip` a track. By default this means users will have this **permission for these commands only on tracks they queued**, or if they have the `Manage Messages` permission. You can think of this as users having "DJ" control over only their own tracks.
+
+| Command | Description | Usage Example
+| ---     | ---         | ---
+| `volume` | Set the volume for the current track. See the `volume` [configuration setting](https://github.com/kabiiQ/FBK/wiki/Music-Player#behavior) to change the default volume when a track starts. | `volume 25`
+| `speed` | Manipulate this track's playback speed anywhere between 10% and 300% of the original speed. Specify as either a percentage (between 10 and 300) or as a decimal (between .1 and 3). `speed 1` or `speed 100` are equivalent commands that return the playback to normal 100% speed. | `speed 1.5` or `speed 150`
+| `pitch` | Manipulate this track's pitch anywhere between 10% and 200% of the original. Specify as either a percentage (between 10 and 200) or as a decimal (between .1 and 2) | `pitch 1.5` or `pitch 150`
+| `bass` | Apply a bass boost to this track. Specify the boost as a percentage or decimal between 0 and 100% maximum supported boost. `bass 0` removes the boost. | `bass 100` or `bass 1`
+| `dt` | Applies a preset equivalent to `speed 125`. (This matches the speed songs are heard when using the double time ["DT"] mod in osu!) | `dt`
+| `nc` | Applies a preset equivalent to `speed 125` + `pitch 125`. (This matches how songs are heard when using the nightcore ["NC"] mod in osu!) | `nc`
+| `reset` | Removes all active filters except volume to return audio to normal. | `reset`
+
 
 ## Queue Information
 | Command | Permissions Required | Description | Usage Example 
@@ -53,6 +67,7 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 | `pause` | `None` | Pause audio playback indefinitely. | `pause`
 | `resume` | `None` | Resume audio playback if paused. | `resume` 
 | `shuffle` | `Manage Messages` | Shuffle (randomly re-order) the tracks currently in queue. | `shuffle`
+| `loop` | `Manage Messages` | Toggles queue repeating/looping. When enabled, tracks are re-added to the end of the queue when they end. | `loop`
 
 # Configuration
 Music specific configuration is generally accessible though the **musicbot** command. This command works the same as other Configuration commands. For example, **musicbot list** to view current settings without editing.
@@ -72,9 +87,9 @@ Music specific configuration is generally accessible though the **musicbot** com
 | Property Name | Description | Type | Default Value
 | ---           | ---         | ---  | ---  
 | `maxtracks` | The maximum number of tracks allowed in queue from a single user. `0` represents no track limit. | `number` | `0`
-| `ownerperms` | Gives the song owner (the person who queued a track) permission over that track. 🛑**See warning before modifying**🛑 | `toggle` | `enabled`
+| `ownerperms` | Gives the song owner (the person who queued a track) permission over that track. ❗️❗️ | `toggle` | `enabled`
 
-> ❗️ The `ownerperms` setting is `enabled` by default. This allows the user who queued a track to instantly skip the track as well as change its playback filters (speed, pitch). They become the "DJ" of this track. This is **not recommended** to be disabled for the majority of servers as it disrupts the user experience and will feel restrictive.
+>  ❗️❗️ The `ownerperms` setting is `enabled` by default. This allows the user who queued a track to instantly skip the track as well as change its playback filters (speed, pitch). They become the "DJ" of this track. This is **not recommended** to be disabled unless you have a specific need for restricting bot control. 
 
 ## Behavior
 | Property Name | Description | Type | Default Value

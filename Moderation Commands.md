@@ -32,7 +32,7 @@ Command usage: `randomcolor <role name>`
 
 Again, these commands are not intended for taking over moderation functionality for a server.
 
-However, you may find the `ban` command useful for adding a ban for any user's ID, **even if they are not in the server.**
+However, you may find the `ban` command useful for adding a ban for any user's ID, even if they are not in the server.
 
 ### Commands
  

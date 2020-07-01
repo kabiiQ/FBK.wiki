@@ -18,7 +18,7 @@ Custom role commands allow you to create custom commands that users may execute 
 
 > 🛑 Once created, a custom role command will allow any user to assign themselves that role. Be careful with the permissions assigned to any role available to the public in your server. <br /> 
 
-## **Tasks** <hr />
+# **Tasks**
 
 ## Creating a custom role command
 

@@ -20,7 +20,7 @@ A role can be automatically assigned to users joining your server. You can confi
 
 > ❓ For this type of rule, you will specify the role to be used, to integrate this feature into your existing permissions setup.
 
-## **Tasks**  <hr />
+# **Tasks** 
 
 ## Adding a role assigned to all users who join the server
 
@@ -62,7 +62,7 @@ For a common use case, this can be combined with basic Discord permissions to cr
 
 > ❓ For type of autorole, the bot will create a role when an autorole rule is created. 
 
-## **Tasks** <hr />
+# **Tasks**
 
 ## Adding a role assigned to users joining **any** voice channel
 
@@ -88,7 +88,7 @@ Command: `autorole voice list`
 
 A role can automatically be assigned to users reacting to a specific pre-configured message.
 
-## **Tasks** <hr />
+# **Tasks**
 
 > ❗️ This type of autorole will require you to find a message's ID. You can use Discord's Developer Mode to find the ID of any Discord object, including messages.
 
