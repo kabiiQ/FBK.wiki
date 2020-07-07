@@ -1,6 +1,6 @@
  # 🔧 General Bot Configuration
 
- > 📓 See the Configuration Commands page for more specific configuration options that are available.
+ > 📓 See the [Configuration Commands](https://github.com/kabiiQ/FBK/wiki/Configuration-Commands) page for more specific configuration options that are available.
 
 # Changing Command Prefix and/or Suffix
 

@@ -21,7 +21,6 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 | `fplay` | `Manage Messages` | Immediately start playing a track, interrupting anything currently playing. **If a track was interrupted**, it will be resumed afterwards. | `fplay dQw4w9WgXcQ`
 | `playnext` | `Manage Messages` | Add a track to the front of the queue ("skipping in line") to be played next. | `playnext dQw4w9WgXcQ`
 | `summon` | `None` | Manually summon the bot to your voice channel. Prefer the auto-join within the `play` command. | `summon`
-| `restart` | `None` | If the bot stops playing audio, running `restart` should help. I am working on proactively resetting the bot internally when disconnects occur to prevent this being necessary. If this is happening to you, please open an [issue](https://github.com/kabiiQ/FBK/issues) or join us on the Discord server.
 
 ## Playback Manipulation
 

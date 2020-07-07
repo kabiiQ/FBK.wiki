@@ -60,6 +60,8 @@ Gets information about the current Discord server.
 - Voice region
 - Basic Nitro boost stats
 
+Usage: `server`
+
 ## Get all IDs in a server
 
 The `ids` command will provide you with a file containing a list of ids from your server.
