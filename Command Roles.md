@@ -14,6 +14,18 @@ The `role` command (or `gimme`/`iam` aliases, if you prefer those from other bot
 
 To allow users to self-assign roles using the `role` command, you must first unlock a role. 
 
+## Self-Assigning Roles with the `role` Command
+
+Once a role is unlocked, any user can use the `role`/`iam`/`gimme` command to give themselves that role. 
+
+Using the command again (when they already have the role) will allow a user to **remove that role** from themselves.
+
+| Usage
+| ---
+| `role <role name>`
+| `iam <role name>`
+| `gimme <role name>`
+
 ## Unlocking Roles 
 
 > 🔐You may only unlock a role if you are able to assign the role normally within Discord. This means you must have the `Manage Roles` permission and the role you are unlocking must be below your highest role in the server's role setup. 
