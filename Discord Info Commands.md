@@ -16,11 +16,10 @@ You can right click most objects in the client and if you are in Developer Mode,
 Usage: `timestamp <id>`
 
 
-
 # ℹ️ User Info Commands
 
 ## User info summary (server join time)
-Usage: `jointime (username, mention, or user ID)`
+Usage: `jointime <username, mention, or user ID>`
 
 If a target `user` is not provided, the bot will look display your account's join time.
 
@@ -30,7 +29,7 @@ Examples:
 
 ## Get user avatar
 
-Usage: `avatar (username, mention, or user ID)` 
+Usage: `avatar <username, mention, or user ID>` 
 
 `user` is optional, if it is not provided your own avatar will be retrieved. 
 
@@ -39,6 +38,12 @@ Examples:
 - `avatar` to get your own avatar.
 - `avatar kabii` to get the avatar for `kabii` (must be in current server)
 - `avatar 83452231084412928` to the avatar for `kabii` (can be any user ID anywhere on Discord)
+
+## Get a user's Discord ID
+
+Usage: `id <username>`
+
+Looks up a user's Discord ID by username. User IDs can be more quickly found using Discord's "Copy ID" function. 
 
 
 # 🏢 Server Info Commands
@@ -64,12 +69,6 @@ Usage: `server`
 
 ## Get all IDs in a server
 
-The `ids` command will provide you with a file containing a list of ids from your server.
-
-To get all **role** and **channel** IDs at once, simply execute the `ids` command.
+The `ids` command will provide you with a file containing a list of all **role**, **channel**, and **user** ids from your server.
 
 Command usage: `ids`
-
-To also get all **user** IDs, add the `-users` flag. 
-
-Command usage: `ids +users`
