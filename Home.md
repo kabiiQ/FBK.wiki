@@ -16,7 +16,6 @@ FBK is a general-purpose bot with a focus on **utility commands** and **service 
 We try to cover a wide range of functionality with the bot, so not all commands will be listed here. 
 **Features include, and are not limited to:**
 
-(link wiki here to all topics when done)
 - Music Player
   - Play songs from multiple locations
   - Song queue with vote-skip and force-skip
