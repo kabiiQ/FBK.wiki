@@ -16,7 +16,7 @@ The `log` command works the same as other Configuration commands. For example, *
 > ❓ All loggers are naturally `toggle` settings and are `disabled` by default. 
 
 | Setting | Description 
-| ---      | ---        | --- 
+| ---      | ---   
 | join | If `enabled`, members joining your server will be logged in this channel. <br /> 🔓 This is suitable for use in a public channel. 
 | leave | If `enabled`, members leaving your server will be logged in this channel.
 | avatars | If `enabled`, your member's Discord avatar changes will be logged in this channel, allowing you to find inappropriate images.
