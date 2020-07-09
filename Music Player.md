@@ -15,12 +15,13 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 ## Playing Audio
 | Command | Permissions Required | Description | Usage Example 
 | ---     | ---                  | ---         | ---   
-| `play` | `None`* | Add a song or audio clip to the queue. You can provide a direct link to any supported source, a YouTube ID, or a YouTube search query.<br /><br /> If there is a file attached to the command message, the bot will play that file directly. <br /><br /> FBK will try to automatically join your voice channel if she is not in use. | `play https://www.youtube.com/watch?v=dQw4w9WgXcQ` <br /> `play dQw4w9WgXcQ` <br /> `play never gonna give you up` <br /> <br /> `play https://soundcloud.com/rick-astley-official/never-gonna-give-you-up`
+| play | `None`* | Add a song or audio clip to the queue. You can provide a direct link to any supported source, a YouTube ID, or a YouTube search query.<br /><br /> If there is a file attached to the command message, the bot will play that file directly. <br /><br /> FBK will try to automatically join your voice channel if she is not in use. | `play https://www.youtube.com/watch?v=dQw4w9WgXcQ` <br /> `play dQw4w9WgXcQ` <br /> `play never gonna give you up` <br /> <br /> `play https://soundcloud.com/rick-astley-official/never-gonna-give-you-up`
 | `playlist` | `None`* | Add all tracks from a YouTube or other supported playlist to the queue. 
-| `replay` | `None`* | Add the currently playing track to the end of the queue. | `replay`
-| `fplay` | `Manage Messages` | Immediately start playing a track, interrupting anything currently playing. **If a track was interrupted**, it will be resumed afterwards. | `fplay dQw4w9WgXcQ`
-| `playnext` | `Manage Messages` | Add a track to the front of the queue ("skipping in line") to be played next. | `playnext dQw4w9WgXcQ`
-| `summon` | `None` | Manually summon the bot to your voice channel. Prefer the auto-join within the `play` command. | `summon`
+| playlist | `None`* | Add all tracks from a YouTube or other supported playlist to the queue. 
+| replay | `None`* | Add the currently playing track to the end of the queue. | `replay`
+| fplay | `Manage Messages` | Immediately start playing a track, interrupting anything currently playing. **If a track was interrupted**, it will be resumed afterwards. | `fplay dQw4w9WgXcQ`
+| playnext | `Manage Messages` | Add a track to the front of the queue ("skipping in line") to be played next. | `playnext dQw4w9WgXcQ`
+| summon | `None` | Manually summon the bot to your voice channel. Prefer the auto-join within the `play` command. | `summon`
 
 ## Playback Manipulation
 
@@ -30,11 +31,11 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
  
 | Command | Description | Usage Example 
 | ---     | ---         | ---   
-| `seek` | Skip directly to a specific time in the current track. | `seek 2m` <br /> `seek 2:10` <br /> `seek 2m10s` <br /> `seek 1h4m`
-| `ff` | Skip forwards in the current track (fast-forward). <br /> If no time is provided, `10` seconds will be used. | `ff` <br /> `ff 25` <br /> `ff 1:30` <br /> `ff 10m39s`
-| `back` | Skip backwards in the current track (rewind). <br /> If no time is provided, `10` seconds will be used. | `back` <br /> `back 25` <br /> `back 1:30` <br /> `back 10m39s`
-| `sample` | Play the current track for a specified amount of time and then skip it. Useful for videos which undesirably loop. `sample 2m` will play **2 more minutes of audio** from the current track. | `sample` <br /> `sample 25` <br /> `sample 1:30` <br /> `sample 10m39s` <br />
-| `sampleto` | Similar to `sample`, this time only plays the current track until a specific timestamp. ``sampleto 2m`` will play the current track **until it reaches 2:00**. | `sampleto 2m` <br /> `sampleto 1:45`
+| seek | Skip directly to a specific time in the current track. | `seek 2m` <br /> `seek 2:10` <br /> `seek 2m10s` <br /> `seek 1h4m`
+| ff | Skip forwards in the current track (fast-forward). <br /> If no time is provided, `10` seconds will be used. | `ff` <br /> `ff 25` <br /> `ff 1:30` <br /> `ff 10m39s`
+| back | Skip backwards in the current track (rewind). <br /> If no time is provided, `10` seconds will be used. | `back` <br /> `back 25` <br /> `back 1:30` <br /> `back 10m39s`
+| sample | Play the current track for a specified amount of time and then skip it. Useful for videos which undesirably loop. `sample 2m` will play **2 more minutes of audio** from the current track. | `sample` <br /> `sample 25` <br /> `sample 1:30` <br /> `sample 10m39s` <br />
+| sampleto | Similar to `sample`, this time only plays the current track until a specific timestamp. ``sampleto 2m`` will play the current track **until it reaches 2:00**. | `sampleto 2m` <br /> `sampleto 1:45`
 
 ## Audio Manipulation/Filters
 
@@ -42,31 +43,31 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 
 | Command | Description | Usage Example
 | ---     | ---         | ---
-| `volume` | Set the volume for the current track. See the `volume` [configuration setting](https://github.com/kabiiQ/FBK/wiki/Music-Player#behavior) to change the default volume when a track starts. | `volume 25`
-| `speed` | Manipulate this track's playback speed anywhere between 10% and 300% of the original speed. Specify as either a percentage (between 10 and 300) or as a decimal (between .1 and 3). `speed 1` or `speed 100` are equivalent commands that return the playback to normal 100% speed. | `speed 1.5` or `speed 150`
-| `pitch` | Manipulate this track's pitch anywhere between 10% and 200% of the original. Specify as either a percentage (between 10 and 200) or as a decimal (between .1 and 2) | `pitch 1.5` or `pitch 150`
-| `bass` | Apply a bass boost to this track. Specify the boost as a percentage or decimal between 0 and 100% maximum supported boost. `bass 0` removes the boost. | `bass 100` or `bass 1`
-| `dt` | Applies a preset equivalent to `speed 125`. (This matches the speed songs are heard when using the double time ["DT"] mod in osu!) | `dt`
-| `nc` | Applies a preset equivalent to `speed 125` + `pitch 125`. (This matches how songs are heard when using the nightcore ["NC"] mod in osu!) | `nc`
-| `reset` | Removes all active filters except volume to return audio to normal. | `reset`
+| volume | Set the volume for the current track. See the `volume` [configuration setting](https://github.com/kabiiQ/FBK/wiki/Music-Player#behavior) to change the default volume when a track starts. | `volume 25`
+| speed | Manipulate this track's playback speed anywhere between 10% and 300% of the original speed. Specify as either a percentage (between 10 and 300) or as a decimal (between .1 and 3). `speed 1` or `speed 100` are equivalent commands that return the playback to normal 100% speed. | `speed 1.5` or `speed 150`
+| pitch | Manipulate this track's pitch anywhere between 10% and 200% of the original. Specify as either a percentage (between 10 and 200) or as a decimal (between .1 and 2) | `pitch 1.5` or `pitch 150`
+| bass | Apply a bass boost to this track. Specify the boost as a percentage or decimal between 0 and 100% maximum supported boost. `bass 0` removes the boost. | `bass 100` or `bass 1`
+| dt | Applies a preset equivalent to `speed 125`. (This matches the speed songs are heard when using the double time ["DT"] mod in osu!) | `dt`
+| nc | Applies a preset equivalent to `speed 125` + `pitch 125`. (This matches how songs are heard when using the nightcore ["NC"] mod in osu!) | `nc`
+| reset | Removes all active filters except volume to return audio to normal. | `reset`
 
 
 ## Queue Information
 | Command | Permissions Required | Description | Usage Example 
 | ---     | ---                  | ---         | ---   
-| `np` | `None` | View the currently playing audio track. | `np`
-| `queue` | `None` | View the entire* current audio queue. (*Unlikely, but if information on specific tracks in queue is needed beyond the number FBK can list in a Discord message, you can specify the track to start listing from.) | `queue` <br /> `queue 10` 
+| np | `None` | View the currently playing audio track. | `np`
+| queue | `None` | View the entire* current audio queue. (*Unlikely, but if information on specific tracks in queue is needed beyond the number FBK can list in a Discord message, you can specify the track to start listing from.) | `queue` <br /> `queue 10` 
 
 ## Queue Manipulation
 | Command | Permissions Required | Description | Usage Example 
 | ---     | ---                  | ---         | ---   
-| `skip` | `None`* | Vote to skip the currently playing audio track. | `skip`
-| `fskip` | `Manage Messages` <br />(or `track owner`) | Instantly skip the currently playing audio track. | `fskip`
-| `remove`<br /> `clear` | `fskip` permissions <br /> on selected tracks | Remove tracks from the queue by their position in queue or by their user. Accepts (both open and closed) ranges to remove multiple tracks from queue at once. | `remove 1` <br /> `remove 1-4` <br /> `remove 3-` (removes all tracks in and after position 3) <br /> `remove -3` (removes all tracks before and including position 3) <br /> `remove -`, `remove all`, or `clear` (removes all tracks in queue) 
-| `pause` | `None` | Pause audio playback indefinitely. | `pause`
-| `resume` | `None` | Resume audio playback if paused. | `resume` 
-| `shuffle` | `Manage Messages` | Shuffle (randomly re-order) the tracks currently in queue. | `shuffle`
-| `loop` | `Manage Messages` | Toggles queue repeating/looping. When enabled, tracks are re-added to the end of the queue when they end. | `loop`
+| skip | `None`* | Vote to skip the currently playing audio track. | `skip`
+| fskip | `Manage Messages` <br />(or `track owner`) | Instantly skip the currently playing audio track. | `fskip`
+| remove<br /> clear | `fskip` permissions <br /> on selected tracks | Remove tracks from the queue by their position in queue or by their user. Accepts (both open and closed) ranges to remove multiple tracks from queue at once. | `remove 1` <br /> `remove 1-4` <br /> `remove 3-` (removes all tracks in and after position 3) <br /> `remove -3` (removes all tracks before and including position 3) <br /> `remove -`, `remove all`, or `clear` (removes all tracks in queue) 
+| pause | `None` | Pause audio playback indefinitely. | `pause`
+| resume | `None` | Resume audio playback if paused. | `resume` 
+| shuffle | `Manage Messages` | Shuffle (randomly re-order) the tracks currently in queue. | `shuffle`
+| loop | `Manage Messages` | Toggles queue repeating/looping. When enabled, tracks are re-added to the end of the queue when they end. | `loop`
 
 # Configuration
 Music specific configuration is generally accessible though the **musicbot** command. This command works the same as other Configuration commands. For example, **musicbot list** to view current settings without editing.
