@@ -6,11 +6,33 @@ There are two types of role commands you may choose to work with:
 - Unlocking roles that can then be self-assigned with the "role" command.
 - Creating a custom command for a specific role.
 
-# The `role` Command
+# Allowing users to self-assign roles 
 
-The `role` command (or the `gimme`/`iam` aliases, if you prefer those from other bots) allows your server members to join groups by assigning themselves roles you have "unlocked". 
+The `role` command (or `gimme`/`iam` aliases, if you prefer those from other bots) allows your server members to join groups by assigning themselves roles you have "unlocked". 
 
-## Commands 
+> 🛑 Be very careful unlocking roles, and ensure unlocked roles do not have any dangerous server or channel permissions, as anyone will be able to access these roles. 
+
+To allow users to self-assign roles using the `role` command, you must first unlock a role. 
+
+## Unlocking Roles 
+
+> 🔐You may only unlock a role if you are able to assign the role normally within Discord. This means you must have the `Manage Roles` permission and the role you are unlocking must be below your highest role in the server's role setup. 
+
+Unlocking a role makes it self-assignable to any user using the `role` command. 
+
+Usage: `unlock <role name or ID>`
+
+## Locking Roles
+
+Locking a role will make the role no longer self-assignable.
+
+Usage: `lock <role name or ID>`
+
+## Listing Unlocked Roles with `roles`
+
+Any user can use `roles` to view the roles they can assign themselves.
+
+Usage: `roles`
 
 # Custom Role Commands
 
