@@ -16,7 +16,7 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 | Command | Permissions Required | Description | Usage Example 
 | ---     | ---                  | ---         | ---   
 | play | `None`* | Add a song or audio clip to the queue. You can provide a direct link to any supported source, a YouTube ID, or a YouTube search query.<br /><br /> If there is a file attached to the command message, the bot will play that file directly. <br /><br /> FBK will try to automatically join your voice channel if she is not in use. | `play https://www.youtube.com/watch?v=dQw4w9WgXcQ` <br /> `play dQw4w9WgXcQ` <br /> `play never gonna give you up` <br /> <br /> `play https://soundcloud.com/rick-astley-official/never-gonna-give-you-up`
-| `playlist` | `None`* | Add all tracks from a YouTube or other supported playlist to the queue. 
+| search | `None`* | Searches for a track by name, displaying the top results and allowing you to select the correct track to play without leaving Discord. To search SoundCloud, specify `sc` as the source. If no valid source is specified in the command (or if the `yt` source is used), **YouTube** will be searched. | `search never gonna give you up` <br /> `search sc never gonna give you up`
 | playlist | `None`* | Add all tracks from a YouTube or other supported playlist to the queue. 
 | replay | `None`* | Add the currently playing track to the end of the queue. | `replay`
 | fplay | `Manage Messages` | Immediately start playing a track, interrupting anything currently playing. **If a track was interrupted**, it will be resumed afterwards. | `fplay dQw4w9WgXcQ`
