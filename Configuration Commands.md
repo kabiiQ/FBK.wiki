@@ -51,6 +51,12 @@ These optional features are disabled by default.
 | temp | Enables temporary voice channel creation from the **temp** command in this channel. | `toggle` | `disabled`
 | log | Enables moderation logs in this channel. This is automatically enabled through the **log** command, so this property should not be touched unless you want to disable all logs to a channel. | `toggle` | `disabled` <br /> (but automatically enabled by using **log** command)
 
+## Listing enabled channel features in the server
+
+You can check the channels in your server with currently enabled features with the `channels` command.
+
+Usage: `channels`
+
 # [The `musicbot` Command](https://github.com/kabiiQ/FBK/wiki/Music-Player#configuration)
 
 [musicbot](https://github.com/kabiiQ/FBK/wiki/Music-Player#configuration) allows you to configure settings that directly affect the behavior of the music bot feature. 
