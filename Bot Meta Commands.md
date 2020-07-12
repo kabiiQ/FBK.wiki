@@ -2,6 +2,10 @@
 
 Bot status and meta information.
 
+# ❓ FBK Wiki Link
+
+The `help` command provides a link to this wiki. 
+
 # Command Information
 The **`command`** command displays information on the bot's commands themselves. Commands are searcahed by name. 
 
