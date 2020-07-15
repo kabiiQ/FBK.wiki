@@ -9,5 +9,3 @@ Usage: `emojify <text>`
 # Garble Text 🎲
 
 Usage: `garble <text>`
-
-[[Music-Player#audio-manipulationfilters]]
