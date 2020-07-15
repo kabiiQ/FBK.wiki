@@ -44,7 +44,7 @@ Usage: `pick`
 
 Simply running the `pick` command will choose a user randomly, selected from the users who have recently sent a message in the channel (last 100 messages). 
 
-# The `ask` Command
+# The `ask` Command 🎱
 
 Usage: `ask`
 
