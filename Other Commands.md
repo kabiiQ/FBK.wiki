@@ -6,3 +6,6 @@ Other, perhaps random commands.
 
 Usage: `emojify <text>`
 
+# Garble Text 🎲
+
+Usage: `garble <text>`
