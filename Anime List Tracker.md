@@ -20,10 +20,31 @@ anilist.co
 
 > 🔓 Once the feature is enabled in a channel, any user can track their list in the channel. You can limit the users who have access by creating a channel for anime lists and restricting the `Send Messages` Discord permission.
 
-| Command | Description | Usage Example
-| ---     | ---         | --
-| track | Track your anime or manga list in the current channel. <br /> <br /> If possible, the bot will assume the target to be `MyAnimeList`. If the target is not `MyAnimeList` or if the `track` command is overloaded, you can specify the target. | `track kabii` <br /> `track mal kabii` <br /> `track kitsu kabii` (to target kitsu.io) <br /> `track https://myanimelist.net/animelist/kabii` <br /> `track https://kitsu.io/users/kabii`
-| untrack | Untrack your list from the current channel. | `untrack kabii` <br /> `untrack mal kabii` <br /> ...
+## Tracking an anime/manga list
+
+The `track` command is used to track your anime or manga list in a channel. 
+
+It is intended to only track your own list, as it will be associated with your username.
+
+**Usage**: `track (site name) <username>`
+
+If only the `anime` channel feature is enabled, the bot will assume the site name to be `mal` (MyAnimeList). If multiple trackers are enabled or you wish to use the `kitsu` target for your anime list, you will need to specify the site name. 
+
+| Example Usages
+| ---
+| `track myusername`
+| `track mal myusername`
+| `track kitsu myusername` (to target kitsu.io)
+| `track https://myanimelist.net/animelist/myusername`
+| `track https://kitsu.io/users/myusername`
+
+## Untracking an anime/manga list
+
+The `untrack` command is used to untrack your anime or manga list. 
+
+Usage: `untrack (site name) <username>`
+
+General usage is same as the `track` command.
 
 # Configuration
 
