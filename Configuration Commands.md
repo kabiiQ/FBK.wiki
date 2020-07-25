@@ -49,6 +49,7 @@ These optional features are disabled by default.
 | stream | Enables the livestream tracker feature in this channel, allowing users to track any livestream on a supported platform (Twitch, Mixer) and have information posted in this channel when those streams are ilve. | `toggle` | `disabled`
 | music | Enables music bot commands to be used in this channel. | `toggle` | `disabled`
 | temp | Enables temporary voice channel creation from the **temp** command in this channel. | `toggle` | `disabled`
+| starboarded | If enabled, messages in this channel are able to be voted onto your server's starboard (if a starboard is also configured). | `toggle` | `enabled`
 | log | Enables moderation logs in this channel. This is automatically enabled through the **log** command, so this property should not be touched unless you want to disable all logs to a channel. | `toggle` | `disabled` <br /> (but automatically enabled by using **log** command)
 
 ## Listing enabled channel features in the server
