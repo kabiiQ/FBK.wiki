@@ -124,6 +124,13 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | cancel | cancelreminder, remindercancel | [[Utility-Commands#commands]]
 | remind | reminder, setreminder, remindme | [[Utility-Commands#commands]]
 
+# Starboard Package
+| Command | Aliases | Documentation
+| ---     | ---     | ---
+| starboard | starboardsetup, setupstarboard, starboardconfig, starboardcfg, starbored, starredboard, starbord, star, sb | [[Starboard]]
+| starboard set | none | [[Starboard#creating-a-starboard-starboard-set]]
+| starmessage | addstar, starboardmessage | [[Starboard#manually-adding-a-message-to-the-starboard-starmessage]]
+
 # Twitch Package
 
 Undocumented package pending removal or finishing
