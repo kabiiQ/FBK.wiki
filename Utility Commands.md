@@ -25,11 +25,14 @@ Create timed reminders for yourself in a server channel or privately in DM.
 
 If enabled, this feature enables users to create temporary voice channels that exist until all users leave the channel. The channel is then deleted. This feature may seem familiar if coming from TeamSpeak.
 
-## Command
+## Creating a temporary voice channel with `temp`
 
-| Command | Description | Usage 
-| ---     | ---         | ---
-| `temp` | Create a temporary voice channel. Optionally specify a name for the temporary channel. <br /> **You must be in a voice channel to use this command, you will be moved to the new channel.** | `temp` <br /> `temp Overwatch`
+The `temp` command creates a temporary voice channel. You can optionally specify a name for the channel. **You must be in a voice channel yourself to use this command, as you will be moved to the new channel.**
+
+Command: `temp (channel name)`
+
+Example usage: `temp` 
+To create a channel with the name `Overwatch`: `temp Overwatch`
 
 # Screenshare
 
