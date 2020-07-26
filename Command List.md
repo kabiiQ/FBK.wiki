@@ -160,7 +160,7 @@ Undocumented package pending removal or finishing
 | Command | Aliases | Documentation
 | ---     | ---     | ---
 | emojify | regional, letters, emojiletters, emojiletter, regionalindicator, emojitext, textemoji, textemojis, textmoji, textmojis | [[Other-Commands#text-to-regional-indicator-emoji-]]
-| temp | tempchannel, createtemp, createtempchannel, temporarychannel, tempchan, temporarychan | [[Other-Commands#text-to-regional-indicator-emoji-]]
+| temp | tempchannel, createtemp, createtempchannel, temporarychannel, tempchan, temporarychan | [[Utility-Commands#creating-a-temporary-voice-channel-with-temp]]
 
 
 # Bot Admin Package
