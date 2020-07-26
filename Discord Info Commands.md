@@ -1,3 +1,5 @@
+> ❓ The safest and quickest way to use commands targeting a user is to instead use their unique Discord ID. See the [Discord help article](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) on retrieving Discord user IDs.
+
 # 🕑 Get the timestamp for any Discord ID (snowflake)
 
 All Discord objects (users, channels, roles, servers...) have a unique ID (called a [snowflake](https://discordapp.com/developers/docs/reference#snowflakes)) that both serves as the object's identity and contains information such as the time the object was created.
@@ -39,7 +41,7 @@ Examples:
 
 Usage: `id <username>`
 
-Looks up a user's Discord ID by username. User IDs can be more quickly found using Discord's "Copy ID" function. 
+Looks up a user's Discord ID by username. User IDs can be more quickly found using Discord's ["Copy ID"](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) function. 
 
 
 # 🏢 Server Info Commands
