@@ -8,21 +8,21 @@ Configuration commands accept the following types of input:
 
 ## **Basic Command Usage Example**
 
-Using a configuration command by itself will provide an interactive embed you can use to view and modify its settings. **For example**, the configuration command containing channel features is `config`. Running the `config` command will allow you to edit channel features through an interactive Discord message.
+Using a configuration command by itself will provide an interactive embed you can use to view and modify its settings. **For example**, the configuration command containing channel features is `features`. Running the `features` command will allow you to edit channel features through an interactive Discord message.
 
 ### **Advanced Command Usage**
 
-> ❗️ The following examples continue to use the `config` command as an example, but the command syntax is the **same for all configuration commands listed below**. ❗️
+> ❗️ The following examples continue to use the `features` command as an example, but the command syntax is the **same for all configuration commands listed below**. ❗️
 
 > ❓ If you are confused with the advanced command usage, the basic command usage above will provide you with all the options you need. Power users may find the advanced syntax more convenient. As you may see in this wiki for example, it is quicker and easier to explain enabling the music bot in a channel with the advanced syntax, as **config music enable**.
 
-To list the current settings inside the `config` command without changing them, you would use `config list`. This would provide you with the features currently enabled in that channel.
+To list the current settings inside the `features` command without changing them, you would use `features list`. This would provide you with the features currently enabled in that channel.
 
-To view the current value of a specific setting within `config`, for example `music`, you would use `config music`. 
+To view the current value of a specific setting within `features`, for example `music`, you would use `features music`. 
 
-To manually set the value of a specific setting within `config`, for example `music`, you would use `config music enable`, 
+To manually set the value of a specific setting within `features`, for example `music`, you would use `features music enable`, 
 
-> ✋ `config music true`, `config music 1`, or `config music toggle` would also accomplish this. 
+> ✋ `features music true`, `features music 1`, or `features music toggle` would also accomplish this. 
 
 ### **Property types** 
 As you may expect, different configuration properties take different types of values. 
@@ -36,13 +36,15 @@ Some properties may take a `number`.
 
 <br />
 
-# The `config` Command: Channel Features
+# The `features` Command: Channel Features
 
-The `config` command is used to modify the **optional features** enabled in a specific channel.
+The `features` command is used to modify the **optional features** enabled in a specific channel.
 
 These optional features are disabled by default. 
 
-## Available options in `config`:
+To view an interactive embed within Discord to change enabled features, simply run the `features` command. 
+
+## Available options in `features`:
 | Setting | Description | Type | Default Value
 | ---  | ---         | ---  | ---
 | anime | Enables the anime list tracker feature in this channel, allowing users to track their anime lists and have any updates posted automatically in the channel by the bot. | `toggle`  | `disabled`
