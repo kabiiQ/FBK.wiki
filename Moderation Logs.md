@@ -49,6 +49,12 @@ If you wish to customize the message sent on `join` or `leave` log events, FBK p
 
 If you wish to change the message to say simply "@Jack joined the server.", FBK needs to know where to place the actual username into the message - in this case at the very beginning. The format string for this would be simply `&mention joined the server.` A single command to set this would be `log joinmessage &mention joined the server.`
 
+## Defaults (example/resetting the value)
+
+The default value for `joinMessage` is `**&name&discrim** joined the server. (&mention)&new`. This value can also be restored by using `log joinmessage reset`. 
+
+The default value for `leaveMessage` is `**&name&discrim** left the server. (&mention)`. This value can also be restored by using `log leavemessage reset`. 
+
 ## Variables available for both `join` and `leave` messages:
 | Variable Name | Associated Content
 | ---           | ---
