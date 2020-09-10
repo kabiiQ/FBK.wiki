@@ -2,7 +2,7 @@
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
-> To enable music commands in the current channel, a channel moderator can simply execute the command **config music enable**. To learn more about changing the bot's configurations check out Configuration Commands. 
+> To enable music commands in the current channel, a channel moderator can simply execute the command **feature music enable**. To learn more about changing the bot's configurations check out Configuration Commands. 
 
 ## Required Permissions
 
@@ -56,7 +56,7 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 | Command | Permissions Required | Description | Usage Example 
 | ---     | ---                  | ---         | ---   
 | np | `None` | View the currently playing audio track. | `np`
-| queue | `None` | View the entire* current audio queue. (*Unlikely, but if information on specific tracks in queue is needed beyond the number FBK can list in a Discord message, you can specify the track to start listing from.) | `queue` <br /> `queue 10` 
+| queue | `None` | View the entire* current audio queue. *If information on specific tracks in queue is needed beyond the number FBK can list in a Discord message, you can specify the track to start listing from. | `queue` <br /> `queue 10` 
 
 ## Queue Manipulation
 | Command | Permissions Required | Description | Usage Example 

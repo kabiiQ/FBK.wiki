@@ -10,14 +10,14 @@ The `help` command provides a link to this wiki.
 The **`command`** command displays information on the bot's commands themselves. Commands are searcahed by name. 
 
 Command information provided:
-- A link to the command's wiki page (if available)
+- **A link to the command's wiki page**
 - All usable aliases for this command
 - If the command is currently enabled (using that server's current blacklist or whitelist settings)
 - A link to the command's source code 
 
 Usage: `command <command name>`
 
-Commands can be searched by any alias. 
+Commands can be searched using any alias. 
 
 # Ping
 

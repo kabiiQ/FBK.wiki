@@ -43,7 +43,7 @@ Usage: `starmessage <`[message id](https://support.discord.com/hc/en-us/articles
 
 ## Starboard configuration (`starboard`)
 
-> 🌟 By default, messages will be placed on this starboard when they reach `3` star (⭐) reactions. The required stars can be changed quickly by using `starboard star <minimum star count>` for example, `starboard star 10` will place messages on the starboard when they reach `10` star reactions. 
+> 🌟 By default, messages will be placed on this starboard when they reach `3` star (⭐) reactions. The required stars can be changed quickly by using `starboard star <minimum star count>` for example, **`starboard star 10`** will place messages on the starboard when they reach `10` star reactions. 
 
 Configuration for the starboard is accessible through the `starboard` command. This command works the same as other [[Configuration Commands]]. For example, **starboard list** will view the current settings without editing. 
 

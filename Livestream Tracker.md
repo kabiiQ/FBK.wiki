@@ -2,7 +2,7 @@
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
-> To enable the livestream tracker in the current channel, a channel moderator can simply execute the command **config stream enable**. To learn more about changing the bot's configurations check out Configuration Commands. 
+> To enable the livestream tracker in the current channel, a channel moderator can simply execute the command **feature stream enable**. To learn more about changing the bot's configurations check out Configuration Commands. 
 
 > ❗️ **Warning on overloading channel features**
 > 
