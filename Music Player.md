@@ -88,7 +88,7 @@ Music specific configuration is generally accessible though the **musicbot** com
 | ---           | ---         | ---  | ---  
 | `maxtracks` | The maximum number of tracks allowed in queue from a single user. `0` represents no track limit. | `number` | `0`
 | `ownerperms` | Gives the song owner (the person who queued a track) permission over that track. ❗️❗️ | `toggle` | `enabled`
-| `restrict` | Limits the usage of [playback manipulation](https://github.com/kabiiQ/FBK/wiki/Music-Player#audio-manipulationfilters) commands to the track "DJ" (the person who queued the track) and chanel moderators. If disabled, all users can use these commands. This is relatively safe, but is disabled by default to prevent abuse (for example, fast-forwarding to the end of a track to essentially force-skip it).
+| `restrict` | Limits the usage of [audio manipulation](https://github.com/kabiiQ/FBK/wiki/Music-Player#audio-manipulationfilters) commands to the track "DJ" (the person who queued the track) and chanel moderators. If disabled, all users can use these commands. | `toggle` | `disabled` 
 
 >  ❗️❗️ The `ownerperms` setting is `enabled` by default. This allows the user who queued a track to instantly skip the track as well as change its playback filters (speed, pitch). They become the "DJ" of this track. This is **not recommended** to be disabled unless you have a specific need for restricting bot control. 
 
