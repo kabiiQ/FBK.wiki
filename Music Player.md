@@ -39,7 +39,7 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 
 ## Audio Manipulation/Filters
 
-> 🔐 The permission required to manipulate the current track is linked to the user's ability to `fskip` a track. By default this means users will have this **permission for these commands only on tracks they queued**, or if they have the `Manage Messages` permission. You can think of this as users having "DJ" control over only their own tracks.
+> 🔐 The permission required to manipulate the current track is linked to the user's ability to `fskip` a track. By default this means users will have this **permission for these commands only on tracks they queued**, or if they have the `Manage Messages` permission. You can think of this as users having "DJ" control over only their own tracks. You can allow all users to manipulate tracks using the **musicbot restrict false** command.
 
 | Command | Description | Usage Example
 | ---     | ---         | ---
@@ -88,6 +88,7 @@ Music specific configuration is generally accessible though the **musicbot** com
 | ---           | ---         | ---  | ---  
 | `maxtracks` | The maximum number of tracks allowed in queue from a single user. `0` represents no track limit. | `number` | `0`
 | `ownerperms` | Gives the song owner (the person who queued a track) permission over that track. ❗️❗️ | `toggle` | `enabled`
+| `restrict` | Limits the usage of [playback manipulation](https://github.com/kabiiQ/FBK/wiki/Music-Player#audio-manipulationfilters) commands to the track "DJ" (the person who queued the track) and chanel moderators. If disabled, all users can use these commands. This is relatively safe, but is disabled by default to prevent abuse (for example, fast-forwarding to the end of a track to essentially force-skip it).
 
 >  ❗️❗️ The `ownerperms` setting is `enabled` by default. This allows the user who queued a track to instantly skip the track as well as change its playback filters (speed, pitch). They become the "DJ" of this track. This is **not recommended** to be disabled unless you have a specific need for restricting bot control. 
 
