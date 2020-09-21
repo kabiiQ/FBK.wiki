@@ -8,4 +8,4 @@ Usage: `emojify <text>`
 
 # Garble Text 🎲
 
-Usage: `garble <text>`
+Usage: `pepega <text>`

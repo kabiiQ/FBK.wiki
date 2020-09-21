@@ -24,6 +24,11 @@ Twitch
 | untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitck kabii` <br /> `untrack https://twitch.tv/kabiiTV`
 | follow | "Follow" a tracked livestream. You will be assigned a role that will be mentioned when the stream goes live. <br /> This requires the bot to have the `Manage Roles` permission. <br /> <br /> If the server has a **default** stream, users can use this command without specifying the stream name, and can use the command in any channel. | `follow` (to follow **default** channel) <br /> `follow kabiiTV` <br /> `follow twitch kabiiTV`
 | unfollow | Un-"follow" a tracked livestream if you no longer wish to be mentioned when the stream goes live. Removes the relevant role from you (deleting it if empty). | `unfollow` (to unfollow **default** channel) <br /> `unfollow kabiiTV` <br /> `unfollow twitch kabiiTV`
+| twitch | View current Twitch stream information. This type of message will not update or otherwise 'track' the livestream. | `twitch` <br /> `twitch dyrus`
+
+## Quick Setup Example
+
+![](https://i.imgur.com/ExZKKGc.png)
 
 # Content Creator Example: Setting a Default Channel
 
@@ -42,6 +47,10 @@ The `setmention` command can be used if you have an existing role you would like
 | setfollow | Set a stream as the **default** channel in this server. Users will be able to "follow" this channel by simply using the `follow` command in any channel. | `setfollow kabiiTV` <br /> `setfollow twitch kabiiTV` <br /> `setfollow none` 
 | setmention | Set the role to be mentioned when a stream goes live. A new role is automatically created when a user follows a stream, so this command is not required unless you have an existing roile you would like to use for livestream announcements. <br /> **The platform (twitch) must be specified.** | `setmention twitch kabiiTV role name` <br /> `setmention twitch kabiiTV roleID`
 
+## Example of 'default' follow target:
+
+![](https://i.imgur.com/9x3ux8q.png)
+
 # Configuration
 
 Configuration for the livestream tracker is accessible through the **streamtracker** command. This command works the same as other Configuration commands. For example, **streamtracker list** will view the current settings without editing. 
@@ -59,4 +68,10 @@ These settings are all of type `toggle` and allow you adjust the content include
 | title | If enabled, the stream summary will include stream's ending title. <br /> **summary** must be enabled. | `enabled`
 | game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. | `enabled`
 
-# Sample
+## Stream Notification Example
+
+![](https://i.imgur.com/BtOEWRP.png)
+
+## Post-stream (with `summary` enabled and `setmention` configured)
+
+![](https://i.imgur.com/2Z4BASd.png)

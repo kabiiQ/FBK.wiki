@@ -16,4 +16,4 @@ The `twitch` command allows you to view current information on a Twitch livestre
 
 Command: `twitch <username>`
 
-Example: `twitch summit1g`
+Example: `twitch dyrus`

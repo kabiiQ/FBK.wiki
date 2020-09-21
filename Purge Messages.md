@@ -16,6 +16,10 @@ Usage: `purge <# of recent messages to delete`
 
 Example: `purge 20` to delete the **last 20 messages** in the channel.
 
+## Usage Example
+
+![](https://i.imgur.com/bvm6ZGJ.png)
+
 # Purging by specifying the **first** message ID to delete (`purgefrom`)
 
 If you want to remove recent chat history up to a particular message, it is easier to grab the [message ID](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) and use the `purgefrom` command, ***rather than counting how many messages to delete.*** 
@@ -26,6 +30,12 @@ Usage: `purgefrom <message ID>`
 
 See the [Discord article on getting message IDs](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) for enabling developer mode to access message IDs.
 
+![](https://i.imgur.com/vU57T59.png)
+
+![](https://i.imgur.com/yJHt4Rl.png)
+
+![](https://i.imgur.com/KYezfFh.png)
+
 # Purging by specifying the **first and last** messages to delete (`purgebetween`)
 
 Similar to `purgefrom`, you will need to specify [Discord message IDs](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) to purge messages using the `purgebetween` command. 
@@ -33,8 +43,12 @@ Similar to `purgefrom`, you will need to specify [Discord message IDs](https://s
 Usage: `purgebetween <first message ID> <last message ID>`
 
 > ❗ This will delete all messages **between and including the two messages specified.**
+
+![](https://i.imgur.com/j3aGQZI.png)
+
+![](https://i.imgur.com/J2W58Y6.png)
  
-# Specifying specific users to purge
+# 🔍 Specifying specific users to purge
 
 `purge`, `purgefrom`, and `purgebetween` are additionally able to target specific users instead of deleting all messages.
 

@@ -8,6 +8,10 @@
 
 Anyone can add audio to queue. Since music commands must be manually allowed in a channel, you can limit the users who have access by creating a channel for music commands and restricting the **Send Messages** Discord permission.  
 
+## Quickly Enabling and Playing
+
+![](https://i.imgur.com/rzJ6UqJ.png)
+
 # Commands
 > 🔐 Note on required permissions: `*` indicates you must be in a voice channel with the bot to use the command.
 > 
@@ -88,10 +92,8 @@ Music specific configuration is generally accessible though the **musicbot** com
 | ---           | ---         | ---  | ---  
 | `maxtracks` | The maximum number of tracks allowed in queue from a single user. `0` represents no track limit. | `number` | `0`
 | `ownerperms` | Gives the song owner (the person who queued a track) permission over that track. ❗️❗️ | `toggle` | `enabled`
-| `restrictfilters` | Restricts the usage of [audio filters](https://github.com/kabiiQ/FBK/wiki/Music-Player#audio-manipulationfilters) commands to the track "DJ" (the person who queued the track) and channel moderators. This is disabled by default, so all users can use these commands. | `toggle` | `false`
+| `restrictfilters` | Restricts the usage of [audio filters](https://github.com/kabiiQ/FBK/wiki/Music-Player#audio-manipulationfilters) commands to the track "DJ" (the person who queued the track) and channel moderators. This is disabled by default, so all users can use these commands. | `toggle` | `disabled`
 | `restrictseek` | Restricts the usage of [playback manipulation](https://github.com/kabiiQ/FBK/wiki/Music-Player#playback-manipulation) commands to the tracj "DJ" (the person who queued the track) and channel moderators. If disabled, all users can use these commands. This is enabled by default to prevent abuse (for example, fast-forwarding to the end of a track to skip it), but you are free to disable it. | `toggle` | `enabled`
-
-| `restrict` | Limits the usage of [audio manipulation](https://github.com/kabiiQ/FBK/wiki/Music-Player#audio-manipulationfilters) commands to the track "DJ" (the person who queued the track) and chanel moderators. If disabled, all users can use these commands. | `toggle` | `disabled` 
 
 >  ❗️❗️ The `ownerperms` setting is `enabled` by default. This allows the user who queued a track to instantly skip the track as well as change its playback filters (speed, pitch). They become the "DJ" of this track. This is **not recommended** to be disabled unless you have a specific need for restricting bot control. 
 

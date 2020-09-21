@@ -2,11 +2,11 @@
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
-> To enable the anime list tracker in the current channel, a channel moderator can simply execute the command **config anime enable**. To learn more about changing the bot's configurations check out Configuration Commands. 
+> To enable the anime list tracker in the current channel, a channel moderator can simply execute the command **feature anime enable**. To learn more about changing the bot's configurations check out Configuration Commands. 
 
 > ❗️ **Warning on overloading channel features**
 > 
-> If multiple trackers are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not guess the website your user wishes to track and they must specify it. For example, if only the `livestream` tracker is enabled in a channel, then `track kabiiTV` will look for a `Twitch` stream. If the `livestream` **and** `anime list` trackers are enabled in a single channel, then `track kabiiTV` will error and `track twitch kabiiTV` or `track https://twitch.tv/kabiiTV` will need to be used. 
+> If multiple trackers are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not guess the website your user wishes to track and they must specify it. For example, if only the `anime` tracker is enabled in a channel, then `track kabii` will look for a `MyAnimeList` profile. If the `anime` **and** `livestream` trackers are enabled in a single channel, then `track kabii` will error and `track mal kabiiTV` or `track https://myanimelist.net/animelist/kabii` will need to be used. 
 
 The anime list tracker is a feature that, when enabled, allows users to track their anime/manga list located on a supported website and share updates with their friends in the server. 
 
@@ -19,6 +19,8 @@ anilist.co
 # Commands
 
 > 🔓 Once the feature is enabled in a channel, any user can track their list in the channel. You can limit the users who have access by creating a channel for anime lists and restricting the `Send Messages` Discord permission.
+
+<hr />
 
 ## Tracking an anime/manga list
 
@@ -37,6 +39,13 @@ If only the `anime` channel feature is enabled, the bot will assume the site nam
 | `track kitsu myusername` (to target kitsu.io)
 | `track https://myanimelist.net/animelist/myusername`
 | `track https://kitsu.io/users/myusername`
+
+
+## Quick Setup Example
+
+![](https://i.imgur.com/V4AjT5T.png)
+
+<hr />
 
 ## Untracking an anime/manga list
 
@@ -61,4 +70,6 @@ These settings are all of type `toggle` and allow you to adjust which types of l
 | status | If enabled, an update will be posted when users **change the status** of an anime/manga on their tracked list. For example, when a show is moved from **Plan to Watch** to **Watching**, or from **Watching** to **Dropped**. | `enabled` 
 | watched | If enabled, an update will be posted when a user updates an anime/manga on a tracked list. For example, when the user gives the item a score or watches an episode. | `enabled`
 
-# Sample
+# MyAnimeList Update Example
+
+![](https://i.imgur.com/na5W5Ta.png)

@@ -28,6 +28,8 @@ Command: `autorole join create <existing role name or ID>`
 
 Example: `autorole join create Guest`
 
+<hr />
+
 ## Adding a role assigned to users who join the server with a specific invite code
 
 > ❗️ Discord does not provide exact data on the invite code a user used to join a server. If you are using the autorole feature for **specific invite codes**, FBK will assume which code was used by viewing the invite code "usage", but FBK and in fact **no Discord bot** can guarantee 100% which invite code was used. <br /> <br /> I have not seen this feature return an incorrect invite code, but if users are rapidly joining the server, this information may be delayed by Discord. If FBK can not safely assume which code was used, the autorole rule will be ignored, and only autoroles configured for "all" users will be assigned. <br /> <br /> Unfortunately then, you should not attempt to create an invite that assigns "moderator" perms with this or **any Discord bot**, however seperate roles for your "Twitch" and "YouTube" invites would be safe. 
@@ -35,6 +37,17 @@ Example: `autorole join create Guest`
 Command: `autorole join create <existing role name or ID> <invite code>`
 
 Example: `autorole join create Twitch Viewer ucVhtnh`
+
+## Example 
+
+Role must already exist on server: 
+
+![](https://i.imgur.com/tEYlQOY.png)
+
+![](https://i.imgur.com/JIKRvDE.png)
+
+<hr />
+
 
 ## Removing an existing autorole rule
 
@@ -45,9 +58,10 @@ If a role no longer exists, by nature, it can not be looked up. When an autorole
 Command: `autorole join remove <role name or ID> (invite code if specified)`
 
 Examples for above rules: 
-<br /> `autorole join remove Guest`
+<br /> `autorole join remove 🌽`
 <br /> `autorole join remove Twitch Viewer ucVhtnh`
 
+<hr />
 
 
 ## Listing existing join autorole rules
@@ -60,25 +74,46 @@ A role can automatically be assigned to users who are in a voice channel, and re
 
 For a common use case, this can be combined with basic Discord permissions to create text channels only visible for people in voice chat.
 
-> ❓ For type of autorole, the bot will create a role when an autorole rule is created. 
+> ❓ For type of autorole, the bot will create a role when an autorole rule is created. You can then rename or recolor this role as you wish.
 
 # **Tasks**
 
 ## Adding a role assigned to users joining **any** voice channel
 
-Command example: `autorole voice create any`
+Command usage: `autorole voice create any`
+
+### Removing the role that is assigned when joining **any** voice channel: 
+
+Command usage: `autorole voice remove any`
+
+
+## Example
+
+![](https://i.imgur.com/slYT1Xm.png)
+
+![](https://i.imgur.com/SHiZEZy.png)
+
+<hr />
 
 ## Adding a role assigned to users joining a **specific** voice channel
 
 Command: `autorole voice create <voice channel name>`
 
-Example: `autorole voice create Public VC`
+Example: `autorole voice create Music Room`
+
+### Removing the role that is assigned when joining a specific voice channel:
+
+Example: `autorole voice remove Music Room`
+
+<hr />
 
 ## Removing existing voice autorole rules
 
 Removing the role that is assigned when joining **any** voice channel: `autorole voice remove any`
 
 Removing the role that is assigned when joining a specific voice channel: `autorole voice remove Public VC`
+
+<hr />
 
 ## Listing existing voice autorole rules
 
@@ -90,7 +125,7 @@ A role can automatically be assigned to users reacting to a specific pre-configu
 
 # **Tasks**
 
-> ❗️ This type of autorole will require you to find a message's ID. You can use Discord's Developer Mode to find the ID of any Discord object, including messages.
+> ❗️ This type of autorole will require you to find a message's ID. You can use Discord's Developer Mode to find the ID of any Discord object, including messages. See the [Discord help article](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) on retrieving Discord user IDs.
 
 > ❓ For this type of autorole, you will specify both an existing message and an existing role to be used. This allows you to set up the message content and layout in the way that best fits your server.
 
@@ -106,14 +141,24 @@ Command: `autorole reaction add <message ID> <emoji> <role ID or name>`
 
 Command example: `autorole reaction add 680668971833491470 ❤️ Twitch Notifications`
 
+## Example:
+
+![](https://i.imgur.com/Hg5qj19.png)
+
+<hr />
+
 ## Deactivating a reaction role message
 
-Command:  `autorole reaction remove <message ID> <emoji>`
+Command:  `autorole reaction remove <message ID> (emoji)`
 
 Example: `autorole reaction remove 680668971833491470 ❤️`
+
+If the emoji is not specified, all reaction roles will be removed from this message.
+
+Example: `autorole reaction remove 680668971833491470` 
+
+<hr />
 
 ## Listing existing reaction role messages
 
 Command: `autorole reaction list`
-
-## Example

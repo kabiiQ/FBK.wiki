@@ -29,7 +29,13 @@ The `log` command works the same as other Configuration commands. For example, *
 ## 🔑 **Privacy Note**
 If the `edit` or `delete` logs are enabled in any channel in your server, your server's messages will be logged in FBK's internal database. This is encrpyted as required by Discord, and will not be viewed for any reason by the developers. However, it is understandable if you are uncomfortable with this. This is required because when a message is edited or deleted, Discord notifies bots but does not provide any information on what the message contained. **This is not specific to FBK, and any Discord bot providing a deleted messages log with the "old" message content displayed** keeps a copy of your messages on their server. If neither `edit` nor `delete` logs are enabled in your server, FBK will not keep a record of your messages at all.
 
-<br /><br />
+## Example of "Quick" Logging Setup
+
+![](https://i.imgur.com/d9fWYmK.png)
+
+![](https://i.imgur.com/GUAh8Mq.png)
+
+<br />
 
 # Configuration options available through the `log` command:
 

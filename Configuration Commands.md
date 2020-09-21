@@ -33,7 +33,6 @@ Some properties may take a `string`, allowing you to set any custom message you 
 
 Some properties may take a `number`.
 
-
 <br />
 
 # The `features` Command: Channel Features
@@ -54,6 +53,10 @@ To view an interactive embed within Discord to change enabled features, simply r
 | log | Enables moderation logs in this channel. This is automatically enabled through the **log** command, so this property should not be touched unless you want to disable all logs to a channel. | `toggle` | `disabled` <br /> (but automatically enabled by using **log** command)
 | starboarded | If enabled, messages in this channel are able to be voted onto your server's starboard (if a starboard is also configured). | `toggle` | `enabled`
 
+## Example to enable `music` commands in a channel:
+
+![](https://i.imgur.com/PZ6DinV.png)
+
 ## Listing enabled channel features in the server
 
 You can check the channels in your server with currently enabled features with the `channels` command.
@@ -68,9 +71,9 @@ Usage: `channels`
 
 [listtracker](https://github.com/kabiiQ/FBK/wiki/Anime-List-Tracker#configuration) allows you to configure the anime/manga list tracker **for a specific Discord channel**, changing what types of list updates trigger a bot message to be sent. 
 
-# The `log` Command TODO
+# [The `log` Command](Moderation-Logs#available-loggers-for-setup-through-the-log-command)
 
-`log` allows you to register a channel to receive moderation logs, and add or remove which types of logs will be sent to it.
+(`log`)[Moderation-Logs#available-loggers-for-setup-through-the-log-command] allows you to register a channel to receive moderation logs, and add or remove which types of logs will be sent to it.
 
 # [The `streamtracker` Command](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#configuration)
 

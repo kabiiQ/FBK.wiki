@@ -12,6 +12,10 @@ Usage: `addcommand <command name> <message>`
 
 For example: `addcommand yt https://youtube.com/mychannel` would create a command `yt` that anyone could run using your server's command prefix. (Run `;yt` if your server uses the default `;` command prefix). 
 
+## Example:
+
+![](https://i.imgur.com/mifQEAL.png)
+
 # Removing a Command with `removecommand`
 
 > ❓ You can only remove commands which created using `addcommand`. If you want to "remove" an existing bot command such as `remind` for any reason, see [Using a Command Blacklist or Whitelist](Configuration#using-a-command-blacklist-or-whitelist). 
