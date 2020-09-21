@@ -103,7 +103,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | kick | kickmember | [[Moderation-Commands#generic-moderation-commands]]
 | pardon | unban, un-ban, removeban | [[Moderation-Commands#generic-moderation-commands]]
 | prunemembers | none | Undocumented
-| purge | cleam, prune | [[Purge-Messages#purging-by-specifying-the-number-of-messages-to-delete-purge]]
+| purge | clean, prune | [[Purge-Messages#purging-by-specifying-the-number-of-messages-to-delete-purge]]
 | purgebetween | cleanbetween, prunebetween | [[Purge-Messages#purging-by-specifying-the-first-and-last-messages-to-delete-purgebetween]]
 | purgefrom | purgeafter, cleanfrom, cleanafter, pruneafter | [[Purge-Messages#purging-by-specifying-the-first-message-id-to-delete-purgefrom]]
 | randomcolor | randomizecolor, newcolor | [[Moderation-Commands#randomizing-a-roles-color]]
