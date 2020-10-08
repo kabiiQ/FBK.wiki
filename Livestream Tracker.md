@@ -6,7 +6,7 @@
 
 > ❗️ **Warning on overloading channel features**
 > 
-> If multiple trackers are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or use the `usetracker` command.
+> If multiple trackers are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or use the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
 
 The livestream tracker is a feature that, when enabled, allows users to track any livestream located on a supported website and share updates with their friends in the server. 
 

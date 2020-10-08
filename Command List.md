@@ -86,6 +86,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | setfollow | followset, defaultfollow | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
 | track | none | [[Livestream-Tracker#user-commands]] [[Anime-List-Tracker#commands]]
 | unfollow | none | [[Livestream-Tracker#user-commands]]
+| usetracker | settracker, usetrack, settrack | [[Configuration#overriding-the-default-website-for-track-with-the-usetracker-command]]
 
 # Meta Package
 | Command | Aliases | Documentation
@@ -169,6 +170,10 @@ Undocumented package pending removal or finishing
 | emojify | regional, letters, emojiletters, emojiletter, regionalindicator, emojitext, textemoji, textemojis, textmoji, textmojis | [[Other-Commands#text-to-regional-indicator-emoji-]]
 | temp | tempchannel, createtemp, createtempchannel, temporarychannel, tempchan, temporarychan | [[Utility-Commands#creating-a-temporary-voice-channel-with-temp]]
 
+# Games Package
+| Command | Aliases | Documentation
+| ---     | ---     | --- 
+| c4 | connect4, 1v1* | | [[Games-(Connect-4)#starting-a-game]]
 
 # Bot Admin Package
 | Command | Aliases | Documentation
