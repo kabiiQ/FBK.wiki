@@ -28,4 +28,4 @@ Either player may end the game by running the command `c4 cancel`.
 
 ## Reposting the Gameboard 
 
-In the event the gameboard gets pushed out of view by other user's messages,  the gameboard can be reposted by running the command `c4 repost`.
+In the event the gameboard gets pushed out of view by other user's messages, either player can repost the gameboard by running the command `c4 repost`.

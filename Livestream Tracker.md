@@ -6,7 +6,7 @@
 
 > ❗️ **Warning on overloading channel features**
 > 
-> If multiple trackers are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not guess the website your user wishes to track and they must specify it. For example, if only the `livestream` tracker is enabled in a channel, then `track kabiiTV` will look for a `Twitch` stream. If the `livestream` **and** `anime list` trackers are enabled in a single channel, then `track kabiiTV` will error and `track twitch kabiiTV` or `track https://twitch.tv/kabiiTV` will need to be used. 
+> If multiple trackers are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or use the `usetracker` command.
 
 The livestream tracker is a feature that, when enabled, allows users to track any livestream located on a supported website and share updates with their friends in the server. 
 
@@ -21,7 +21,7 @@ Twitch
 | ---     | ---         | ---
 | twitch | Display current information on a Twitch livestream. | `twitch kabiiTV`
 | track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be `Twitch`. If the target is not `Twitch` or the `track` cmmand is overloaded, you can specify the target. | `track kabiiTV` <br /> `track twitch kabiiTV` <br /> `track https://twitch.tv/kabiitv`
-| untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitck kabii` <br /> `untrack https://twitch.tv/kabiiTV`
+| untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitch kabii` <br /> `untrack https://twitch.tv/kabiiTV`
 | follow | "Follow" a tracked livestream. You will be assigned a role that will be mentioned when the stream goes live. <br /> This requires the bot to have the `Manage Roles` permission. <br /> <br /> If the server has a **default** stream, users can use this command without specifying the stream name, and can use the command in any channel. | `follow` (to follow **default** channel) <br /> `follow kabiiTV` <br /> `follow twitch kabiiTV`
 | unfollow | Un-"follow" a tracked livestream if you no longer wish to be mentioned when the stream goes live. Removes the relevant role from you (deleting it if empty). | `unfollow` (to unfollow **default** channel) <br /> `unfollow kabiiTV` <br /> `unfollow twitch kabiiTV`
 | twitch | View current Twitch stream information. This type of message will not update or otherwise 'track' the livestream. | `twitch` <br /> `twitch dyrus`
@@ -45,7 +45,7 @@ The `setmention` command can be used if you have an existing role you would like
 | Command | Description | Usage Example
 | ---     | ---         | ---
 | setfollow | Set a stream as the **default** channel in this server. Users will be able to "follow" this channel by simply using the `follow` command in any channel. | `setfollow kabiiTV` <br /> `setfollow twitch kabiiTV` <br /> `setfollow none` 
-| setmention | Set the role to be mentioned when a stream goes live. A new role is automatically created when a user follows a stream, so this command is not required unless you have an existing roile you would like to use for livestream announcements. <br /> **The platform (twitch) must be specified.** | `setmention twitch kabiiTV role name` <br /> `setmention twitch kabiiTV roleID`
+| setmention | Set the role to be mentioned when a stream goes live. A new role is automatically created when a user follows a stream, so this command is not required unless you have an existing roile you would like to use for livestream announcements. <br /> | `setmention <twitch/yt> kabiiTV <role ID>` <br /> `setmention kabiiTV <role ID>`
 
 ## Example of 'default' follow target:
 

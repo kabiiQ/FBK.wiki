@@ -114,7 +114,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | ---     | ---     | ---
 | ask | question, 8ball, magic8ball, magic8 | [[RNG-Commands#the-ask-command]]
 | coinflip | flip, coin, coin-flip, flipcoin, headsortails | [[RNG-Commands#the-flip-command]]
-| garble | vinglish | [[Other-Commands#garble-text-]]
+| garble | vinglish, pepega  | [[Other-Commands#garble-text-]]
 | pick | choose, select | [[RNG-Commands#the-pick-command]]
 | roll | random | [[RNG-Commands#the-roll-command]]
 

@@ -38,3 +38,12 @@ Certain critical commands are exempt and can not be disabled. For example, the `
 | `blacklist view` | Display the current contents of the command blacklist. | `blacklist view` <br /> `blacklist list`
 | `blacklist clear` | Remove all comamnds currently on the command blacklist and start fresh. | `blacklist clear` <br /> `blacklist reset`
 
+# Overriding the Default Website for `track` with the `usetracker` Command
+
+The `track` command can be used to track events from multiple outside sites. See the [Anime List Tracker](https://github.com/kabiiQ/FBK/wiki/Anime-List-Tracker) or [Livestream Tracker](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker). 
+
+These trackers must first be enabled, which can be done from the [feature](https://github.com/kabiiQ/FBK/wiki/Configuration-Commands#the-features-command-channel-features) command.
+
+Multiple sites may enabled for tracking within one channel. For example, enabling the `streams` feature will enable both `YouTube` and `Twitch` track support. If you want to be able to track `YouTube` channels by simplying typing `;track <channelID>`, then you can set the default tracker to `youtube`. 
+
+Usage: `usetracker <site name>`

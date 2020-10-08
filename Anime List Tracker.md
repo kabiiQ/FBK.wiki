@@ -6,7 +6,7 @@
 
 > ❗️ **Warning on overloading channel features**
 > 
-> If multiple trackers are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not guess the website your user wishes to track and they must specify it. For example, if only the `anime` tracker is enabled in a channel, then `track kabii` will look for a `MyAnimeList` profile. If the `anime` **and** `livestream` trackers are enabled in a single channel, then `track kabii` will error and `track mal kabiiTV` or `track https://myanimelist.net/animelist/kabii` will need to be used. 
+> If multiple trackers are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or use the `usetracker` command.
 
 The anime list tracker is a feature that, when enabled, allows users to track their anime/manga list located on a supported website and share updates with their friends in the server. 
 
