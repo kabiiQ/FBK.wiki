@@ -13,7 +13,7 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 #### ⚙️ Currently supported websites: 
 - Twitch
 
-- YouTube
+- YouTube (**LIVE STREAMS ONLY**, "new upload" feed will be a seperate feature of this bot)
 
 # User Commands
 
@@ -30,6 +30,23 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 ## Quick Setup Example
 
 ![](https://i.imgur.com/fo2pl7k.png)
+
+# Stream Notification Configuration
+
+Configuration for the livestream tracker is accessible through the **streamtracker** command. This command works the same as other [[Configuration Commands]]. For example, **streamtracker list** will view the current settings without editing, and **streamtracker** on its own will provide an **interactive embed**.
+
+> 🔓 Modifying the livestream tracker configuration only affects the **current channel**, and requires the `Manage Channel` permission.
+
+These settings are all of type `toggle` and allow you adjust the content included in the livestream announcement message.
+
+| Property Name | Description | Default Value
+| ---           | ---         | ---
+| thumbnail | If enabled, the stream announcement will feature a stream thumbnail. (Twitch/YT) | `enabled`
+| summary | If enabled, stream announcements will be changed to a stream summary when the stream ends. <br />If disabled, the announcement will be deleted when the stream ends. (Twitch/YT) | `enabled`
+| peak | If enabled, the stream summary will include the peak viewer count. <br /> **summary** must be enabled. (Twitch only) | `enabled`
+| average | If enabled, the stream summary will include the average viewer count. <br /> **summary** must be enabled. (Twitch only) | `enabled`
+| title | If enabled, the stream summary will include stream's ending title. <br /> **summary** must be enabled. (Twitch only) | `enabled`
+| game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. (Twitch only) | `enabled`
 
 # Content Creator Example: Setting a Default Channel
 
@@ -52,23 +69,59 @@ The `setmention` command can be used if you have an existing role you would like
 
 ![](https://i.imgur.com/9x3ux8q.png)
 
-# Configuration
+<br />
 
-Configuration for the livestream tracker is accessible through the **streamtracker** command. This command works the same as other Configuration commands. For example, **streamtracker list** will view the current settings without editing. 
+# Automatic Channel Renaming
 
-> 🔓 Modifying the livestream tracker configuration only affects the **current channel**, and requires the `Manage Channel` permission.
+The bot can be configured to rename your Discord channel where streams are tracked and posted.
 
-These settings are all of type `toggle` and allow you adjust the content included in the livestream announcement message.
+When any streams are live, the channel name will be set to `<prefix><marks><suffix>`.
+
+When no tracked streams are live, the channel name will be reset. (configurable with `rename notlive`)
+
+## Enabling/Disabling Channel Rename Feature
+
+The `rename` feature is enabled using the command `rename enable` in your `stream` channel where you have a channel tracked.
+
+Conversely, `rename disable` will turn the feature off in that channel.
+
+<hr />
+
+## `rename` Configuration
+
+The format of the channel name can also be customized using the `rename` configuration command. This works the same as other [[Configuration Commands]]. For example, **rename list** will view the current settings without editing, and **rename** on its own will provide an **interactive embed**.
+
+These properties are all of type `string` and will allow you to customize the channel name when any/no streams are live.
 
 | Property Name | Description | Default Value
 | ---           | ---         | ---
-| thumbnail | If enabled, the stream announcement will feature a stream thumbnail. (Twitch/YT) | `enabled`
-| summary | If enabled, stream announcements will be changed to a stream summary when the stream ends. <br />If disabled, the announcement will be deleted when the stream ends. (Twitch/YT) | `enabled`
-| peak | If enabled, the stream summary will include the peak viewer count. <br /> **summary** must be enabled. (Twitch only) | `enabled`
-| average | If enabled, the stream summary will include the average viewer count. <br /> **summary** must be enabled. (Twitch only) | `enabled`
-| title | If enabled, the stream summary will include stream's ending title. <br /> **summary** must be enabled. (Twitch only) | `enabled`
-| game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. (Twitch only) | `enabled`
+| notlive | The name this channel should have when there are no streams live. Changing this will not update the channel name until all streams have ended. | The channel name at the time this feature was enabled
+| prefix | The beginning of the channel name when streams are live. Use `reset` to make this blank if you do not want a prefix. | `🔴-live-`
+| suffix | The end of the channel name when streams are live. Use `reset` to make this blank if you do not want a prefix (this is also the default behavior) | blank
 
+<hr />
+
+## Setting Stream-Specific Characters/Emoji
+
+For channels with multiple streams tracked, the best way to represent this is using emoji in the channel name to display which streams are live. Each stream's specific "mark" will be displayed in the channel name, after the `prefix`, when that specific stream is live.
+
+Adding emoji to represent streams can be done with `rename set`. 
+
+Usage: `rename set <target stream> <emoji>`
+
+Example: `rename set UCdn5BQ06XqgXoAxIhbqw5Rg 🌽`
+
+If you wish to stop representing a specific stream: `rename set <target stream> none`
+
+You can view existing configurations using `rename marks`.
+
+## Quick `rename` Setup
+
+![](https://i.imgur.com/8q1YCHr.png)
+
+<br /><br />
+
+# Twitch Demonstration
 ## Stream Notification Example
 
 ![](https://i.imgur.com/BtOEWRP.png)
@@ -76,3 +129,9 @@ These settings are all of type `toggle` and allow you adjust the content include
 ## Post-stream `summary` (with `setmention` configured)
 
 ![](https://i.imgur.com/2Z4BASd.png)
+
+# YouTube Demonstration 
+
+## Stream Notification Example
+
+## Post-stream `summary` (with `setmention` configured)
