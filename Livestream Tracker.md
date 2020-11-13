@@ -31,7 +31,7 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 
 ![](https://i.imgur.com/H7Sb8PU.png)
 
-# ❗❗ YouTube Tracker Configuration 📹 ❗❗
+# ❗❗ YouTube Tracker Configuration with `youtube`
 
 > ❗ In addition to **live streams**, the **YouTube** tracker can also post notifications when videos are uploaded or when scheduled streams are approaching. 
 
@@ -134,6 +134,10 @@ The `setmention` command can be used if you have an existing role you would like
 ## Example of 'default' follow target:
 
 ![](https://i.imgur.com/9x3ux8q.png)
+
+# Listing Tracked Streams with `tracked`
+
+The `tracked` command will list all ;track'ed targets (yt, twitch, myanimelist).
 
 <br /><br />
 

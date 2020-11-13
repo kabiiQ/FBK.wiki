@@ -70,6 +70,11 @@ These settings are all of type `toggle` and allow you to adjust which types of l
 | status | If enabled, an update will be posted when users **change the status** of an anime/manga on their tracked list. For example, when a show is moved from **Plan to Watch** to **Watching**, or from **Watching** to **Dropped**. | `enabled` 
 | watched | If enabled, an update will be posted when a user updates an anime/manga on a tracked list. For example, when the user gives the item a score or watches an episode. | `enabled`
 
+
 # MyAnimeList Update Example
 
 ![](https://i.imgur.com/na5W5Ta.png)
+
+# Listing Tracked anime lists with `tracked`
+
+The `tracked` command will list all ;track'ed targets (yt, twitch, myanimelist).
