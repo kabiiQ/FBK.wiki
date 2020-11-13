@@ -59,7 +59,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | log | botlog, editlog, editbotlog, botlogedit, modlog, editmodlog, edit-modlog, edit-botlog | [[Moderation-Logs]]
 | musicbot | musicconfig, musicsetup, music, musicsettings | [[Music-Player#configuration]]
 | serverconfig | configserver, guildconfig, configureguild, configureserver, guildsettings, guildfeatures | [[Configuration-Commands#the-serverconfig-command]]
-| streamconfig | twitchconfig, streamtracker, twitchtracker, configtwitch, twitchembed, streamembed, configstreams, twitchsettings, streamsettings | [[Livestream-Tracker#configuration]]
+| streamcfg | ytcfg, youtubeconfig, ytconfig, streamcfg, streamconfig, twitchconfig, streamtracker, twitchtracker, configtwitch, twitchembed, streamembed, configstreams, twitchsettings, streamsettings | [[Livestream-Tracker#configuration]]
 
 # Bot Configuration Package
 | Command | Aliases | Documentation

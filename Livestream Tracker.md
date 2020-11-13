@@ -1,19 +1,19 @@
-# 📺 Livestream Tracker
+# 📺 Livestream/Video Upload Tracker
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
-> To enable the livestream tracker in the current channel, a channel moderator can simply execute the command **feature stream enable**. To learn more about changing the bot's configurations check out Configuration Commands. 
+> To enable the livestream tracker in the current channel, a channel moderator can simply execute the command **feature twitch enable** and/or **feature yt enable**. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
 
 > ❗️ **Warning on overloading channel features**
 > 
-> If multiple trackers (ex. 'anime' AND 'streams') are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or use the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
+> If multiple trackers (ex. 'anime' AND 'twitch') are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or use the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
 
 The livestream tracker is a feature that, when enabled, allows users to track any livestream located on a supported website and share updates with their friends in the server. 
 
 #### ⚙️ Currently supported websites: 
-- Twitch
+- Twitch: `feature twitch enable`
 
-- YouTube (**LIVE STREAMS ONLY**, "new upload" feed will be a seperate feature of this bot)
+- YouTube (**Live streams and regular uploads**): `feature yt enable`
 
 # User Commands
 
@@ -29,11 +29,27 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 
 ## Quick Setup Example
 
-![](https://i.imgur.com/fo2pl7k.png)
+![](https://i.imgur.com/H7Sb8PU.png)
+
+# ❗❗ YouTube Tracker Configuration 📹 ❗❗
+
+> ❗ In addition to **live streams**, the **YouTube** tracker can also post notifications when videos are uploaded or when scheduled streams are approaching. 
+
+The settings specific to YouTube channel tracking can be configured using the `youtube` command. This command requires the `Manage Channel` permission in the current channel, and  works the same as other [[Configuration Commands]]. For example, **youtube list** will view the current settings without editing, and **youtube** on its own will provide an **interactive embed**.
+
+| Property Name | Description | Type | Default Value
+| ---           | ---         | ---  | ---
+| live | If enabled, a notification will be made when tracked channels go live on YouTube. | `toggle` | `enabled`
+| upload | If enabled, a notification will be made when tracked channels post/upload a new video to YouTube. | `toggle` | `enabled`
+| creation | If enabled, a notification will be made when tracked channels create and initially schedule a future live stream event. | `toggle` | `false`
+| summary | This feature does not function yet. | `duration` | `null`
+| notice | If this value is set, a notification will be made when a tracked channel has an upcoming stream within the specified `duration`. For example, set `notice` to `1h` to include any streams going live in the next hour. Use `youtube notice reset` to reset this value and disable the summary feature. | `duration` | `null`
+| `summaryChannel` | If this value is set, `notice` and `summary` messages will be posted into an alternate channel. To set this value, use `youtube summarychannel #targetChannel`. To revert this and deliver `notice` messages to the normal tracker channel, use `youtube summarychannel reset`. 
+
 
 # Stream Notification Configuration
 
-Configuration for the livestream tracker is accessible through the **streamtracker** command. This command works the same as other [[Configuration Commands]]. For example, **streamtracker list** will view the current settings without editing, and **streamtracker** on its own will provide an **interactive embed**.
+Configuration for the livestream tracker is accessible through the **streamcfg** command. This command works the same as other [[Configuration Commands]]. For example, **streamcfg list** will view the current settings without editing, and **streamcfg** on its own will provide an **interactive embed**.
 
 > 🔓 Modifying the livestream tracker configuration only affects the **current channel**, and requires the `Manage Channel` permission.
 
@@ -41,12 +57,62 @@ These settings are all of type `toggle` and allow you adjust the content include
 
 | Property Name | Description | Default Value
 | ---           | ---         | ---
-| thumbnail | If enabled, the stream announcement will feature a stream thumbnail. (Twitch/YT) | `enabled`
-| summary | If enabled, stream announcements will be changed to a stream summary when the stream ends. <br />If disabled, the announcement will be deleted when the stream ends. (Twitch/YT) | `enabled`
-| peak | If enabled, the stream summary will include the peak viewer count. <br /> **summary** must be enabled. (Twitch only) | `enabled`
-| average | If enabled, the stream summary will include the average viewer count. <br /> **summary** must be enabled. (Twitch only) | `enabled`
-| title | If enabled, the stream summary will include stream's ending title. <br /> **summary** must be enabled. (Twitch only) | `enabled`
-| game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. (Twitch only) | `enabled`
+| thumbnail | If enabled, the stream announcement will feature a stream thumbnail. | `enabled`
+| summary | If enabled, stream announcements will be changed to a stream summary when the stream ends. <br />If disabled, the announcement will be deleted when the stream ends. | `enabled`
+| viewers | If enabled, the stream summary will include the peak and average viewer counts. <br /> **summary** must be enabled. | `enabled`
+| title | If enabled, the stream summary will include stream's ending title. <br /> **summary** must be enabled. | `enabled`
+| game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. | `enabled`
+
+<hr />
+
+# Automatic Channel Renaming
+
+The bot can be configured to rename your Discord channel where streams are tracked and posted.
+
+> ❗ When any streams are live, the channel name will be set to `<prefix><marks><suffix>`.
+>
+> When no tracked streams are live, the channel name will be reset. (configurable with `streamcfg notlive`)
+
+## Enabling/Disabling Channel Rename Feature
+
+The channel renaming feature is enabled using the command `streamcfg rename enable` in your `stream` channel where you have a channel tracked.
+
+Conversely, `streamcfg rename disable` will turn the feature off in that channel.
+
+<hr />
+
+## Channel Renaming Configuration
+
+The format of the channel name can also be customized using the `streamcfg` configuration command. As described above, running the **streamcfg** command on its own will provide an **interactive embed** for these settings. 
+
+| Property Name | Description | Type | Default Value
+| ---           | ---         | ---  | ---
+| rename | If `enabled`, this channel will be renamed according to the tracked streams in this channel that are currently live. | `toggle` | `disabled`
+| notlive | The name this channel should have when there are no streams live. Changing this will not update the channel name until all streams have ended. | `string` | The channel name at the time this feature was enabled
+| prefix | The beginning of the channel name when streams are live. Use `reset` to make this blank if you do not want a prefix. | `string` | `🔴-live-`
+| suffix | The end of the channel name when streams are live. Use `reset` to make this blank if you do not want a prefix (this is also the default behavior) | `string` | blank
+
+## Setting Stream-Specific Characters/Emoji
+
+For channels with multiple streams tracked, the best way to represent this is using emoji in the channel name to display which streams are live. Each stream's specific "mark" will be displayed in the channel name, after the `prefix`, when that specific stream is live.
+
+Adding emoji to represent streams can be done with `streamcfg set`. 
+
+Usage: `streamcfg set <target stream> <emoji>`
+
+Example: `streamcfg set UCdn5BQ06XqgXoAxIhbqw5Rg 🌽`
+
+If you wish to stop representing a specific stream: `streamcfg set <target stream> none`
+
+You can view existing configurations using `streamcfg marks`.
+
+## Quick `rename` Setup
+
+![](https://i.imgur.com/gYvPlbk.png)
+
+<br />
+
+<hr />
 
 # Content Creator Example: Setting a Default Channel
 
@@ -68,56 +134,6 @@ The `setmention` command can be used if you have an existing role you would like
 ## Example of 'default' follow target:
 
 ![](https://i.imgur.com/9x3ux8q.png)
-
-<br />
-
-# Automatic Channel Renaming
-
-The bot can be configured to rename your Discord channel where streams are tracked and posted.
-
-When any streams are live, the channel name will be set to `<prefix><marks><suffix>`.
-
-When no tracked streams are live, the channel name will be reset. (configurable with `rename notlive`)
-
-## Enabling/Disabling Channel Rename Feature
-
-The `rename` feature is enabled using the command `rename enable` in your `stream` channel where you have a channel tracked.
-
-Conversely, `rename disable` will turn the feature off in that channel.
-
-<hr />
-
-## `rename` Configuration
-
-The format of the channel name can also be customized using the `rename` configuration command. This works the same as other [[Configuration Commands]]. For example, **rename list** will view the current settings without editing, and **rename** on its own will provide an **interactive embed**.
-
-These properties are all of type `string` and will allow you to customize the channel name when any/no streams are live.
-
-| Property Name | Description | Default Value
-| ---           | ---         | ---
-| notlive | The name this channel should have when there are no streams live. Changing this will not update the channel name until all streams have ended. | The channel name at the time this feature was enabled
-| prefix | The beginning of the channel name when streams are live. Use `reset` to make this blank if you do not want a prefix. | `🔴-live-`
-| suffix | The end of the channel name when streams are live. Use `reset` to make this blank if you do not want a prefix (this is also the default behavior) | blank
-
-<hr />
-
-## Setting Stream-Specific Characters/Emoji
-
-For channels with multiple streams tracked, the best way to represent this is using emoji in the channel name to display which streams are live. Each stream's specific "mark" will be displayed in the channel name, after the `prefix`, when that specific stream is live.
-
-Adding emoji to represent streams can be done with `rename set`. 
-
-Usage: `rename set <target stream> <emoji>`
-
-Example: `rename set UCdn5BQ06XqgXoAxIhbqw5Rg 🌽`
-
-If you wish to stop representing a specific stream: `rename set <target stream> none`
-
-You can view existing configurations using `rename marks`.
-
-## Quick `rename` Setup
-
-![](https://i.imgur.com/8q1YCHr.png)
 
 <br /><br />
 

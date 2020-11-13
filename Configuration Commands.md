@@ -47,7 +47,8 @@ To view an interactive embed within Discord to change enabled features, simply r
 | Setting | Description | Type | Default Value
 | ---  | ---         | ---  | ---
 | anime | Enables the anime list tracker feature in this channel, allowing users to track their anime lists and have any updates posted automatically in the channel by the bot. | `toggle`  | `disabled`
-| stream | Enables the livestream tracker feature in this channel, allowing users to track any livestream on a supported platform (Twitch, YouTube) and have information posted in this channel when those streams are ilve. | `toggle` | `disabled`
+| twitch | Enables the twitch.tv livestream tracker feature in this Discord channel, allowing users to track any Twitch channel and have information posted in this Discord channel when those streams are ilve. | `toggle` | `disabled`
+| yt | Enables the YouTube channel tracker in this Discord channel, allowing users to track any YouTube channel and have information posted in this Discord channel when streams go live, are upcoming, or when videos are uploaded. 
 | music | Enables music bot commands to be used in this channel. | `toggle` | `disabled`
 | temp | Enables temporary voice channel creation from the **temp** command in this channel. | `toggle` | `disabled`
 | log | Enables moderation logs in this channel. This is automatically enabled through the **log** command, so this property should not be touched unless you want to disable all logs to a channel. | `toggle` | `disabled` <br /> (but automatically enabled by using **log** command)
@@ -75,9 +76,12 @@ Usage: `channels`
 
 (`log`)[Moderation-Logs#available-loggers-for-setup-through-the-log-command] allows you to register a channel to receive moderation logs, and add or remove which types of logs will be sent to it.
 
-# [The `streamtracker` Command](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#configuration)
+# [The `streamcfg` Command](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#configuration)
 
-The [streamtracker](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#configuration) command allows you to configure the livestream tracker **for a specific Discord channel**, allowing you to change the stream information included in the bot message.
+The [streamcfg](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#configuration) command allows you to configure the livestream tracker **for a specific Discord channel**, allowing you to change the stream information included in the bot message.
+
+# [The `youtube` Command](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#Youtube-Tracker-Configuration)
+The `youtube` command allows you to configure notifications delivered by the YouTube tracker to a specific Discord channel. 
 
 # The `serverconfig` Command
 
