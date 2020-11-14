@@ -2,22 +2,20 @@
 
 Bot status and meta information.
 
-# ❓ FBK Wiki Link
-
-The `help` command provides a link to this wiki. 
-
 # Command Information
-The **`command`** command displays information on the bot's commands themselves. Commands are searcahed by name. 
+The `help` command displays information on the bot's commands themselves. Using the **help** command on its own will provide a link to this wiki. Commands can also be searched by name.  
+
+Wiki link command usage: `help`
+
+Specific command wiki link: `help <command name>`
+
+Commands can be searched using any alias. 
 
 Command information provided:
 - **A link to the command's wiki page**
 - All usable aliases for this command
 - If the command is currently enabled (using that server's current blacklist or whitelist settings)
 - A link to the command's source code 
-
-Usage: `command <command name>`
-
-Commands can be searched using any alias. 
 
 # Ping
 

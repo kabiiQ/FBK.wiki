@@ -95,8 +95,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | Command | Aliases | Documentation
 | ---     | ---     | ---
 | bot | botinfo, botstats, uptime | [[Bot-Meta-Commands#bot-info-command]]
-| command | cmd, commandinfo | [[Bot-Meta-Commands#command-information]]
-| help | commands, info | Undocumented
+| help | command, cmd, commandinfo | [[Bot-Meta-Commands#command-information]]
 | ping | pong | [[Bot-Meta-Commands#ping]]
 
 # Moderation Package
