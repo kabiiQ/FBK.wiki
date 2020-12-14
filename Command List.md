@@ -61,6 +61,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | serverconfig | configserver, guildconfig, configureguild, configureserver, guildsettings, guildfeatures | [[Configuration-Commands#the-serverconfig-command]]
 | streamcfg | ytcfg, youtubeconfig, ytconfig, streamcfg, streamconfig, twitchconfig, streamtracker, twitchtracker, configtwitch, twitchembed, streamembed, configstreams, twitchsettings, streamsettings | [[Livestream-Tracker#stream-notification-configuration]]
 | yt | youtube, ytconfig, youtubeconf, youtubeconfig | [[Livestream-Tracker#-youtube-tracker-configuration-with-youtube]] 
+| twitter | twit, twtr, twitr, twiter | [[Twitter-Tracker]]
 
 # Bot Configuration Package
 | Command | Aliases | Documentation
@@ -94,7 +95,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 # Meta Package
 | Command | Aliases | Documentation
 | ---     | ---     | ---
-| bot | botinfo, botstats, uptime | [[Bot-Meta-Commands#bot-info-command]]
+| bot | botinfo, botstats, uptime, version | [[Bot-Meta-Commands#bot-info-command]]
 | help | command, cmd, commandinfo | [[Bot-Meta-Commands#command-information]]
 | ping | pong | [[Bot-Meta-Commands#ping]]
 
