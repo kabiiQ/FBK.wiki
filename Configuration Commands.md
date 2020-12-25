@@ -83,6 +83,17 @@ The [streamcfg](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#configurat
 # [The `youtube` Command](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#Youtube-Tracker-Configuration)
 The `youtube` command allows you to configure notifications delivered by the YouTube tracker to a specific Discord channel. 
 
+# [The `twitter` Command](https://github.com/kabiiQ/FBK/wiki/Twitter-Tracker)
+The `twitter` command allows you to configure the Twitter tracker **for a specific Discord channel**, changing what types of Twitter activities trigger a bot message to be sent.
+
+# The `reactions` Command
+
+The `reactions` command currently only contains one option: changing reactionroles in a Discord channel to be "verification"/"clean" style. If the `clean` setting is enabled, when users react to a reaction role setup, the bot will remove the reaction after assigning/removing their role. This is helpful if users do not need to see how many users reacted to receive a role. This method is required for reaction roles with more than a few thousand reactions, as Discord may stop sending all the available reactions to users, seemingly   breaking the reaction channel. 
+
+| Setting | Type | Default Value
+| ---     | ---    | ---
+| clean | `toggle` | `disabled`
+
 # The `serverconfig` Command
 
 The `serverconfig` (or `guildfeatures`) command provides access to certain Discord server-wide features that you may want to edit for your specific server needs.

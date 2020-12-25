@@ -62,6 +62,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | streamcfg | ytcfg, youtubeconfig, ytconfig, streamcfg, streamconfig, twitchconfig, streamtracker, twitchtracker, configtwitch, twitchembed, streamembed, configstreams, twitchsettings, streamsettings | [[Livestream-Tracker#stream-notification-configuration]]
 | yt | youtube, ytconfig, youtubeconf, youtubeconfig | [[Livestream-Tracker#-youtube-tracker-configuration-with-youtube]] 
 | twitter | twit, twtr, twitr, twiter | [[Twitter-Tracker]]
+| reactions | reaction, reactioncfg | [[Configuration-Commands#the-reactions-command]]
 
 # Bot Configuration Package
 | Command | Aliases | Documentation
