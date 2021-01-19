@@ -96,7 +96,7 @@ The `reactions` command currently only contains one option: changing reactionrol
 
 # The `serverconfig` Command
 
-The `serverconfig` (or `guildfeatures`) command provides access to certain Discord server-wide features that you may want to edit for your specific server needs.
+The `serverconfig` (or `guildfeatures`) command provides access to certain server-wide features that you may want to edit for your specific server needs.
 
 ## Available options in `serverconfig`:
 
@@ -104,4 +104,5 @@ The `serverconfig` (or `guildfeatures`) command provides access to certain Disco
 | ---  | ---         | ---  | ---
 | reassign | This feature reassigns users their previous roles if they leave and rejoin your server. | `toggle` | `disabled`
 | urlinfo | If a Twitch channel is linked, this feature posts information on URLs posted in Twitch chat. | `toggle` | `disabled`
-| invites | Allows FBK to pull the server's active invite codes. This is required for invite-specific autoroles or invite codes to display in the user join log. | `toggle` | `enabled`
+| invites | Allows FBK to pull the server's active invite codes. This is required for invite-specific autoroles or invite codes to display in the user join log. This option may disable itself if FBK has access denied to server invites at any point. | `toggle` | `enabled`
+| publish | If enabled, messages from tracked targets (e.g. YouTube/Twitch/Twitter feeds) the bot posts in an Announcement channel will be "published" to subscribed servers automatically. | `toggle` | `disabled`

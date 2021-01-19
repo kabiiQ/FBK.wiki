@@ -136,6 +136,12 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | starboard set | none | [[Starboard#creating-a-starboard-starboard-set]]
 | starmessage | addstar, starboardmessage | [[Starboard#manually-adding-a-message-to-the-starboard-starmessage]]
 
+# Translator Package
+| Command | Aliases | Documentation
+| ---     | ---     | ---
+| translate | tl, tlate, transl | [[Translator#translating-text]]
+| setlang | targetlang, setlanguage, translateto, tltarget, setlocale | [[Translator#set-the-default-target-language]]
+
 # Twitch Package
 
 Undocumented package pending removal or finishing
