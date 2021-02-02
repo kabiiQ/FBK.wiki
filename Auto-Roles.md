@@ -131,13 +131,15 @@ A role can automatically be assigned to users reacting to a specific pre-configu
 
 This type of autorole allows you to set up a message that will allow users to add or remove a specific role from themselves using reactions. 
 
-When an autorole rule is created, the bot will add the reaction of your choice to the specified message. Users can add a reaction at any time to toggle their assignment to this single role. 
+When an autorole rule is created, the bot will add the reaction of your choice to the specified message. Users can add/remove a reaction at any time to toggle their assignment to this single role. 
 
 > 🙂 You can select the autorole's emoji from any basic emoji supported by Discord, or from custom server emotes. When using custom server emotes, the bot **must be in the server the emote is from.** As such, it is recommended to use only emotes from your own server. 
 
 ## Activating a reaction role message
 
-Command: `autorole reaction add <message ID> <emoji> <role ID or name>`
+Command: `autorole reaction add <message ID> <emoji> <role ID or name>` 
+
+Alternative command: `reactionrole add <message ID> <emoji> <role ID or name>`
 
 Command example: `autorole reaction add 680668971833491470 ❤️ Twitch Notifications`
 
@@ -149,7 +151,7 @@ Command example: `autorole reaction add 680668971833491470 ❤️ Twitch Notific
 
 ## Deactivating a reaction role message
 
-Command:  `autorole reaction remove <message ID> (emoji)`
+Command:  `autorole reaction remove <message ID> (emoji)` 
 
 Example: `autorole reaction remove 680668971833491470 ❤️`
 
@@ -162,3 +164,11 @@ Example: `autorole reaction remove 680668971833491470`
 ## Listing existing reaction role messages
 
 Command: `autorole reaction list`
+
+## Resetting the reaction counts 
+
+If there are too many reactions on a single message (this is several thousand), Discord may stop consistently sending enough reactions to make the channel work for reaction-roles. `autorole reaction reset` can be used to reset the reaction counts for this channel back to 0 to work around this.
+
+Another option is to run `reactioncfg clean enable` to automatically remove user reactions after they use the channel. This is not the default behavior as it is less user-friendly. Users going to the channel will not be able to see which reaction-roles they previously selected. 
+
+Manual emote count reset: `autorole reaction reset`
