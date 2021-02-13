@@ -13,8 +13,7 @@ The anime list tracker is a feature that, when enabled, allows users to track th
 #### ⚙️ Currently supported websites: 
 MyAnimeList.net
 <br />Kitsu.io (?)
-#### ⚙️Planned support for:
-anilist.co
+<br />anilist.co
 
 # Commands
 
@@ -36,9 +35,9 @@ If only the `anime` channel feature is enabled, the bot will assume the site nam
 | ---
 | `track myusername`
 | `track mal myusername`
-| `track kitsu myusername` (to target kitsu.io)
+| `track anilist myusername` (to target kitsu.io)
 | `track https://myanimelist.net/animelist/myusername`
-| `track https://kitsu.io/users/myusername`
+| `track https://anilist.co/user/myusername`
 
 
 ## Quick Setup Example
