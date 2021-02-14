@@ -38,6 +38,52 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | summon | join | [[Music-Player#playing-audio]]
 | volume | setvolume, vol | [[Music-Player#audio-manipulationfilters]]
 
+# Games Package
+| Command | Aliases | Documentation
+| ---     | ---     | --- 
+| c4 | connect4, 1v1* | | [[Games-(Connect-4)#starting-a-game]]
+
+# Reminder Package
+| Command | Aliases | Documentation
+| ---     | ---     | ---
+| cancel | cancelreminder, remindercancel | [[Utility-Commands#commands]]
+| remind | reminder, setreminder, remindme | [[Utility-Commands#commands]]
+
+# Echo Commands
+| Command | Aliases | Documentation
+| ---     | ---     | ---
+| addcommand | add-command, command-add, commandadd, newcommand, editcommand, command-edit, edit-command | [[Echo-Commands#creating-a-command-with-addcommand]]
+| echocommands | list-echocommands, echocommandlist | [[Echo-Commands#listing-existing-commands-with-echocommands]]
+| modcommand | mod-command, command-mod, commandmod, editmodcommand | Undocumented
+| removecommand | deldcommand, remcommand, deletecommand, remove-command | [[Echo-Commands#removing-a-command-with-removecommand]]
+
+# Tracker Package
+| Command | Aliases | Documentation
+| ---     | ---     | ---
+| follow | none | [[Livestream-Tracker#user-commands]]
+| mentionrole | setmentionrole, modifymentionrole, setmention | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
+| setfollow | followset, defaultfollow | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
+| track | none | [[Livestream-Tracker#user-commands]] [[Anime-List-Tracker#commands]]
+| unfollow | none | [[Livestream-Tracker#user-commands]]
+| usetracker | settracker, usetrack, settrack | [[Configuration#overriding-the-default-website-for-track-with-the-usetracker-command]]
+| rename | autorename, autoname, autochannelname | [[Livestream-Tracker#automatic-channel-renaming]]
+| tracked | listtracked, whotracked | [[Livestream-Tracker#listing-tracked-streams-with-tracked]]
+
+# Translator Package
+| Command | Aliases | Documentation
+| ---     | ---     | ---
+| translate | tl, tlate, transl | [[Translator#translating-text]]
+| setlang | targetlang, setlanguage, translateto, tltarget, setlocale | [[Translator#set-the-default-target-language]]
+
+# RNG Package
+| Command | Aliases | Documentation
+| ---     | ---     | ---
+| ask | question, 8ball, magic8ball, magic8 | [[RNG-Commands#the-ask-command]]
+| coinflip | flip, coin, coin-flip, flipcoin, headsortails | [[RNG-Commands#the-flip-command]]
+| garble | vinglish, pepega  | [[Other-Commands#garble-text-]]
+| pick | choose, select | [[RNG-Commands#the-pick-command]]
+| roll | random | [[RNG-Commands#the-roll-command]]
+
 # Role Package
 | Command | Aliases | Documentation
 | ---     | ---     | ---
@@ -49,6 +95,13 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | removeset | removeexclusiveset, removetrack | Undocumented
 | roles | selfroles, listselfroles, unlockedroles, listunlockedroles, availableroles, gimmeroles, iamroles, openroles | [[Command-Roles#listing-unlocked-roles-with-roles]]
 | unlock | unlockrole, enablerole, roleunlock | [[Command-Roles#unlocking-roles]]
+
+# Starboard Package
+| Command | Aliases | Documentation
+| ---     | ---     | ---
+| starboard | starboardsetup, setupstarboard, starboardconfig, starboardcfg, starbored, starredboard, starbord, star, sb | [[Starboard]]
+| starboard set | none | [[Starboard#creating-a-starboard-starboard-set]]
+| starmessage | addstar, starboardmessage | [[Starboard#manually-adding-a-message-to-the-starboard-starmessage]]
 
 # Feature Configuration Package
 | Command | Aliases | Documentation
@@ -73,26 +126,6 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | suffix | setsuffix, set-suffix, changesuffix | [[Configuration#changing-command-prefix-andor-suffix]]
 | whitelist | white-list | [[Configuration#using-a-command-blacklist-or-whitelist]]
 
-# Echo Commands
-| Command | Aliases | Documentation
-| ---     | ---     | ---
-| addcommand | add-command, command-add, commandadd, newcommand, editcommand, command-edit, edit-command | [[Echo-Commands#creating-a-command-with-addcommand]]
-| echocommands | list-echocommands, echocommandlist | [[Echo-Commands#listing-existing-commands-with-echocommands]]
-| modcommand | mod-command, command-mod, commandmod, editmodcommand | Undocumented
-| removecommand | deldcommand, remcommand, deletecommand, remove-command | [[Echo-Commands#removing-a-command-with-removecommand]]
-
-# Tracker Package
-| Command | Aliases | Documentation
-| ---     | ---     | ---
-| follow | none | [[Livestream-Tracker#user-commands]]
-| mentionrole | setmentionrole, modifymentionrole, setmention | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
-| setfollow | followset, defaultfollow | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
-| track | none | [[Livestream-Tracker#user-commands]] [[Anime-List-Tracker#commands]]
-| unfollow | none | [[Livestream-Tracker#user-commands]]
-| usetracker | settracker, usetrack, settrack | [[Configuration#overriding-the-default-website-for-track-with-the-usetracker-command]]
-| rename | autorename, autoname, autochannelname | [[Livestream-Tracker#automatic-channel-renaming]]
-| tracked | listtracked, whotracked | [[Livestream-Tracker#listing-tracked-streams-with-tracked]]
-
 # Meta Package
 | Command | Aliases | Documentation
 | ---     | ---     | ---
@@ -113,34 +146,6 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | purgefrom | purgeafter, cleanfrom, cleanafter, pruneafter | [[Purge-Messages#purging-by-specifying-the-first-message-id-to-delete-purgefrom]]
 | randomcolor | randomizecolor, newcolor | [[Moderation-Commands#randomizing-a-roles-color]]
 | slowmode | setslowmode, set-slowmode | [[Moderation-Commands#generic-moderation-commands]]
-
-# RNG Package
-| Command | Aliases | Documentation
-| ---     | ---     | ---
-| ask | question, 8ball, magic8ball, magic8 | [[RNG-Commands#the-ask-command]]
-| coinflip | flip, coin, coin-flip, flipcoin, headsortails | [[RNG-Commands#the-flip-command]]
-| garble | vinglish, pepega  | [[Other-Commands#garble-text-]]
-| pick | choose, select | [[RNG-Commands#the-pick-command]]
-| roll | random | [[RNG-Commands#the-roll-command]]
-
-# Reminder Package
-| Command | Aliases | Documentation
-| ---     | ---     | ---
-| cancel | cancelreminder, remindercancel | [[Utility-Commands#commands]]
-| remind | reminder, setreminder, remindme | [[Utility-Commands#commands]]
-
-# Starboard Package
-| Command | Aliases | Documentation
-| ---     | ---     | ---
-| starboard | starboardsetup, setupstarboard, starboardconfig, starboardcfg, starbored, starredboard, starbord, star, sb | [[Starboard]]
-| starboard set | none | [[Starboard#creating-a-starboard-starboard-set]]
-| starmessage | addstar, starboardmessage | [[Starboard#manually-adding-a-message-to-the-starboard-starmessage]]
-
-# Translator Package
-| Command | Aliases | Documentation
-| ---     | ---     | ---
-| translate | tl, tlate, transl | [[Translator#translating-text]]
-| setlang | targetlang, setlanguage, translateto, tltarget, setlocale | [[Translator#set-the-default-target-language]]
 
 # Twitch Package
 
@@ -179,11 +184,6 @@ Undocumented package pending removal or finishing
 | ---     | ---     | ---
 | emojify | regional, letters, emojiletters, emojiletter, regionalindicator, emojitext, textemoji, textemojis, textmoji, textmojis | [[Other-Commands#text-to-regional-indicator-emoji-]]
 | temp | tempchannel, createtemp, createtempchannel, temporarychannel, tempchan, temporarychan | [[Utility-Commands#creating-a-temporary-voice-channel-with-temp]]
-
-# Games Package
-| Command | Aliases | Documentation
-| ---     | ---     | --- 
-| c4 | connect4, 1v1* | | [[Games-(Connect-4)#starting-a-game]]
 
 # Bot Admin Package
 | Command | Aliases | Documentation
