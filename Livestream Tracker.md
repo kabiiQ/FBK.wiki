@@ -3,6 +3,8 @@
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
 > To enable the livestream tracker in the current channel, a channel moderator can simply execute the command **feature twitch enable** and/or **feature yt enable**. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
+>
+> If the bot does not have permissions to send messages in a tracker channel, the feature will be automatically disabled and can be manually re-enabled.
 
 > ❗️ **Warning on overloading channel features**
 > 

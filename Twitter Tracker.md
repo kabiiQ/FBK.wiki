@@ -1,8 +1,10 @@
-> 📭 Twitter Tracker
+# 📭 Twitter Tracker
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
 > To enable the twitter tracker in the current channel, a channel moderator can simply execute the command **feature twitter enable**. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
+>
+> If the bot does not have permissions to send messages in a tracker channel, the feature will be automatically disabled and can be manually re-enabled.
 
 > ❗️ **Warning on overloading channel features**
 > 
@@ -28,6 +30,8 @@ The Twitter tracker is a feature that, when enabled, allows users to track any T
 Configuration for the Twitter tracker is accessible through the `twitter` command. This command works the same as other [[Configuration Commands]]. For example, **twitter list** will view the current settings without editing, and **twitter** on its own will provide an **interactive embed** to set up the tracker.
 
 > 🔒 Modifying the Twitter tracker only affects the **current channel** and thus requires the `Manage Channel` permission.
+
+> 🙈 If you want to display the contents of Tweets marked as NSFW/'potentially sensitive', you must mark the channel NSFW in its channel settings within Discord.
 
 These settings are all of type `toggle` and allow you to adjust the content included in the notification message when a Twitter feed is updated.
 

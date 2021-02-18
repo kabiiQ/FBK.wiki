@@ -5,6 +5,7 @@
 
 "Logging" channels are channels that FBK will post a message in when chosen events occur. You can edit which events are posted in each channel with the `log` command.
 
+> 🔒 If the bot does not have permissions to send messages in a log channel, the feature will be automatically disabled and can be manually re-enabled.
 
 # Setup
 The `log` command works the same as other Configuration commands. For example, **log list** will view current channel settings without editing.
