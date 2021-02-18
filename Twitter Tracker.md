@@ -12,7 +12,7 @@ The Twitter tracker is a feature that, when enabled, allows users to track any T
 
 # User Commands
 
-> 🔓 Once the feature is enabled in a channel, any user can track Twitter feeds in that channel. You can limit the users who have access to track by creating a channel for feeds and restricting the `Send Messages` Discord permission.
+> 🔒 Once the feature is enabled in a channel, channel moderators (Manage Messages permission) can track twitter feeds. Tracking can be enabled for all users by running `feature lock disable`
 
 | Command | Description | Usage Example
 | ---     | ---         | ---
@@ -35,5 +35,5 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | ---           | ---         | ---
 | tweets | If enabled, an update will be posted when tracked Twitter feeds post a `normal Tweet`. | `enabled`
 | quote | If enabled, an update will be posted when tracked Twitter feeds `quote tweet` other users. | `enabled`
-| reply | If enabled, an update will be posted when tracked Twitter feeds post a `reply` to a Tweet. | `enabled`
+| reply | If enabled, an update will be posted when tracked Twitter feeds post a `reply` to a Tweet. | `disabled`
 | rt | If enabled, an update will be posted when tracked Twitter feeds retweet other users. | `disabled`

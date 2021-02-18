@@ -17,7 +17,7 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 
 # User Commands
 
-> 🔓 Once the feature is enabled in a channel, any user can track livestreams in that channel. You can limit the users who have access by creating a channel for streams and restricting the `Send Messages` Discord permission.
+> 🔒 Once the feature is enabled in a channel, channel moderators (Manage Messages permission) can track streams. Tracking can be enabled for all users by running `feature lock disable`
 
 | Command | Description | Usage Example
 | ---     | ---         | ---

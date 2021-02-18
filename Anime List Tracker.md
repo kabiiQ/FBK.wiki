@@ -17,7 +17,7 @@ MyAnimeList.net
 
 # Commands
 
-> 🔓 Once the feature is enabled in a channel, any user can track their list in the channel. You can limit the users who have access by creating a channel for anime lists and restricting the `Send Messages` Discord permission.
+> 🔓 Once the feature is enabled in a channel, the track command is automatically unlocked so that any user can track their list in the channel. You can limit the users who have access by restricting the `Send Messages` permission to the anime list channel, or by running `feature lock enable`
 
 <hr />
 
