@@ -72,7 +72,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 # Translator Package
 | Command | Aliases | Documentation
 | ---     | ---     | ---
-| translate | tl, tlate, transl | [[Translator#translating-text]]
+| translate | tl, tlate, transl | [[Translator#simple-translation-to-your-default-language-with-translate-most-common]]
 | setlang | targetlang, setlanguage, translateto, tltarget, setlocale | [[Translator#set-the-default-target-language]]
 
 # RNG Package
@@ -111,7 +111,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | listtracker | animetracker, malconfig, animeconfig, mangaconfig, animelistconfig, trackerconfig, kitsuconfig | [[Anime-List-Tracker#configuration]]
 | log | botlog, editlog, editbotlog, botlogedit, modlog, editmodlog, edit-modlog, edit-botlog | [[Moderation-Logs]]
 | musicbot | musicconfig, musicsetup, music, musicsettings | [[Music-Player#configuration]]
-| serverconfig | configserver, guildconfig, configureguild, configureserver, guildsettings, guildfeatures | [[Configuration-Commands#the-serverconfig-command]]
+| serverconfig | configserver, guildconfig, configureguild, configureserver, guildsettings, guildfeatures, servercfg | [[Configuration-Commands#the-serverconfig-command]]
 | streamcfg | ytcfg, youtubeconfig, ytconfig, streamcfg, streamconfig, twitchconfig, streamtracker, twitchtracker, configtwitch, twitchembed, streamembed, configstreams, twitchsettings, streamsettings | [[Livestream-Tracker#stream-notification-configuration]]
 | yt | youtube, ytconfig, youtubeconf, youtubeconfig | [[Livestream-Tracker#-youtube-tracker-configuration-with-youtube]] 
 | twitter | twit, twtr, twitr, twiter | [[Twitter-Tracker]]

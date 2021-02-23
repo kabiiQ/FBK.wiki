@@ -75,7 +75,7 @@ Usage: `channels`
 
 # [The `log` Command](Moderation-Logs#available-loggers-for-setup-through-the-log-command)
 
-(`log`)[Moderation-Logs#available-loggers-for-setup-through-the-log-command] allows you to register a channel to receive moderation logs, and add or remove which types of logs will be sent to it.
+[`log`](Moderation-Logs#available-loggers-for-setup-through-the-log-command) allows you to register a channel to receive moderation logs, and add or remove which types of logs will be sent to it.
 
 # [The `streamcfg` Command](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#configuration)
 
@@ -95,11 +95,11 @@ The `reactions` command currently only contains one option: changing reactionrol
 | ---     | ---    | ---
 | clean | `toggle` | `disabled`
 
-# The `serverconfig` Command
+# The `servercfg` Command
 
-The `serverconfig` (or `guildfeatures`) command provides access to certain server-wide features that you may want to edit for your specific server needs.
+The `servercfg` (or `guildfeatures`) command provides access to certain server-wide features that you may want to edit for your specific server needs.
 
-## Available options in `serverconfig`:
+## Available options in `servercfg`:
 
 | Setting | Description | Type | Default Value
 | ---  | ---         | ---  | ---
@@ -107,3 +107,4 @@ The `serverconfig` (or `guildfeatures`) command provides access to certain serve
 | urlinfo | If a Twitch channel is linked, this feature posts information on URLs posted in Twitch chat. | `toggle` | `disabled`
 | invites | Allows FBK to pull the server's active invite codes. This is required for invite-specific autoroles or invite codes to display in the user join log. This option may disable itself if FBK has access denied to server invites at any point. | `toggle` | `enabled`
 | publish | If enabled, messages from tracked targets (e.g. YouTube/Twitch/Twitter feeds) the bot posts in an Announcement channel will be "published" to subscribed servers automatically. | `toggle` | `disabled`
+| reactiontl | If enabled, users can react to messages with the 🗣 emoji to request a translation. | `toggle` | `enabled`

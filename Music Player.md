@@ -53,6 +53,8 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 | bass | Apply a bass boost to this track. Specify the boost as a percentage or decimal between 0 and 100% maximum supported boost. `bass 0` removes the boost. | `bass 100` or `bass 1`
 | dt | Applies a preset equivalent to `speed 125`. (This matches the speed songs are heard when using the double time ["DT"] mod in osu!) | `dt`
 | nc | Applies a preset equivalent to `speed 125` + `pitch 125`. (This matches how songs are heard when using the nightcore ["NC"] mod in osu!) | `nc`
+| rotate | Applies a 3d audio effect where the audio rotates 'around' the listener. Note that not all clients receive stereo audio from Discord, such as Android. The rotation effect can be sped up by specifying a speed, the default is `.25`. | `rotate` or `rotate .25`
+| karaoke | (EXPERIMENTAL) | `karaoke`
 | reset | Removes all active filters except volume to return audio to normal. | `reset`
 
 
