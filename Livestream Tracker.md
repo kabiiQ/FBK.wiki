@@ -25,9 +25,8 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 | ---     | ---         | ---
 | track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. If a username is provided, the bot will assume **Twitch** is the target, if not specified. | `track kabiiTV` <br /> `track UCXuqSBlHAE6Xw-yeJA0Tunw` <br /> `track yt LinusTechTips` <br /> `track https://twitch.tv/kabiitv`
 | untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitch kabii` <br /> `untrack https://twitch.tv/kabiiTV`
-| follow | "Follow" a tracked livestream. You will be assigned a role that will be mentioned when the stream goes live. <br /> This requires the bot to have the `Manage Roles` permission. <br /> <br /> If the server has a **default** stream, users can use this command without specifying the stream name, and can use the command in any channel. | `follow` (to follow **default** channel) <br /> `follow kabiiTV` <br /> `follow UCXuqSBlHAE6Xw-yeJA0Tunw`
-| unfollow | Un-"follow" a tracked livestream if you no longer wish to be mentioned when the stream goes live. Removes the relevant role from you. | `unfollow` (to unfollow **default** channel) <br /> `unfollow kabiiTV` <br /> `unfollow UCXuqSBlHAE6Xw-yeJA0Tunw`
-| twitch | View current Twitch stream information. This type of message will not update or otherwise 'track' the livestream. | `twitch` <br /> `twitch dyrus`
+| trackvid | (YouTube-specific) Track a specific upcoming YouTube livestream and receive a ping reminder when it goes live. Optionally specify a role name or ID to instead ping a role when this stream goes live. | `trackvid 7Ltt-dTAUKH` <br /> `trackvid 7Ltt-dTAUKH Yall` (To ping role "Yall")
+| twitch | (Twitch-Specific) View current Twitch stream information. This type of message will not update or otherwise 'track' the livestream. | `twitch` <br /> `twitch dyrus`
 
 ## Quick Setup Example
 
@@ -74,6 +73,8 @@ The bot can be configured to rename your Discord channel where streams are track
 > ❗ When any streams are live, the channel name will be set to `<prefix><marks><suffix>`.
 >
 > When no tracked streams are live, the channel name will be reset. (configurable with `streamcfg notlive`)
+>
+> NOTE that the characters that can be used in Discord channel names are highly restricted. Most special characters (,./\\[]()!#$:+- (SPACES) and  many more) can not be in a channel name. However, emojis and various nonlatin characters do work. I do not have a full reference of disallowed characters, so if these are used the renaming will simply fail. The bot can not put any characters in a channel name which you are not able to do manually. 
 
 ## Enabling/Disabling Channel Rename Feature
 
@@ -118,11 +119,11 @@ You can view existing configurations using `streamcfg marks`.
 
 # Content Creator Example: Setting a Default Channel
 
-For some servers relating to a content creator, it is likely more useful to restrict livestream announcements to your own stream.
+For some servers relating to a content creator, it is likely more useful to restrict livestream announcements to your own stream. 
 
-To set up the bot for this use case, enable the `stream` feature in your stream announcements channel (where members can not send messages), then `track` your stream in that channel. Users will not be able to track other streams if they can not talk in this channel.
+To set up the bot for this use case, enable the `stream` feature in your stream announcements channel, then `track` your stream in that channel. 
 
-Then, use the `setfollow` command detailed below to set your stream as the default. Users can now use the `follow` command in any channel to receive a mention when your stream goes live. 
+Then, use the `setfollow` command detailed below to set your stream as the default. Users can now use the `follow` command in any channel to receive a mention when your stream goes live. It is generally more intuitive to instead set up a reaction-role to provide such a role. 
 
 The `setmention` command can be used if you have an existing role you would like mentioned instead of the initially empty bot-created role. 
 
@@ -157,3 +158,5 @@ The `tracked` command will list all ;track'ed targets (yt, twitch, myanimelist).
 ## Stream Notification Example
 
 ## Post-stream `summary` (with `setmention` configured)
+
+![](https://i.imgur.com/Ke6KrMu.png)

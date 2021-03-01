@@ -48,7 +48,7 @@ To view an interactive embed within Discord to change enabled features, simply r
 | ---  | ---         | ---  | ---
 | anime | Enables the anime list tracker feature in this channel, allowing users to track their anime lists and have any updates posted automatically in the channel by the bot. | `toggle`  | `disabled`
 | twitch | Enables the twitch.tv livestream tracker feature in this Discord channel, allowing users to track any Twitch channel and have information posted in this Discord channel when those streams are ilve. | `toggle` | `disabled`
-| yt | Enables the YouTube channel tracker in this Discord channel, allowing users to track any YouTube channel and have information posted in this Discord channel when streams go live, are upcoming, or when videos are uploaded. 
+| yt | Enables the YouTube channel tracker in this Discord channel, allowing users to track any YouTube channel and have information posted in this Discord channel when streams go live, are upcoming, or when videos are uploaded. | `toggle` | `disabled`
 | music | Enables music bot commands to be used in this channel. | `toggle` | `disabled`
 | temp | Enables temporary voice channel creation from the **temp** command in this channel. | `toggle` | `disabled`
 | log | Enables moderation logs in this channel. This is automatically enabled through the **log** command, so this property should not be touched unless you want to disable all logs to a channel. | `toggle` | `disabled` <br /> (but automatically enabled by using **log** command)

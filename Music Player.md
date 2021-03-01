@@ -3,6 +3,8 @@
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
 > To enable music commands in the current channel, a channel moderator can simply execute the command **feature music enable**. To learn more about changing the bot's configurations check out Configuration Commands. 
+>
+> At this time, moderators (who could enable the feature themselves) are able to run `music` commands without enabling the feature. 
 
 ## Required Permissions
 

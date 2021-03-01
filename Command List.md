@@ -17,7 +17,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | nightcore | nc | [[Music-Player#audio-manipulationfilters]]
 | pause | pausequeue | [[Music-Player#queue-manipulation]]
 | pitch | setpitch, playbackpitch | [[Music-Player#audio-manipulationfilters]]
-| play | addsong, queuesong | [[Music-Player#playing-audio]]
+| play | p, addsong, queuesong | [[Music-Player#playing-audio]]
 | playfrom | playfromsource, usesource | Undocumented
 | playlist | listplay | [[Music-Player#playing-audio]]
 | playnext | queuenext | [[Music-Player#playing-audio]]
@@ -60,11 +60,11 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 # Tracker Package
 | Command | Aliases | Documentation
 | ---     | ---     | ---
-| follow | none | [[Livestream-Tracker#user-commands]]
+| follow | none | Undocumented, pending removal
+| unfollow | none | Undocumented, pending removal
 | mentionrole | setmentionrole, modifymentionrole, setmention | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
 | setfollow | followset, defaultfollow | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
 | track | none | [[Livestream-Tracker#user-commands]] [[Anime-List-Tracker#commands]]
-| unfollow | none | [[Livestream-Tracker#user-commands]]
 | usetracker | settracker, usetrack, settrack | [[Configuration#overriding-the-default-website-for-track-with-the-usetracker-command]]
 | rename | autorename, autoname, autochannelname | [[Livestream-Tracker#automatic-channel-renaming]]
 | tracked | listtracked, whotracked | [[Livestream-Tracker#listing-tracked-streams-with-tracked]]
@@ -72,7 +72,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 # Translator Package
 | Command | Aliases | Documentation
 | ---     | ---     | ---
-| translate | tl, tlate, transl | [[Translator#simple-translation-to-your-default-language-with-translate-most-common]]
+| translate | t, tl, tlate, transl | [[Translator#simple-translation-to-your-default-language-with-translate-most-common]]
 | setlang | targetlang, setlanguage, translateto, tltarget, setlocale | [[Translator#set-the-default-target-language]]
 
 # RNG Package
@@ -173,7 +173,7 @@ Undocumented package pending removal or finishing
 | icon | guildicon, guildavatar, guildimage, image | [[Discord-Info-Commands#get-server-icon]]
 | id | none | [[Discord-Info-Commands#get-a-users-discord-id]]
 | ids | getids, allids, roleids | [[Discord-Info-Commands#get-all-ids-in-a-server]]
-| role | gimme, iam, iamnot, give, assign, self, selfrole, toggle, togglerole, roletoggle | [[Command-Roles#allowing-users-to-self-assign-roles]]
+| role | gimme, iam, iamnot, give, assign, self, selfrole, togglerole, roletoggle | [[Command-Roles#allowing-users-to-self-assign-roles]]
 | screenshare | screen-share, share, sharescreen, screanshare | [[Utility-Commands#screenshare]]
 | server | serverinfo, guild, guildinfo | [[Discord-Info-Commands#get-server-info]]
 | timestamp | snowflakedate, checktimestamp, gettimestamp, timeof, timestampof, snowflaketime | [[Discord-Info-Commands#-get-the-timestamp-for-any-discord-id-snowflake]]
