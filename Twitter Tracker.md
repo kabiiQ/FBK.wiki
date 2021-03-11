@@ -41,4 +41,4 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | quote | If enabled, an update will be posted when tracked Twitter feeds `quote tweet` other users. | `enabled`
 | reply | If enabled, an update will be posted when tracked Twitter feeds post a `reply` to a Tweet. | `disabled`
 | rt | If enabled, an update will be posted when tracked Twitter feeds retweet other users. | `disabled`
-| translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be removed in the future. | `disabled`
+| translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `disabled`

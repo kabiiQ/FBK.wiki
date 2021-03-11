@@ -23,7 +23,7 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 
 | Command | Description | Usage Example
 | ---     | ---         | ---
-| track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. If a username is provided, the bot will assume **Twitch** is the target, if not specified. | `track kabiiTV` <br /> `track UCXuqSBlHAE6Xw-yeJA0Tunw` <br /> `track yt LinusTechTips` <br /> `track https://twitch.tv/kabiitv`
+| track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. <br /> <br />If a username is provided, the bot will assume another enabled tracker, such as **Twitch** or **Twitter**, was the intended target. <br /> Generally, YouTube channels can **NOT be tracked by username**. New YouTube "usernames" are not directly searchable through the YouTube API. <br />A YouTube URL such as `http://youtube.com/c/kabiiTV` will **NOT WORK**. Ensure you are using the 24-digit channel ID, for example `UC023Ti_L0wTJo6os1Bmuaew` <br/><br/> (Technically, very old YT channels with true usernames are trackable by name: `track yt LinusTechTips` will work) | `track kabiiTV` <br /> `track UCXuqSBlHAE6Xw-yeJA0Tunw` <br /> `track https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw` <br /> `track https://twitch.tv/kabiitv`
 | untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitch kabii` <br /> `untrack https://twitch.tv/kabiiTV`
 | trackvid | (YouTube-specific) Track a specific upcoming YouTube livestream and receive a ping reminder when it goes live. Optionally specify a role name or ID to instead ping a role when this stream goes live. | `trackvid 7Ltt-dTAUKH` <br /> `trackvid 7Ltt-dTAUKH Yall` (To ping role "Yall")
 | twitch | (Twitch-Specific) View current Twitch stream information. This type of message will not update or otherwise 'track' the livestream. | `twitch` <br /> `twitch dyrus`
@@ -31,6 +31,23 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 ## Quick Setup Example
 
 ![](https://i.imgur.com/H7Sb8PU.png)
+
+
+# 🔔 Pinging a Role with `setmention`
+
+To have a role mentioned when a channel goes live or uploads a video (YT), you can use `setmention`. 
+
+The role must already exist. This allows you to use an existing role in your server or create a new one for this purpose before running this command.
+
+Usage: `setmention (twitch/yt) <stream ID> <role name/ID or "none" to remove>`
+The site name may not need to be specified unless it can not be automatically determined, as described above in the `track` command.
+
+Example: `setmention kabiiTV Live` to mention the role `Live` when tracked Twitch stream `kabiiTV` goes live. 
+
+Example: `setmention UC1opHUrw8rvnsadT-iGp7Cg Aqua ⚓` to mention the role `Aqua ⚓` for their YouTube activities.
+
+Example: `setmention kabiiTV none` to no longer mention and role when `kabiiTV` goes live. 
+
 
 # ❗❗ YouTube Tracker Configuration with `youtube`
 
@@ -46,8 +63,7 @@ The settings specific to YouTube channel tracking can be configured using the `y
 | creation | If enabled, a notification will be made when tracked channels create and initially schedule a future live stream event. | `toggle` | `false`
 | summary | This feature does not function yet. | `duration` | `null`
 | upcoming | If this value is set, a notification will be made when a tracked channel has an upcoming stream within the specified `duration`. For example, set `upcoming` to `1h` to include any streams going live in the next hour. Use `youtube upcoming reset` to reset this value and disable the summary feature. | `duration` | `null`
-| `summaryChannel` | If this value is set, `notice` and `summary` messages will be posted into an alternate channel. To set this value, use `youtube summarychannel #targetChannel`. To revert this and deliver `upcoming` messages to the normal tracker channel, use `youtube summarychannel reset`. 
-
+| summaryChannel | If this value is set, `notice` and `summary` messages will be posted into an alternate channel. To set this value, use `youtube summarychannel #targetChannel`. To revert this and deliver `upcoming` messages to the normal tracker channel, use `youtube summarychannel reset`. 
 
 # Stream Notification Configuration
 
@@ -62,7 +78,7 @@ These settings are all of type `toggle` and allow you adjust the content include
 | thumbnail | If enabled, the stream announcement will feature a stream thumbnail. | `enabled`
 | summary | If enabled, stream announcements will be changed to a stream summary when the stream ends. <br />If disabled, the announcement will be deleted when the stream ends. | `enabled`
 | viewers | If enabled, the stream summary will include the peak and average viewer counts. <br /> **summary** must be enabled. | `enabled`
-| game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. | `enabled`
+| game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. Twitch only. | `enabled`
 
 <hr />
 
@@ -101,6 +117,8 @@ For channels with multiple streams tracked, the best way to represent this is us
 
 Adding emoji to represent streams can be done with `streamcfg set`. 
 
+Remember that the channel name will be formatted as `<prefix><live marks><suffix>`.
+
 Usage: `streamcfg set <target stream> <emoji>`
 
 Example: `streamcfg set UCdn5BQ06XqgXoAxIhbqw5Rg 🌽`
@@ -117,32 +135,11 @@ You can view existing configurations using `streamcfg marks`.
 
 <hr />
 
-# Content Creator Example: Setting a Default Channel
-
-For some servers relating to a content creator, it is likely more useful to restrict livestream announcements to your own stream. 
-
-To set up the bot for this use case, enable the `stream` feature in your stream announcements channel, then `track` your stream in that channel. 
-
-Then, use the `setfollow` command detailed below to set your stream as the default. Users can now use the `follow` command in any channel to receive a mention when your stream goes live. It is generally more intuitive to instead set up a reaction-role to provide such a role. 
-
-The `setmention` command can be used if you have an existing role you would like mentioned instead of the initially empty bot-created role. 
-
-# Default Channel Commands
-
-| Command | Description | Usage Example
-| ---     | ---         | ---
-| setfollow | Set a stream as the **default** channel in this server. Users will be able to "follow" this channel by simply using the `follow` command in any channel. | `setfollow kabiiTV` <br /> `setfollow twitch kabiiTV` <br /> `setfollow none` 
-| setmention | Set the role to be mentioned when a stream goes live. A new role is automatically created when a user follows a stream, so this command is not required unless you have an existing roile you would like to use for livestream announcements. <br /> | `setmention (twitch/yt) kabiiTV <role ID>` <br /> `setmention kabiiTV <role ID>`
-
-## Example of 'default' follow target:
-
-![](https://i.imgur.com/9x3ux8q.png)
-
 # Listing Tracked Streams with `tracked`
 
 The `tracked` command will list all ;track'ed targets (yt, twitch, myanimelist).
 
-<br /><br />
+<br /><hr />
 
 # Twitch Demonstration
 ## Stream Notification Example

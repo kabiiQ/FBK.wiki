@@ -60,8 +60,6 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 # Tracker Package
 | Command | Aliases | Documentation
 | ---     | ---     | ---
-| follow | none | Undocumented, pending removal
-| unfollow | none | Undocumented, pending removal
 | mentionrole | setmentionrole, modifymentionrole, setmention | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
 | setfollow | followset, defaultfollow | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
 | track | none | [[Livestream-Tracker#user-commands]] [[Anime-List-Tracker#commands]]
@@ -111,11 +109,12 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | listtracker | animetracker, malconfig, animeconfig, mangaconfig, animelistconfig, trackerconfig, kitsuconfig | [[Anime-List-Tracker#configuration]]
 | log | botlog, editlog, editbotlog, botlogedit, modlog, editmodlog, edit-modlog, edit-botlog | [[Moderation-Logs]]
 | musicbot | musicconfig, musicsetup, music, musicsettings | [[Music-Player#configuration]]
-| serverconfig | configserver, guildconfig, configureguild, configureserver, guildsettings, guildfeatures, servercfg | [[Configuration-Commands#the-serverconfig-command]]
+| serverconfig | configserver, guildconfig, configureguild, configureserver, guildsettings, guildfeatures, servercfg, guildcfg | [[Configuration-Commands#the-serverconfig-command]]
 | streamcfg | ytcfg, youtubeconfig, ytconfig, streamcfg, streamconfig, twitchconfig, streamtracker, twitchtracker, configtwitch, twitchembed, streamembed, configstreams, twitchsettings, streamsettings | [[Livestream-Tracker#stream-notification-configuration]]
 | yt | youtube, ytconfig, youtubeconf, youtubeconfig | [[Livestream-Tracker#-youtube-tracker-configuration-with-youtube]] 
 | twitter | twit, twtr, twitr, twiter | [[Twitter-Tracker]]
 | reactions | reaction, reactioncfg | [[Configuration-Commands#the-reactions-command]]
+
 
 # Bot Configuration Package
 | Command | Aliases | Documentation

@@ -97,7 +97,7 @@ The `reactions` command currently only contains one option: changing reactionrol
 
 # The `servercfg` Command
 
-The `servercfg` (or `guildfeatures`) command provides access to certain server-wide features that you may want to edit for your specific server needs.
+The `servercfg` (or `guildcfg`, `guildsettings`) command provides access to certain server-wide features that you may want to edit for your specific server needs.
 
 ## Available options in `servercfg`:
 
