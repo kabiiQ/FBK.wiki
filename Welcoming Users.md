@@ -39,6 +39,10 @@ The `message` and `subtext` support variables. When a welcome message is generat
 | &mention | Mention the user who joined the server. Will only "ping" the user if used in `message`, as mentions in Discord embeds do not actually ping.
 | &count | The current member count of the server. Can also be interpreted as member "number": `You are member #&count`
 
+# Testing Welcomer Configuration
+
+The current welcomer configuration can be tested without requiring a user to join the server by running the command `welcome test`. This command will simulate that the user running it has just joined the server.
+
 # Resulting Welcome Styles
 
 Based on the configuration table above, the bot will generate a welcome message when users join your server. 
