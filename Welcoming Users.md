@@ -21,7 +21,7 @@ See the bottom of this wiki page for visual examples of welcomer configurations.
 | Property Name | Description | Type | Default Value | Applies To 
 | ---           | ---         | ---  | ---           | ---
 | message | The message that will be sent as TEXT when a user joins the server. <br />Plain-text allows this field to support **@mentioning** the user who has joined. This field will always be included if it is configured. See below for the variables that can be inserted into this message. | `string` | not set | `TEXT`
-| image | If this is set to a valid image, the welcomer will generate a custom welcome image for users joining the server. | `image` | not set | `IMAGE`
+| image | If this is set to a valid image, the welcomer will generate a custom welcome image for users joining the server. You can set this field to a direct image upload to Discord. | `image` | not set | `IMAGE`
 | color | The color used for text on a generated welcome image. | `color` | `#FFFFFF` (white) | `IMAGE`
 | tagline | A (very short) message that will be prominent in the welcome image/embed. This is not used if neither an image or embed is enabled. | `string` | WELCOME | `IMAGE|EMBED`
 | subtext | Additional text which will be placed on the bottom of the generated welcome image/embed. <br />See below for the variables that can be inserted into this message. | `string` | Welcome to the server! | `IMAGE|EMBED`
@@ -41,7 +41,7 @@ The `message` and `subtext` support variables. When a welcome message is generat
 
 # Testing Welcomer Configuration
 
-The current welcomer configuration can be tested without requiring a user to join the server by running the command `welcome test`. This command will simulate that the user running it has just joined the server.
+The current welcomer configuration can be tested without requiring a user to join the server by running the command `welcome test`. This command will simulate that the user running it has just joined the server. 
 
 # Resulting Welcome Styles
 
@@ -49,14 +49,24 @@ Based on the configuration table above, the bot will generate a welcome message 
 
     This information repeats the configuration table above in a more visual manner.
 
-If `message` is set, it will be sent as text, with any variables replaced by values corresponding to the user who joined the server.
+1. If `message` is set, it will be sent as text, with any variables replaced by values corresponding to the user who joined the server.
 
-<image>
+2. If ONLY `message` is set by disabling all other options, a simple welcome text message will be generated and used.
 
-If `image` is set, a **custom welcome image** will be generated and used. 
+##### Only Text Config/Example (other fields disabled/cleared)
 
-<image>
+![](https://i.imgur.com/OlRMo2Y.png)
 
-If `image` is NOT set, AND at least one `EMBED` property is set/enabled, a Discord embed will be generated and used.
+3. If at **least** `image` is set, a **custom welcome image** will be generated and used. 
 
-<image>
+##### Image Config/Example (other fields set to default)
+
+![](https://i.imgur.com/ANqxHo4.png)
+
+##### Color-Altered Example
+
+![](https://i.imgur.com/jhiucxn.png)
+
+4. If `image` is NOT set, AND at least one `EMBED` property is set/enabled, a Discord **embed** will be generated and used.
+
+![](https://i.imgur.com/eT2wVnN.png)
