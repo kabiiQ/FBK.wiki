@@ -25,7 +25,7 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 | search | `None`* | Searches for a track by name, displaying the top results and allowing you to select the correct track to play without leaving Discord. To search SoundCloud, specify `sc` as the source. If no valid source is specified in the command (or if the `yt` source is used), **YouTube** will be searched. | `search never gonna give you up` <br /> `search sc never gonna give you up`
 | playlist | `None`* | Add all tracks from a YouTube or other supported playlist to the queue. 
 | replay | `None`* | Add the currently playing track to the end of the queue. | `replay`
-| fplay | `Manage Messages` | Immediately start playing a track, interrupting anything currently playing. **If a track was interrupted**, it will be resumed afterwards. | `fplay dQw4w9WgXcQ`
+| fplay | `Manage Messages` | Immediately start playing a track, interrupting anything currently playing. If a track was interrupted, it will be resumed afterwards. | `fplay dQw4w9WgXcQ`
 | playnext | `Manage Messages` | Add a track to the front of the queue ("skipping in line") to be played next. | `playnext dQw4w9WgXcQ`
 | summon | `None` | Manually summon the bot to your voice channel. Prefer the auto-join within the `play` command. | `summon`
 
@@ -87,7 +87,7 @@ Music specific configuration is generally accessible though the **musicbot** com
 ## Cleanup
 | Property Name | Description | Type | Default Value
 | ---           | ---         | ---  | ---  
-| `clean` | Deletes relevant Now Playing annoucnements for a song when it stops playing. | `toggle` | `enabled`
+| `clean` | Deletes relevant Now Playing notifications for a song when it stops playing. | `toggle` | `enabled`
 | `cleanuser` | Additionally deletes the user's command message. <br /> Requires the **bot** to have `Manage Messages` permissions in the command channel to delete other user messages. | `toggle` | `disabled`
 
 
