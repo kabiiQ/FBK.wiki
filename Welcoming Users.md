@@ -67,7 +67,6 @@ Based on the configuration table above, the bot will generate a welcome message 
 ### Color-Altered Example
 
 ![](https://i.imgur.com/1qBAkhP.png)
-![](https://i.imgur.com/9kajo7A.png)
 
 ### Embed-Only Example (same fields as image, but with `image` unset)
 
