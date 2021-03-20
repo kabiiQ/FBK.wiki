@@ -61,9 +61,9 @@ The settings specific to YouTube channel tracking can be configured using the `y
 | uploads | If enabled, a notification will be made when tracked channels post/upload a new video to YouTube. | `toggle` | `enabled`
 | premieres | If enabled, a notification will be made when a premiere begins on a tracked channel. | `toggle` | `enabled`
 | creation | If enabled, a notification will be made when tracked channels create and initially schedule a future live stream event. | `toggle` | `false`
-| summary | This feature does not function yet. | `duration` | `null`
-| upcoming | If this value is set, a notification will be made when a tracked channel has an upcoming stream within the specified `duration`. For example, set `upcoming` to `1h` to include any streams going live in the next hour. Use `youtube upcoming reset` to reset this value and disable the summary feature. | `duration` | `null`
-| summaryChannel | If this value is set, `notice` and `summary` messages will be posted into an alternate channel. To set this value, use `youtube summarychannel #targetChannel`. To revert this and deliver `upcoming` messages to the normal tracker channel, use `youtube summarychannel remove`. 
+| summary | This feature does not function yet. | `duration` | not set
+| upcoming | If this value is set, a notification will be made when a tracked channel has an upcoming stream within the specified `duration`. For example, set `upcoming` to `1h` to include any streams going live in the next hour. Use `youtube upcoming reset` to reset this value and disable the summary feature. | `duration` | not set
+| upcomingChannel | If this value is set, `notice` and messages from the current channel will instead be posted into an alternate channel. To set this value, use `youtube summarychannel #targetChannel`. To revert this and deliver `upcoming` messages to the normal tracker channel, use `youtube summarychannel remove`. | `text channel` | not set
 
 # Stream Notification Configuration
 

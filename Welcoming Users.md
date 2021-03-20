@@ -4,9 +4,9 @@ The user welcoming feature (henceforth "welcomer") can be used to welcome users 
 
 # Enabling the Welcomer
 
-As a channel-specific feature, the welcomer can be enabled by running the command **feature welcome enable** in the channel you would like to post welcome messages into. 
+Welcome messages are enabled as soon as you set up a channel that the messages will be sent to. This can be done quickly by running the command **welcome here** in the channel you want to be for welcoming users. It can also be set to a different channel by using **welcome channel #channel** but you must make sure the bot has permission to send messages in that channel. 
 
-Simiarily, **feature welcome disable** will stop welcome messages from being posted in that channel.
+**welcome channel remove** will **disable** the welcomer and stop welcome messages from being posted.
 
 # Welcome Message Configuration
 
@@ -14,24 +14,25 @@ Configuration for the Twitter tracker is accessible through the `welcome` comman
 
 See the bottom of this wiki page for visual examples of welcomer configurations.
 
-> 🔒 Modifying the Twitter tracker only affects the **current channel** and thus requires the `Manage Channel` permission.
+> 🔒 There is one welcome configuration for each Discord server and thus modifying it requires the `Manage Channels` permission.
 
 ## Options available in `welcome`
 
 | Property Name | Description | Type | Default Value | Applies To 
 | ---           | ---         | ---  | ---           | ---
-| message | The message that will be sent as TEXT when a user joins the server. <br />Plain-text allows this field to support **@mentioning** the user who has joined. This field will always be included if it is configured. See below for the variables that can be inserted into this message. | `string` | not set | `TEXT`
+| channel | The channel ID that messages will be set to.<br />To **disable the welcomer**, run the command **welcome channel remove** which will unset this property. | `text channel` | not set | all
+| message | The message that will be sent as TEXT when a user joins the server. <br /><br />Plain-text allows this field to support **@mentioning** the user who has joined. **If you want to mention the user** joining your server, you must configure this field to include `&mention` somewhere.<br /><br />This field will always be included if it is configured. See below for the variables that can be inserted into this message. | `string` | not set | `TEXT`
 | image | If this is set to a valid image, the welcomer will generate a custom welcome image for users joining the server. You can set this field to a direct image upload to Discord. | `image` | not set | `IMAGE`
-| color | The color used for text on a generated welcome image. | `color` | `#FFFFFF` (white) | `IMAGE`
+| color | The color used for text on a generated welcome image.<br />You can find a color using any HEX [color picker](https://www.google.com/search?q=color+picker) online or use the one in Discord. | `color` | `#FFFFFF` (white) | `IMAGE`
 | tagline | A (very short) message that will be prominent in the welcome image/embed. This is not used if neither an image or embed is enabled. | `string` | WELCOME | `IMAGE|EMBED`
-| subtext | Additional text which will be placed on the bottom of the generated welcome image/embed. <br />See below for the variables that can be inserted into this message. | `string` | Welcome to the server! | `IMAGE|EMBED`
+| text | Additional text which will be placed on the bottom of the generated welcome image/embed. <br />See below for the variables that can be inserted into this message. | `string` | Welcome to the server! | `IMAGE|EMBED`
 | avatar | If enabled, the joining user's avatar will be included in the welcome image/embed (if also enabled). This is not used if neither an image or embed is enabled. | `toggle` | `enabled` | `IMAGE|EMBED`
 | username | If enabled, the joining user's avatar will be included in the welcome image/embed. This is not used if neither an image or embed is enabled. | `toggle` | `enabled` | `IMAGE|EMBED`
 
 
 ## Variables
 
-The `message` and `subtext` support variables. When a welcome message is generated, variables are replaced with information about the specific user who just joined the server.
+The `message` and `text` support variables. When a welcome message is generated, variables are replaced with information about the specific user who just joined the server.
 
 | Variable Name | Inserted Content 
 | ---           | ---
@@ -53,20 +54,23 @@ Based on the configuration table above, the bot will generate a welcome message 
 
 2. If ONLY `message` is set by disabling all other options, a simple welcome text message will be generated and used.
 
-##### Only Text Config/Example (other fields disabled/cleared)
+### Only Text Config/Example (other fields disabled/cleared as shown in first message)
 
 ![](https://i.imgur.com/OlRMo2Y.png)
 
 3. If at **least** `image` is set, a **custom welcome image** will be generated and used. 
 
-##### Image Config/Example (other fields set to default)
+### Image Config/Example
 
-![](https://i.imgur.com/ANqxHo4.png)
+![](https://i.imgur.com/buVkVkW.png)
 
-##### Color-Altered Example
+### Color-Altered Example
 
-![](https://i.imgur.com/jhiucxn.png)
+![](https://i.imgur.com/1qBAkhP.png)
+![](https://i.imgur.com/9kajo7A.png)
+
+### Embed-Only Example (same fields as image, but with `image` unset)
 
 4. If `image` is NOT set, AND at least one `EMBED` property is set/enabled, a Discord **embed** will be generated and used.
 
-![](https://i.imgur.com/eT2wVnN.png)
+![](https://i.imgur.com/GQvQirF.png)

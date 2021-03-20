@@ -18,17 +18,17 @@ Obviously, you will typically not want to star messages in the starboard channel
 
 ![](https://i.imgur.com/Xj2Uapr.png)
 
-## Creating a starboard (`starboard set`)
+## Creating a starboard (`starboard here`)
 
-You can set up a starboard for your server by using the `starboard set` command **in the channel** you would like you be the starboard.
+You can set up a starboard for your server by using the `starboard here` command **in the channel** you would like you be the starboard.
 
-Example usage: `starboard set` in your #starboard channel
+Example usage: `starboard here` in your #starboard channel
 
 <hr />
 
 ## Moving or removing the starboard 
 
-The starboard channel can be changed by running `starboard set` again in a different channel. 
+The starboard channel can be changed by running `starboard here` again in a different channel. 
 
 You can also run the `starboard disable` command to disable the starboard for your server.
 
@@ -69,7 +69,7 @@ To view an interactive embed within Discord to change starboard settings, simply
 
 | Setting | Description | Type | Default Value
 | ---  | ---         | ---  | ---
-| channel | The Discord channel ID of the starboard channel. This can be manually changed here, but it is easier to use the `starboard set` command in your desired starboard channel. | `channel id` | The ID of the channel you used `starboard set` in
+| channel | The Discord channel ID of the starboard channel. This can be manually changed here, but it is easier to use the `starboard here` command in your desired starboard channel. | `channel id` | The ID of the channel you used `starboard here` in
 | stars | The minimum star reactions a post must receive to be placed on the starboard. | `number` (1+) | `3`
 | removeOnClear | If enabled, a message will be removed from the starboard if its star reactions are cleared by a moderator. | `toggle` | `enabled`
 | removeOnDelete | If enabled, a message will be removed from the starboard if the original message is deleted (by the user or by a moderator). | `toggle` | `enabled`
