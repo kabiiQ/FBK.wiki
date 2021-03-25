@@ -72,6 +72,11 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | translate | t, tl, tlate, transl | [[Translator#simple-translation-to-your-default-language-with-translate-most-common]]
 | setlang | targetlang, setlanguage, translateto, tltarget, setlocale | [[Translator#set-the-default-target-language]]
 
+# Welcome Package
+| Command | Aliases | Documentation
+| ---     | ---     | ---
+| welcome | welcomer, welcomecfg, welcomesetup | [[Welcoming-Users]]
+
 # RNG Package
 | Command | Aliases | Documentation
 | ---     | ---     | ---
@@ -176,6 +181,14 @@ Undocumented package pending removal or finishing
 | server | serverinfo, guild, guildinfo | [[Discord-Info-Commands#get-server-info]]
 | timestamp | snowflakedate, checktimestamp, gettimestamp, timeof, timestampof, snowflaketime | [[Discord-Info-Commands#-get-the-timestamp-for-any-discord-id-snowflake]]
 | user | whoami, jointime | [[Discord-Info-Commands#user-info-summary-server-join-time]]
+
+# PS2 Package
+| Command | Aliases
+| ---     | ---     
+| psoutfit | ps2outfit:tag, ps2outfit, psfit, ps2fit 
+| pswho | ps2player, ps2who, psplayer, pswhois, ps2whois
+| psservers | ps2servers, ps2status, psservers, pservers, psstatus, psserver
+| psoutfit:name | ps2outfit:name, psfit:name, ps2fit:name
 
 # Other Commands Package
 | Command | Aliases | Documentation
