@@ -2,29 +2,31 @@
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
-> To enable the livestream tracker in the current channel, a channel moderator can simply execute the command **feature twitch enable** and/or **feature yt enable**. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
+> To enable the livestream tracker in the current channel, a channel moderator can simply execute the command ***feature streams enable*. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
 >
 > If the bot does not have permissions to send messages in a tracker channel, the feature will be automatically disabled and can be manually re-enabled.
 
 > ❗️ **Warning on overloading channel features**
 > 
-> If multiple trackers (ex. 'anime' AND 'twitch') are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or use the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
+> If multiple trackers (ex. 'anime' AND 'streams') are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or use the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
 
 The livestream tracker is a feature that, when enabled, allows users to track any livestream located on a supported website and share updates with their friends in the server. 
 
 #### ⚙️ Currently supported websites: 
-- Twitch: `feature twitch enable`
+- Twitch
 
-- YouTube (**Live streams and regular uploads**): `feature yt enable`
+- YouTube (Live streams and/or regular uploads)
+
+- TwitCasting
 
 # User Commands
 
 > 🔒 Once the feature is enabled in a channel, channel moderators (Manage Messages permission) can track streams. Tracking can be enabled for all users by running `feature lock disable`
 
-| Command | Description | Usage Example
+| Command | Description | Usage Examples
 | ---     | ---         | ---
-| track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. <br /> <br />If a username is provided, the bot will assume another enabled tracker, such as **Twitch** or **Twitter**, was the intended target. <br /> Generally, YouTube channels can **NOT be tracked by username**. New YouTube "usernames" are not directly searchable through the YouTube API. <br />A YouTube URL such as `http://youtube.com/c/kabiiTV` will **NOT WORK**. Ensure you are using the 24-digit channel ID, for example `UC023Ti_L0wTJo6os1Bmuaew` <br/><br/> (Technically, very old YT channels with true usernames are trackable by name: `track yt LinusTechTips` will work) | `track kabiiTV` <br /> `track UCXuqSBlHAE6Xw-yeJA0Tunw` <br /> `track https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw` <br /> `track https://twitch.tv/kabiitv`
-| untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitch kabii` <br /> `untrack https://twitch.tv/kabiiTV`
+| track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. <br /> <br />If a username is provided, the bot will assume another enabled tracker, such as **Twitch** or **Twitter**, was the intended target. <br /> Generally, YouTube channels can **NOT be tracked by username**. New YouTube "usernames" are not directly searchable through the YouTube API. <br />A YouTube URL such as `http://youtube.com/c/kabiiTV` will **NOT WORK**. Ensure you are using the 24-digit channel ID, for example `UC023Ti_L0wTJo6os1Bmuaew` <br/><br/> (Technically, very old YT channels with true usernames are trackable by name: `track yt LinusTechTips` will work) | `track kabiiTV` <br />`track twitch kabiiTV` <br /> `track https://twitch.tv/kabiitv` <br /><br />`track UCXuqSBlHAE6Xw-yeJA0Tunw` <br /> `track https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw` <br /><br /> `track twitcasting username` <br />`track https://twitcasting.tv/username`
+| untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitch kabiiTV` <br /> `untrack https://twitch.tv/kabiiTV` <br /> (... see `track` command for more syntax)
 | trackvid | (YouTube-specific) Track a specific upcoming YouTube livestream and receive a ping reminder when it goes live. Optionally specify a role name or ID to instead ping a role when this stream goes live. | `trackvid 7Ltt-dTAUKH` <br /> `trackvid 7Ltt-dTAUKH Yall` (To ping role "Yall")
 | twitch | (Twitch-Specific) View current Twitch stream information. This type of message will not update or otherwise 'track' the livestream. | `twitch` <br /> `twitch dyrus`
 
