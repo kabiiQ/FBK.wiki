@@ -2,7 +2,7 @@
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
-> To enable the livestream tracker in the current channel, a channel moderator can simply execute the command ***feature streams enable*. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
+> To enable the livestream tracker in the current channel, a channel moderator can simply execute the command **feature streams enable**. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
 >
 > If the bot does not have permissions to send messages in a tracker channel, the feature will be automatically disabled and can be manually re-enabled.
 
@@ -32,7 +32,7 @@ The livestream tracker is a feature that, when enabled, allows users to track an
 
 ## Quick Setup Example
 
-![](https://i.imgur.com/H7Sb8PU.png)
+![](https://i.imgur.com/OKzFwsR.png)
 
 
 # 🔔 Pinging a Role with `setmention`
@@ -149,7 +149,7 @@ The `tracked` command will list all ;track'ed targets (yt, twitch, myanimelist).
 
 ## Post-stream `summary` (with `setmention` configured)
 
-![](https://i.imgur.com/2Z4BASd.png)
+![](https://i.imgur.com/yTAKxS6.png)
 
 # YouTube Demonstration 
 
