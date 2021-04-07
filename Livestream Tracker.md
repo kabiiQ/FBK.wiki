@@ -1,16 +1,8 @@
 # 📺 Livestream/Video Upload Tracker
 
-> 🛑 **This feature needs to be enabled per-channel** 🛑
+> ❗️ **Warning regarding multiple site trackers**
 > 
-> To enable the livestream tracker in the current channel, a channel moderator can simply execute the command **feature streams enable**. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
->
-> If the bot does not have permissions to send messages in a tracker channel, the feature will be automatically disabled and can be manually re-enabled.
-
-> ❗️ **Warning on overloading channel features**
-> 
-> If multiple trackers (ex. 'anime' AND 'streams') are used, it is recommended to keep them enabled in seperate channels. If enabled in a single channel, the bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or use the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
-
-The livestream tracker is a feature that, when enabled, allows users to track any livestream located on a supported website and share updates with their friends in the server. 
+> The bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or set the default for the channel using the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
 
 #### ⚙️ Currently supported websites: 
 - Twitch

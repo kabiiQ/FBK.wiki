@@ -4,7 +4,7 @@
 
 # Changing Command Prefix and/or Suffix
 
-> ❓ If you are unsure what the bot command prefix has been changed to in your server, the bot will always accept commands that start with a mention of the bot itself. **@KizunaAi prefix** will display the current prefix for the server. 
+> ❓ If you are unsure what the bot command prefix has been changed to in your server, the bot will always accept commands that start with a mention of the bot itself. **@FBK prefix** will display the current prefix for the server. 
 
 You can change the bot's command prefix and suffix freely. Please change the prefix if it conflicts with other bot's commands or if you don't like the default prefix `;` (semicolon). 
 
