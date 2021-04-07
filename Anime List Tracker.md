@@ -2,9 +2,9 @@
 
 > ❗️ **Warning regarding multiple site trackers**
 > 
-> The bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or set the default for the channel using the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
+> The bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or set the default for the channel using the [tracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
 
-The anime list tracker is a feature that, when enabled, allows users to track their anime/manga list located on a supported website and share updates with their friends in the server. 
+The anime list tracker is a feature that allows users to track their anime/manga list located on a supported website and share updates with their friends in the server. 
 
 #### ⚙️ Currently supported websites: 
 MyAnimeList.net
@@ -13,7 +13,7 @@ MyAnimeList.net
 
 # Commands
 
-> 🔓 Once the feature is enabled in a channel, the track command is automatically unlocked so that any user can track their list in the channel. You can limit the users who have access by restricting the `Send Messages` permission to the anime list channel, or by running `feature lock enable`
+> 🔒 To allow any user rather than just moderators to track their lists in a channel, the track command can be unlocked with `feature lock disable`. You may want to disable the other tracker types (stream, twitter) using the `feature` command for this use-case.
 
 <hr />
 
@@ -25,7 +25,7 @@ It is intended to only track your own list, as it will be associated with your u
 
 **Usage**: `track (site name) <username>`
 
-If only the `anime` channel feature is enabled, the bot will assume the site name to be `mal` (MyAnimeList). If multiple trackers are enabled or you wish to use the `kitsu` target for your anime list, you will need to specify the site name. 
+By default, MAL/anilist will have to be specified as a target. For example, `track mal username` or `track https://myanimelist.net/animelist/username`. To allow users to simply `track username` for MAL lists, you can use the `tracker` command: `tracker MAL`. 
 
 | Example Usages
 | ---

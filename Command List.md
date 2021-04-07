@@ -62,7 +62,7 @@ This page serves as a simple list of all bot commands with a link to their wiki 
 | ---     | ---     | ---
 | mentionrole | setmentionrole, modifymentionrole, setmention | [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
 | track | none | [[Livestream-Tracker#user-commands]] [[Anime-List-Tracker#commands]]
-| usetracker | settracker, usetrack, settrack | [[Configuration#overriding-the-default-website-for-track-with-the-usetracker-command]]
+| tracker | usetracker, settracker, usetrack, settrack | [[Configuration#overriding-the-default-website-for-track-with-the-tracker-command]]
 | rename | autorename, autoname, autochannelname | [[Livestream-Tracker#automatic-channel-renaming]]
 | tracked | listtracked, whotracked | [[Livestream-Tracker#listing-tracked-streams-with-tracked]]
 

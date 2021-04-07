@@ -46,7 +46,7 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
   - [**Speed up songs**, change their pitch, or apply a bass boost](https://github.com/kabiiQ/FBK/wiki/Music-Player#audio-manipulationfilters)
 
 - ## [**Welcome users** to your server](https://github.com/kabiiQ/FBK/wiki/Welcoming-Users)
-- ## [**Translator**](https://github.com/kabiiQ/FBK/wiki/Translator)
+- ## [**Language Translation**](https://github.com/kabiiQ/FBK/wiki/Translator)
 - ## [Set timed **reminders**](https://github.com/kabiiQ/FBK/wiki/Utility-Commands#reminders)
 - ## [**Starboard**](https://github.com/kabiiQ/FBK/wiki/Starboard)
 
@@ -67,7 +67,7 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
 
 - ## General Configurability
   - [Change bot prefix freely or add a command suffix instead](https://github.com/kabiiQ/FBK/wiki/Configuration#changing-command-prefix-andor-suffix)
-  - Targeted functionality such as music bot commands and service integration features [**need to be enabled on a per-channel basis**](https://github.com/kabiiQ/FBK/wiki/Configuration-Commands#the-config-command-channel-features) to avoid unwanted use or abuse by server members]
+  - Targeted functionality such as music bot commands [need to be enabled on a per-channel basis](https://github.com/kabiiQ/FBK/wiki/Configuration-Commands#the-config-command-channel-features), and service integration features are locked to channel moderators by default to avoid unwanted use or abuse by server members]
   - [Blacklist specific bot commands or require commands to be whitelisted](https://github.com/kabiiQ/FBK/wiki/Configuration#using-a-command-blacklist-or-whitelist) if further usage restriction is required
 
 
@@ -100,7 +100,7 @@ As an open-source project, FBK can be compiled using her Gradle build script, an
 
 ![License](https://img.shields.io/github/license/kabiiQ/FBK)
 
-This Discord bot is named after, but has no association to the virtual YouTuber [Shirakami Fubuki](https://www.youtube.com/channel/UCdn5BQ06XqgXoAxIhbqw5Rg), a streamer with [Hololive](https://www.youtube.com/channel/UCJFZiqLMntJufDCHc6bQixg).
+The name of this Discord bot is inspired by, but has no association to the virtual YouTuber [Shirakami Fubuki](https://www.youtube.com/channel/UCdn5BQ06XqgXoAxIhbqw5Rg), a streamer with [Hololive](https://www.youtube.com/channel/UCJFZiqLMntJufDCHc6bQixg).
 
 FBK is licensed under the GPL 3.0 license, viewable in the ``LICENSE`` file. 
 

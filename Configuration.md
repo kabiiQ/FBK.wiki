@@ -19,7 +19,7 @@ You can change the bot's command prefix and suffix freely. Please change the pre
 
 > 🔐 Modifying your server's command whitelist or blacklist requires the `Manage Guild` permission.
 
-In general, features which have a more specific use must be manually enabled per channel. However, if your server is simply not the place for certain unrestricted features, you can disable entire commands using a **command blacklist**. For further control, you can switch to a **command whitelist** (disabling all bot commands except those on the whitelist).
+In general, features which have a more specific use must be manually enabled per channel or are locked to moderators initially (the trackers). However, if your server is simply not the place for certain unrestricted features, you can disable entire commands using a **command blacklist**. For further control, you can switch to a **command whitelist** (disabling all bot commands except those on the whitelist).
 
 To further explain, by default the command **blacklist** is **enabled**, but **empty**, meaning that all commands are accessible, but still may be restricted (by channel feature settings and by user permissions). If a command is added to the blacklist, the bot will ignore the command before any other checks are done. 
 
@@ -38,12 +38,14 @@ Certain critical commands are exempt and can not be disabled. For example, the `
 | `blacklist view` | Display the current contents of the command blacklist. | `blacklist view` <br /> `blacklist list`
 | `blacklist clear` | Remove all comamnds currently on the command blacklist and start fresh. | `blacklist clear` <br /> `blacklist reset`
 
-# Overriding the Default Website for `track` with the `usetracker` Command
+# Overriding the Default Website for `track` with the `tracker` Command
 
 The `track` command can be used to track events from multiple outside sites. See the [Anime List Tracker](https://github.com/kabiiQ/FBK/wiki/Anime-List-Tracker) or [Livestream Tracker](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker). 
 
-These trackers must first be enabled, which can be done from the [feature](https://github.com/kabiiQ/FBK/wiki/Configuration-Commands#the-features-command-channel-features) command.
+Since multiple sites are targeted by the same command, the bot will not always be able to correctly assume the site you are trying to track. The site may be obvious, for example the format @username will always target Twitter, or the format of a 24-digit YouTube channel ID will always target YouTube. Other sites use generic usernames, for example there is no way to tell apart a `Twitch`, `Twitcasting`, or `MyAnimeList` username.
 
-Multiple sites may enabled for tracking within one channel. For example, enabling the `streams` feature will enable both `YouTube` and `Twitch` track support. If you want to be able to track `YouTube` channels by simplying typing `;track <channelID>`, then you can set the default tracker to `youtube`. 
+ The site can always be manually specified (`track twitcasting username`) or specified by URL (`track https://twitcasting.tv/username`), however it may make more sense to change the default for a channel. This can be done with the `tracker` command.
 
-Usage: `usetracker <site name>`
+Usage: `tracker <site name>`
+
+Example: `tracker MAL` to set the default tracker site to MyAnimeList, for a typical #anime channel. 

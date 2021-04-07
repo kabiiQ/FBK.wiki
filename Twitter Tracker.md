@@ -2,17 +2,17 @@
 
 > ❗️ **Warning regarding multiple site trackers**
 > 
-> The bot will not be able to always guess the site you are trying to track. In this case, if a username was provided with an @ before it the bot would assume Twitter, otherwise it would assume Twitch. You will need to specify the site name, track using a full profile URL, or set the default for the channel using the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
+> The bot will not be able to always guess the site you are trying to track. In this case, if a username was provided with an @ before it the bot would assume Twitter, otherwise it would assume Twitch. You will need to specify the site name, track using a full profile URL, or set the default for the channel using the [tracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
 
 The Twitter tracker is a feature that, when enabled, allows users to track any Twitter feed and share updates in the server.
 
 # User Commands
 
-> 🔒 Once the feature is enabled in a channel, channel moderators (Manage Messages permission) can track twitter feeds. Tracking can be enabled for all users by running `feature lock disable`
+> 🔒 By default, channel moderators (Manage Messages permission) can track Twitter feeds. Tracking can be enabled for all users by running `feature lock disable`. You may want to disable the other tracker types (anime, streams) using the `feature` command for this use-case.
 
 | Command | Description | Usage Example
 | ---     | ---         | ---
-| track | Track a Twitter feed in the current channel. If multiple trackers are enabled in this channel, Twitter can be targeted by prefixing the username with an @ or a Twitter profile link. | `track YourTwitterHandle` <br /> `track @YourTwitterHandle` <br /> `track twitter YourTwitterHandle` <br /> `track https://twitter.com/YourTwitterHandle/`
+| track | Track a Twitter feed in the current channel. If multiple trackers are enabled in this channel, Twitter can be targeted by prefixing the username with an @ or a Twitter profile link. | `track @YourTwitterHandle` <br /> `track twitter YourTwitterHandle` <br /> `track https://twitter.com/YourTwitterHandle/`
 | untrack | Untrack a Twitter feed in the current channel. | `untrack YourTwitterHandle` <br /> ...
 
 ## Quick Setup Example

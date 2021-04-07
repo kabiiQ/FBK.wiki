@@ -17,8 +17,7 @@ Create timed reminders for yourself in a server channel or privately in DM.
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
-> To enable temporary channel commands in the current channel, a channel moderator can simply execute the command **config tempchannels enable**. To learn more about changing the bot's configurations check out Configurations. 
-
+> To enable temporary channel commands in the current channel, a channel moderator can simply execute the command **feature temp enable**. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
 
 > 💡 Temporary voice channels will be created in the **same category as the text channel** in which the command is used. This should be considered when choosing a channel to enable the command in. Users creating a temporary channel receive permission to manage their own channel and move members out. 
 

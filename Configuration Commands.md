@@ -12,17 +12,17 @@ Using a configuration command by itself will provide an interactive embed you ca
 
 ### **Advanced Command Usage**
 
-> ❗️ The following examples continue to use the `features` command as an example, but the command syntax is the **same for all configuration commands listed below**. ❗️
+> ❗️ The following examples continue to use the `feature` command as an example, but the command syntax is the **same for all configuration commands listed below**. ❗️
 
 > ❓ If you are confused with the advanced command usage, the basic command usage above will provide you with all the options you need. Power users may find the advanced syntax more convenient. As you may see in this wiki for example, it is quicker and easier to explain enabling the music bot in a channel with the advanced syntax, as **config music enable**.
 
-To list the current settings inside the `features` command without changing them, you would use `features list`. This would provide you with the features currently enabled in that channel.
+To list the current settings inside the `feature` command without changing them, you would use `feature list`. This would provide you with the features currently enabled in that channel.
 
-To view the current value of a specific setting within `features`, for example `music`, you would use `features music`. 
+To view the current value of a specific setting within `feature`, for example `music`, you would use `feature music`. 
 
-To manually set the value of a specific setting within `features`, for example `music`, you would use `features music enable`, 
+To manually set the value of a specific setting within `feature`, for example `music`, you would use `feature music enable`, 
 
-> ✋ `features music true`, `features music 1`, or `features music toggle` would also accomplish this. 
+> ✋ `feature music true`, `feature music 1`, or `feature music toggle` would also accomplish this. 
 
 ### **Property types** 
 As you may expect, different configuration properties take different types of values. 
@@ -39,16 +39,17 @@ Some properties may take a `number`.
 
 The `features` command is used to modify the **optional features** enabled in a specific channel.
 
-These optional features are disabled by default. 
+Tracker features are enabled but locked to moderators by default.
 
 To view an interactive embed within Discord to change enabled features, simply run the `features` command. 
 
 ## Available options in `features`:
 | Setting | Description | Type | Default Value
 | ---  | ---         | ---  | ---
-| anime | Enables the anime list tracker feature in this channel, allowing users to track their anime lists and have any updates posted automatically in the channel by the bot. | `toggle`  | `disabled`
-| twitch | Enables the twitch.tv livestream tracker feature in this Discord channel, allowing users to track any Twitch channel and have information posted in this Discord channel when those streams are ilve. | `toggle` | `disabled`
-| yt | Enables the YouTube channel tracker in this Discord channel, allowing users to track any YouTube channel and have information posted in this Discord channel when streams go live, are upcoming, or when videos are uploaded. | `toggle` | `disabled`
+| anime | Allows the anime list tracker feature in this channel, allowing users to track their anime lists and have any updates posted automatically in the channel by the bot. | `toggle`  | `enabled`
+| streams | Allows the livestream/video upload trackers in this channel. This includes `youtube` (uploads/streams), `twitch` (streams), `twitcasting` (streams). | `toggle` | `enabled`
+| twitter | Allows the Twitter tracker to be used in this channel. | `toggle` | `enabled`
+| ps2 | Allows the PS2 trackers to be used in this channel. | `toggle` | `enabled`
 | music | Enables music bot commands to be used in this channel. | `toggle` | `disabled`
 | temp | Enables temporary voice channel creation from the **temp** command in this channel. | `toggle` | `disabled`
 | log | Enables moderation logs in this channel. This is automatically enabled through the **log** command, so this property should not be touched unless you want to disable all logs to a channel. | `toggle` | `disabled` <br /> (but automatically enabled by using **log** command)

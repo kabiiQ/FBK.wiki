@@ -2,15 +2,19 @@
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 
-> To enable music commands in the current channel, a channel moderator can simply execute the command **feature music enable**. To learn more about changing the bot's configurations check out Configuration Commands. 
+> To enable music commands in the current channel, a channel moderator can simply execute the command **feature music enable**. To learn more about changing the bot's configurations check out [[Configuration Commands]]. 
 
 ## Required Permissions
 
 Anyone can add audio to queue. Since music commands must be manually allowed in a channel, you can limit the users who have access by creating a channel for music commands and restricting the **Send Messages** Discord permission.  
 
-## Quickly Enabling and Playing
+## For Server Moderators: Enabling the Music Bot
 
-![](https://i.imgur.com/rzJ6UqJ.png)
+![](https://i.imgur.com/xX4A0SF.png)
+
+## Basic `play` Command
+
+![](https://i.imgur.com/WoN4eKS.png)
 
 # Commands
 > 🔐 Note on required permissions: `*` indicates you must be in a voice channel with the bot to use the command.
@@ -25,7 +29,6 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 | replay | `None`* | Add the currently playing track to the end of the queue. | `replay`
 | fplay | `Manage Messages` | Immediately start playing a track, interrupting anything currently playing. If a track was interrupted, it will be resumed afterwards. | `fplay dQw4w9WgXcQ`
 | playnext | `Manage Messages` | Add a track to the front of the queue ("skipping in line") to be played next. | `playnext dQw4w9WgXcQ`
-| summon | `None` | Manually summon the bot to your voice channel. Prefer the auto-join within the `play` command. | `summon`
 
 ## Playback Manipulation
 
@@ -36,8 +39,8 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 | Command | Description | Usage Example 
 | ---     | ---         | ---   
 | seek | Skip directly to a specific time in the current track. | `seek 2m` <br /> `seek 2:10` <br /> `seek 2m10s` <br /> `seek 1h4m`
-| ff | Skip forwards in the current track (fast-forward). <br /> If no time is provided, `10` seconds will be used. | `ff` <br /> `ff 25` <br /> `ff 1:30` <br /> `ff 10m39s`
-| back | Skip backwards in the current track (rewind). <br /> If no time is provided, `10` seconds will be used. | `back` <br /> `back 25` <br /> `back 1:30` <br /> `back 10m39s`
+| ff | Skip forwards in the current track (fast-forward). <br /> If no time is provided, `10 seconds` will be used. | `ff` <br /> `ff 25` <br /> `ff 1:30` <br /> `ff 10m39s`
+| back | Skip backwards in the current track (rewind). <br /> If no time is provided, `10 seconds` will be used. | `back` <br /> `back 25` <br /> `back 1:30` <br /> `back 10m39s`
 | sample | Play the current track for a specified amount of time and then skip it. Useful for videos which undesirably loop. `sample 2m` will play **2 more minutes of audio** from the current track. | `sample` <br /> `sample 25` <br /> `sample 1:30` <br /> `sample 10m39s` <br />
 | sampleto | Similar to `sample`, this time only plays the current track until a specific timestamp. ``sampleto 2m`` will play the current track **until it reaches 2:00**. | `sampleto 2m` <br /> `sampleto 1:45`
 

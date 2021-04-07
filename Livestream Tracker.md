@@ -2,7 +2,7 @@
 
 > ❗️ **Warning regarding multiple site trackers**
 > 
-> The bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or set the default for the channel using the [usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-usetracker-command) command.
+> The bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or set the default for the channel using the [tracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
 
 #### ⚙️ Currently supported websites: 
 - Twitch
@@ -13,7 +13,7 @@
 
 # User Commands
 
-> 🔒 Once the feature is enabled in a channel, channel moderators (Manage Messages permission) can track streams. Tracking can be enabled for all users by running `feature lock disable`
+> 🔒 By default, channel moderators (Manage Messages permission) can track streams. Tracking can be enabled for all users by running `feature lock disable`. You may want to disable the other tracker types (anime, twitter) using the `feature` command for this use-case.
 
 | Command | Description | Usage Examples
 | ---     | ---         | ---
