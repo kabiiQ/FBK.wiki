@@ -46,7 +46,7 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
   - [**Speed up songs**, change their pitch, or apply a bass boost](https://github.com/kabiiQ/FBK/wiki/Music-Player#audio-manipulationfilters)
 
 - ## [**Welcome users** to your server](https://github.com/kabiiQ/FBK/wiki/Welcoming-Users)
-- ## [**Language Translation**](https://github.com/kabiiQ/FBK/wiki/Translator)
+- ## [**Translator**](https://github.com/kabiiQ/FBK/wiki/Translator)
 - ## [Set timed **reminders**](https://github.com/kabiiQ/FBK/wiki/Utility-Commands#reminders)
 - ## [**Starboard**](https://github.com/kabiiQ/FBK/wiki/Starboard)
 
@@ -67,7 +67,7 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
 
 - ## General Configurability
   - [Change bot prefix freely or add a command suffix instead](https://github.com/kabiiQ/FBK/wiki/Configuration#changing-command-prefix-andor-suffix)
-  - Targeted functionality such as music bot commands [need to be enabled on a per-channel basis](https://github.com/kabiiQ/FBK/wiki/Configuration-Commands#the-config-command-channel-features), and service integration features are locked to channel moderators by default to avoid unwanted use or abuse by server members]
+  - Targeted functionality such as music bot commands and service integration features [**need to be enabled on a per-channel basis**](https://github.com/kabiiQ/FBK/wiki/Configuration-Commands#the-config-command-channel-features) to avoid unwanted use or abuse by server members]
   - [Blacklist specific bot commands or require commands to be whitelisted](https://github.com/kabiiQ/FBK/wiki/Configuration#using-a-command-blacklist-or-whitelist) if further usage restriction is required
 
 
@@ -92,15 +92,11 @@ This bot is written in [Kotlin](https://kotlinlang.org/).
 
 The big libraries making my work on FBK doable are [Discord4J](https://github.com/Discord4J/Discord4J/) and [LavaPlayer](https://github.com/sedmelluq/lavaplayer/). All dependencies being pulled can be found in the [build](https://github.com/kabiiQ/FBK/blob/master/build.gradle.kts#L42) file.
 
-## Self-Hosting:
-As an open-source project, FBK can be compiled using her Gradle build script, and ran independently. To run a custom version of the bot will require editing keys.toml with your own API keys. As provided, she will require access to a [MongoDB](https://www.mongodb.com/try/download/community) and a [PostgreSQL](https://www.postgresql.org/download/) server. Database logins, required API keys, and ports that are opened for use must be placed in `keys.toml`. Detailed instructions or support should not be expected for this use case. You are free to do so, but I would still appreciate your feedback for the public version or your membership in the community Discord server.
-
-
 # Licensing / Liability
 
 ![License](https://img.shields.io/github/license/kabiiQ/FBK)
 
-The name of this Discord bot is inspired by, but has no association to the virtual YouTuber [Shirakami Fubuki](https://www.youtube.com/channel/UCdn5BQ06XqgXoAxIhbqw5Rg), a streamer with [Hololive](https://www.youtube.com/channel/UCJFZiqLMntJufDCHc6bQixg).
+This Discord bot is named after, but has no association to the virtual YouTuber [Shirakami Fubuki](https://www.youtube.com/channel/UCdn5BQ06XqgXoAxIhbqw5Rg), a streamer with [Hololive](https://www.youtube.com/channel/UCJFZiqLMntJufDCHc6bQixg).
 
 FBK is licensed under the GPL 3.0 license, viewable in the ``LICENSE`` file. 
 

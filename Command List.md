@@ -170,7 +170,7 @@ Undocumented package pending removal or finishing
 # Discord Info Package
 | Command | Aliases | Documentation
 | ---     | ---     | ---
-| avatar | getavatar, profilepic, pfp | [[Discord-Info-Commands#get-user-avatar]]
+| avatar | getavatar, profilepic, pfp, ava, avi, pic | [[Discord-Info-Commands#get-user-avatar]]
 | cleanroles | emptyroles | [[Moderation-Commands#removing-emptyunused-roles]]
 | glitch | none | ;)
 | icon | guildicon, guildavatar, guildimage, image | [[Discord-Info-Commands#get-server-icon]]
