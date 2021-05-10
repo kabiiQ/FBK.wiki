@@ -109,3 +109,5 @@ The `servercfg` (or `guildcfg`, `guildsettings`) command provides access to cert
 | invites | Allows FBK to pull the server's active invite codes. This is required for invite-specific autoroles or invite codes to display in the user join log. This option may disable itself if FBK has access denied to server invites at any point. | `toggle` | `enabled`
 | publish | If enabled, messages from tracked targets (e.g. YouTube/Twitch/Twitter feeds) the bot posts in an Announcement channel will be "published" to subscribed servers automatically. | `toggle` | `disabled`
 | reactiontl | If enabled, users can react to messages with the 🗣 emoji to request a translation. | `toggle` | `enabled`
+| ps2 | If enabled, the PS2 lookup commands will be enabled. This is not relevant for most servers. | `toggle` | `disabled`
+| search | If enabled, the internet "search"/lookup commands will be available for use. These are able to be disabled quickly through this setting, as the search commands can be spammy or unwanted in some servers. If you want to disable one command specifically, you can use the **blacklist** command instead. | `toggle` | `enabled`

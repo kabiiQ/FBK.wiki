@@ -106,7 +106,7 @@ Music specific configuration is generally accessible though the **musicbot** com
 | Property Name | Description | Type | Default Value
 | ---           | ---         | ---  | ---  
 | `volume` | Changes the default volume for all tracks played in this server. | `number` | `15`
-| `alwaysfskip` | Changes the **skip** command to always instantly skip the current song if the user is allowed to use **fskip**. This reduces flexibility but simplifies skipping to one command, **skip**. | `toggle` | `disabled`
+| `alwaysfskip` | Changes the **skip** command to always instantly skip the current song if the user is allowed to use **fskip**. This reduces flexibility but simplifies skipping to one command, **skip**. | `toggle` | `enabled`
 | `skipIfAbsent` | Skips a song if it begins to play and the owner (the person who queued the track) is no longer in the bot's voice channel. | `toggle` | `disabled`
 | `ratio` | Sets the percentage of users in the voice channel voting to skip a song that will instantly trigger a skip. The song will be skipped when either the user `ratio` or user `count` is met, whichever happens first. | `number` | `50`, representing 50% of the voice channel.
 | `count` | Sets the number of users in the voice channel voting to skip a song that will instantly trigger a skip. The song will be skipped when either the user `ratio` or user `count` is met, whichever happens first. | `number` | `4`

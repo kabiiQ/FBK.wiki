@@ -33,6 +33,8 @@ To have a role mentioned when a channel goes live or uploads a video (YT), you c
 
 The role must already exist. This allows you to use an existing role in your server or create a new one for this purpose before running this command.
 
+Twitch/TwitCasting streams will currently not ping when going live if it was pinged in the last 6 hours.
+
 Usage: `setmention (twitch/yt) <stream ID> <role name/ID or "none" to remove>`
 The site name may not need to be specified unless it can not be automatically determined, as described above in the `track` command.
 
