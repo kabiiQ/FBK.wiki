@@ -26,6 +26,11 @@ Usage: `setlang <language name or code>`
 
 The list of supported languages can be found on the [Google Cloud site.](https://cloud.google.com/translate/docs/languages)
 
+# Triggering a translation with reactions
+
+Reacting to a message with 🗣 (`:speaking_head:`) will request a translation of that message, including embedded link previews, into the guild's [default target language.](Translator#set-the-default-target-language-with-setlang)
+
+Users can only request a translation to be sent if they have permission to speak in that channel. This feature can be further disabled guild-wide if required in the server's configuration. `servercfg reactiontl disable`. 
 
 # Specifying the 'target' language for some text (common)
 
@@ -50,9 +55,3 @@ This would translate from `language` into your 'default' language. If needed, th
 Usage: `translate !lang#lang <text>`
 
 Example usage: `translate !jp#en おはようございます` (in this case, this would yield the same output as simply running `translate おはようございます`)
-
-# Triggering a translation with reactions
-
-Reacting to a message with 🗣 (`:speaking_head:`) will request a translation of that message, including embedded link previews, into the guild's [default target language.](Translator#set-the-default-target-language-with-setlang)
-
-Users can only request a translation to be sent if they have permission to speak in that channel. This feature can be further disabled guild-wide if required in the server's configuration. `servercfg reactiontl disable`. 

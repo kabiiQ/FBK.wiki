@@ -70,13 +70,14 @@ Anyone can add audio to queue. Since music commands must be manually allowed in 
 ## Queue Manipulation
 | Command | Permissions Required | Description | Usage Example 
 | ---     | ---                  | ---         | ---   
-| skip | `None`* | Vote to skip the currently playing audio track. | `skip`
+| skip | `None`* | Vote to skip the currently playing audio track. By default, command will always `fskip` when the user has permission over the current track. | `skip`
 | fskip | `Manage Messages` <br />(or `track owner`) | Instantly skip the currently playing audio track. | `fskip`
 | remove<br /> clear | `fskip` permissions <br /> on selected tracks | Remove tracks from the queue by their position in queue or by their user. Accepts (both open and closed) ranges to remove multiple tracks from queue at once. | `remove 1` <br /> `remove 1-4` <br /> `remove 3-` (removes all tracks in and after position 3) <br /> `remove -3` (removes all tracks before and including position 3) <br /> `remove -`, `remove all`, or `clear` (removes all tracks in queue) 
 | pause | `None` | Pause audio playback indefinitely. | `pause`
 | resume | `None` | Resume audio playback if paused. | `resume` 
 | shuffle | `Manage Messages` | Shuffle (randomly re-order) the tracks currently in queue. | `shuffle`
 | loop | `Manage Messages` | Toggles queue repeating/looping. When enabled, tracks are re-added to the end of the queue when they end. | `loop`
+| stop | `None`* | Combines `clear` and `fskip`. Skips all tracks in queue (for which you have permission), including the current track. 
 
 # Configuration
 Music specific configuration is generally accessible though the **musicbot** command. This command works the same as other Configuration commands. For example, **musicbot list** to view current settings without editing.
