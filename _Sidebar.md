@@ -5,7 +5,7 @@
 * [Livestream trackers](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker)
 * [Anime list trackers](https://github.com/kabiiQ/FBK/wiki/Anime-List-Tracker)
 * [Twitter tracker](https://github.com/kabiiQ/FBK/wiki/Twitter-Tracker)
-## More Features
+## Common Features
 * [Translator](https://github.com/kabiiQ/FBK/wiki/Translator)
 * [Music Player](https://github.com/kabiiQ/FBK/wiki/Music-Player)
 * [Roll/RNG commands](https://github.com/kabiiQ/FBK/wiki/RNG-Commands)
@@ -13,6 +13,7 @@
 * [Games](https://github.com/kabiiQ/FBK/wiki/Games-(Connect-4))
 * [Message Purge Commands](https://github.com/kabiiQ/FBK/wiki/Purge-Messages)
 * [Starboard](https://github.com/kabiiQ/FBK/wiki/Starboard)
+## More Commands
 * [Auto-Roles](https://github.com/kabiiQ/FBK/wiki/Auto-Roles)
 * [Moderation Logs](https://github.com/kabiiQ/FBK/wiki/Moderation-Logs)
 * [User Welcomer](https://github.com/kabiiQ/FBK/wiki/Welcoming-Users)
