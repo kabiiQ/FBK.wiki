@@ -60,6 +60,8 @@ Usage: `starmessage <`[message id](https://support.discord.com/hc/en-us/articles
 ## Starboard configuration (`starboard`)
 
 > 🌟 By default, messages will be placed on this starboard when they reach `3` star (⭐) reactions. The required stars can be changed quickly by using `starboard star <minimum star count>` for example, **`starboard star 10`** will place messages on the starboard when they reach `10` star reactions. 
+>
+> The emote can be changed from the star by changing the `emote` field. For example, **`starboard emote 🔥`** would make this board more of a "fireboard". 
 
 Configuration for the starboard is accessible through the `starboard` command. This command works the same as other [[Configuration Commands]]. For example, **starboard list** will view the current settings without editing. 
 
@@ -75,3 +77,4 @@ To view an interactive embed within Discord to change starboard settings, simply
 | removeOnDelete | If enabled, a message will be removed from the starboard if the original message is deleted (by the user or by a moderator). | `toggle` | `enabled`
 | mention | If enabled, users will be mentioned in the starboard channel message (@username) if their message is placed on the starboard. | `toggle` | `disabled`
 | nsfw | If enabled, messages from channels marked as NSFW can be included on the starboard. | `toggle` | `disabled`
+| emoji | The emoji that is used to vote for starboard posts. This can be changed from the default ⭐ to any standard emoji. <br /> Custom emotes (uploaded to the server) can also be used, but you must use one from the same server or ensure the bot is in the server with that emote, or the bot will not be able to post the emote.
