@@ -24,6 +24,14 @@ Examples: `calc 2+2`
 
 `calc what is the circumference of planet earth` 
 
+## xkcd Comics
+
+xkcd comics can be pulled with the **xkcd** command.
+
+To pull current comic: **xkcd**
+
+To pull specific comic: **xkcd <comic #>**
+
 ## Twitch Stream Lookup
 
 The `twitch` command allows you to view current information on a Twitch livestream.
