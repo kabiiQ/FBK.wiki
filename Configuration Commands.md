@@ -52,6 +52,7 @@ To view an interactive embed within Discord to change enabled features, simply r
 | ps2 | Allows the PS2 trackers to be used in this channel. | `toggle` | `enabled`
 | music | Enables music bot commands to be used in this channel. | `toggle` | `disabled`
 | temp | Enables temporary voice channel creation from the **temp** command in this channel. | `toggle` | `disabled`
+| search | If enabled, the internet "search"/lookup commands will be available for use. These may be spammy, so are likely only desired in a "bot commands" channel. This includes: **twitch**, **urbandictionary**, **calc**, **xkcd** | `toggle` | `disabled`
 | log | Enables moderation logs in this channel. This is automatically enabled through the **log** command, so this property should not be touched unless you want to disable all logs to a channel. | `toggle` | `disabled` <br /> (but automatically enabled by using **log** command)
 | lock | If enabled, the **track** command will be restricted to channel moderators (`Manage Messages` permission). | `toggle` | `enabled`
 | starboarded | If enabled, messages in this channel are able to be voted onto your server's starboard (if a starboard is also configured). | `toggle` | `enabled`
@@ -110,4 +111,3 @@ The `servercfg` (or `guildcfg`, `guildsettings`) command provides access to cert
 | publish | If enabled, messages from tracked targets (e.g. YouTube/Twitch/Twitter feeds) the bot posts in an Announcement channel will be "published" to subscribed servers automatically. | `toggle` | `disabled`
 | reactiontl | If enabled, users can react to messages with the 🗣 emoji to request a translation. | `toggle` | `enabled`
 | ps2 | If enabled, the PS2 lookup commands will be enabled. This is not relevant for most servers. | `toggle` | `disabled`
-| search | If enabled, the internet "search"/lookup commands will be available for use. These are able to be disabled quickly through this setting, as the search commands can be spammy or unwanted in some servers. If you want to disable one command specifically, you can use the **blacklist** command instead. | `toggle` | `enabled`
