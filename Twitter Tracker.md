@@ -15,10 +15,6 @@ The Twitter tracker is a feature that, when enabled, allows users to track any T
 | track | Track a Twitter feed in the current channel. If multiple trackers are enabled in this channel, Twitter can be targeted by prefixing the username with an @ or a Twitter profile link. | `track @YourTwitterHandle` <br /> `track twitter YourTwitterHandle` <br /> `track https://twitter.com/YourTwitterHandle/`
 | untrack | Untrack a Twitter feed in the current channel. | `untrack YourTwitterHandle` <br /> ...
 
-## Quick Setup Example
-
-![](https://i.imgur.com/WSvUdv6.png)
-
 # Twitter Feed Notification Configuration
 
 Configuration for the Twitter tracker is accessible through the `twitter` command. This command works the same as other [[Configuration Commands]]. For example, **twitter list** will view the current settings without editing, and **twitter** on its own will provide an **interactive embed** to set up the tracker.
@@ -35,4 +31,6 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | quote | If enabled, an update will be posted when tracked Twitter feeds `quote tweet` other users. | `enabled`
 | reply | If enabled, an update will be posted when tracked Twitter feeds post a `reply` to a Tweet. | `disabled`
 | rt | If enabled, an update will be posted when tracked Twitter feeds retweet other users. | `disabled`
+| mediaOnly | if enabled, ONLY Tweets containing media will be posted. Text-only Tweets will be dropped completely. This applies to all Tweets automatically posted in the current channel, including re-tweets. | `disabled`
 | translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `disabled`
+| stream | If enabled, Tweets will be recieved faster. (for high priority feeds) | `disabled`
