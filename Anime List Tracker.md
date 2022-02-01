@@ -38,7 +38,11 @@ By default, MAL/anilist will have to be specified as a target. For example, `tra
 
 ## Quick Setup Example
 
-![](https://i.imgur.com/V4AjT5T.png)
+![](https://i.imgur.com/p84yrkW.png)
+
+## OR
+
+![](https://i.imgur.com/bfr1hzd.png)
 
 <hr />
 
