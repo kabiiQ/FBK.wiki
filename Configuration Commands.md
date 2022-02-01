@@ -56,6 +56,7 @@ To view an interactive embed within Discord to change enabled features, simply r
 | log | Enables moderation logs in this channel. This is automatically enabled through the **log** command, so this property should not be touched unless you want to disable all logs to a channel. | `toggle` | `disabled` <br /> (but automatically enabled by using **log** command)
 | lock | If enabled, the **track** command will be restricted to channel moderators (`Manage Messages` permission). | `toggle` | `enabled`
 | starboarded | If enabled, messages in this channel are able to be voted onto your server's starboard (if a starboard is also configured). | `toggle` | `enabled`
+| logged | If enabled, messages in this channel will be included in any configured message edit or deletion log in this server. | `toggle` | `enabled`
 
 ## Example to enable `music` commands in a channel:
 
@@ -110,4 +111,5 @@ The `servercfg` (or `guildcfg`, `guildsettings`) command provides access to cert
 | invites | Allows FBK to pull the server's active invite codes. This is required for invite-specific autoroles or invite codes to display in the user join log. This option may disable itself if FBK has access denied to server invites at any point. | `toggle` | `enabled`
 | publish | If enabled, messages from tracked targets (e.g. YouTube/Twitch/Twitter feeds) the bot posts in an Announcement channel will be "published" to subscribed servers automatically. | `toggle` | `disabled`
 | reactiontl | If enabled, users can react to messages with the 🗣 emoji to request a translation. | `toggle` | `enabled`
+| twittervids | If enabled, FBK will attempt to provide a playable video link for Tweets linked by users. The user who posted the Tweet can react to the "X" reaction on the bot's post to delete it. | `toggle` | `disabled`
 | ps2 | If enabled, the PS2 lookup commands will be enabled. This is not relevant for most servers. | `toggle` | `disabled`
