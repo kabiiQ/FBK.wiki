@@ -74,7 +74,7 @@ These settings are all of type `toggle` and allow you adjust the content include
 | summary | If enabled, stream announcements will be changed to a stream summary when the stream ends. <br />If disabled, the announcement will be deleted when the stream ends. | `enabled`
 | viewers | If enabled, the stream summary will include the peak and average viewer counts. <br /> **summary** must be enabled. | `enabled`
 | game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. Twitch only. | `enabled`
-| pingRoles | When enabled, the `setmention` config in this server will be used for streams in this channel. If a channel has an assigned role, it will be pinged when the stream goes live (this is the default behavior). Only disable this if, for example, you have the same streams tracked in multiple channels and only want pings in one channel.
+| pingRoles | When enabled, the `setmention` config in this server will be used for streams in this channel. If a channel has an assigned role, it will be pinged when the stream goes live (this is the default behavior). Only disable this if, for example, you have the same streams tracked in multiple channels and only want pings in one channel. | `enabled`
 | pin | If enabled, active stream summaries will be pinned in the channel (bot must have Manage Messages permission) | `disabled`
 
 <hr />
