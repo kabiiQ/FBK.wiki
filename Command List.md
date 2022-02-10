@@ -177,7 +177,6 @@ Undocumented package pending removal or finishing
 | id | none | [[Discord-Info-Commands#get-a-users-discord-id]]
 | ids | getids, allids, roleids | [[Discord-Info-Commands#get-all-ids-in-a-server]]
 | role | gimme, iam, iamnot, give, assign, self, selfrole, togglerole, roletoggle | [[Command-Roles#allowing-users-to-self-assign-roles]]
-| screenshare | screen-share, share, sharescreen, screanshare | [[Utility-Commands#screenshare]]
 | server | serverinfo, guild, guildinfo | [[Discord-Info-Commands#get-server-info]]
 | timestamp | snowflakedate, checktimestamp, gettimestamp, timeof, timestampof, snowflaketime | [[Discord-Info-Commands#-get-the-timestamp-for-any-discord-id-snowflake]]
 | user | whoami, jointime | [[Discord-Info-Commands#user-info-summary-server-join-time]]
