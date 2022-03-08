@@ -34,3 +34,7 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | mediaOnly | if enabled, ONLY Tweets containing media will be posted. Text-only Tweets will be dropped completely. This applies to all Tweets automatically posted in the current channel, including re-tweets. | `disabled`
 | translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `disabled`
 | stream | If enabled, Tweets will be recieved faster. (for high priority feeds only please, this is experimental and if enabled for a large number of feeds this will need to be restricted) | `disabled`
+
+# Quick Setup
+
+![](https://i.imgur.com/nrcE12f.png)
