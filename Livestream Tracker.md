@@ -11,13 +11,15 @@
 
 - TwitCasting
 
+- Twitter Spaces
+
 # User Commands
 
 > 🔒 By default, channel moderators (Manage Messages permission) can track streams. Tracking can be enabled for all users by running `feature lock disable`. You may want to disable the other tracker types (anime, twitter) using the `feature` command for this use-case.
 
 | Command | Description | Usage Examples
 | ---     | ---         | ---
-| track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. <br /> <br />If a username is provided, the bot will assume another enabled tracker, such as **Twitch** or **Twitter**, was the intended target. <br /> Generally, YouTube channels can **NOT be tracked by username**. New YouTube "usernames" are not directly searchable through the YouTube API. <br />A YouTube URL such as `http://youtube.com/c/kabiiTV` will **NOT WORK**. Ensure you are using the 24-digit channel ID, for example `UC023Ti_L0wTJo6os1Bmuaew` <br/><br/> (Technically, very old YT channels with true usernames are trackable by name: `track yt LinusTechTips` will work) | `track kabiiTV` <br />`track twitch kabiiTV` <br /> `track https://twitch.tv/kabiitv` <br /><br />`track UCXuqSBlHAE6Xw-yeJA0Tunw` <br /> `track https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw` <br /><br /> `track twitcasting username` <br />`track https://twitcasting.tv/username`
+| track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. <br /> <br />If a username is provided, the bot will assume another enabled tracker, such as **Twitch** or **Twitter**, was the intended target. <br /> Generally, YouTube channels can **NOT be tracked by username**. New YouTube "usernames" are not directly searchable through the YouTube API. <br />A YouTube URL such as `http://youtube.com/c/kabiiTV` will **NOT WORK**. Ensure you are using the 24-digit channel ID, for example `UC023Ti_L0wTJo6os1Bmuaew` <br/><br/> (Technically, very old YT channels with true usernames are trackable by name: `track yt LinusTechTips` will work) | `track kabiiTV` <br />`track twitch kabiiTV` <br /> `track https://twitch.tv/kabiitv` <br /><br />`track UCXuqSBlHAE6Xw-yeJA0Tunw` <br /> `track https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw` <br /><br /> `track twitcasting username` <br />`track https://twitcasting.tv/username` <br /><br /> `track spaces irys_en`
 | untrack | Untrack a livestream in the current channel. | `untrack kabiiTV` <br /> `untrack twitch kabiiTV` <br /> `untrack https://twitch.tv/kabiiTV` <br /> (... see `track` command for more syntax)
 | trackvid | (YouTube-specific) Track a specific upcoming YouTube livestream and receive a ping reminder when it goes live. Optionally specify a role name or ID to instead ping a role when this stream goes live. | `trackvid 7Ltt-dTAUKH` <br /> `trackvid 7Ltt-dTAUKH Yall` (To ping role "Yall")
 | twitch | (Twitch-Specific) View current Twitch stream information. This type of message will not update or otherwise 'track' the livestream. | `twitch` <br /> `twitch dyrus`

@@ -35,6 +35,28 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `disabled`
 | stream | If enabled, Tweets will be recieved faster. (for high priority feeds only please, this is experimental and if enabled for a large number of feeds this will need to be restricted) | `disabled`
 
+# 🔔 Pinging a Role for Tweet activity with `setmention`
+
+To have a role mentioned when an account sends a new Tweet, you can use `setmention`. 
+
+Currently there is no configuration for which types of Tweets will mention, it is designed such that if a role ping is configured, any Tweets (including quote and replies, but NOT retweets), will ping the assigned role. Let me know if you have a use case for this to be configurable. Currently, it could still be done with 2 channels combining a combination of enabling only certain Tweet types in one channel using `twitter`, and disabling pings in the other channel `twitter pings disable`, but there is no direct configuration. 
+
+The role must already exist. This allows you to use an existing role in your server or create a new one for this purpose before running this command. 
+
+Usage: `setmention @<username> <role name/id or "none" to remove>`
+
+Example: 
+
+`setmention @ninomaeinanis Tweet Alerts`
+
+`setmention twitter ninomaeinanis Tweet Alerts`
+
+# Twitter Spaces 
+
+For notifications when Twitter Spaces from specific users are live, the livestream tracker module is used instead. More information is available on the [Livestream Tracker](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker) page, but the basic command is: `track spaces username`.
+
+This is seperated to allow use of other 'stream' features, such as `setmention` to ping specifically for Spaces being live, as well as to allow channel renaming during live events.
+
 # Quick Setup
 
 ![](https://i.imgur.com/nrcE12f.png)
