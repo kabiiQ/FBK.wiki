@@ -2,40 +2,36 @@
 
 Lookup commands allow you to access and display information from other websites within Discord.
 
-> ❗ If you do not want any of the lookup commands on this page used in your server, the entire set can be disabled by running the **servercfg search disable** command. Specific commands can still be disabled through the **blacklist** command. 
+## UrbanDictionary Lookup `/ud`
 
-## UrbanDictionary Lookup
+The `/ud` command allows you to look up a word or phrase on the [UrbanDictionary](https://www.urbandictionary.com/).
 
-The `ud` command allows you to look up a word or phrase on the [UrbanDictionary](https://www.urbandictionary.com/).
+## WolframAlpha Queries `/calc`
 
-Command: `ud <word>`
+The `/calc` command allows you to resolve a query using WolframAlpha. Wolfram supports a wide variety of inputs, taking both math and full sentence question inputs. 
 
-If no `word` is provided to look up, your username will be looked up.
+Examples: `/calc 2+2`
 
-## WolframAlpha Queries
+`/calc integrate x^2 sin^3 x dx`
 
-The `calc` command allows you to resolve a query using WolframAlpha. Wolfram supports a wide variety of inputs, taking both math and full sentence question inputs. 
+`/calc what is the circumference of planet earth` 
 
-Command: `calc <query>`
+## xkcd Comics `/xkcd`
 
-Examples: `calc 2+2`
+xkcd comics can be pulled with the `/xkcd` command.
 
-`calc integrate x^2 sin^3 x dx`
+## Twitch Stream Lookup `/ttv`
 
-`calc what is the circumference of planet earth` 
+The `/ttv` command allows you to view current information on a Twitch livestream.
 
-## xkcd Comics
+## Skeb Profile Lookup `/skeb`
 
-xkcd comics can be pulled with the **xkcd** command.
+Pull basic information on a Skeb user profile.
 
-To pull current comic: **xkcd**
+## Pixiv Image Embedder `/pixiv`
 
-To pull specific comic: **xkcd <comic #>**
+A very basic method to embed images for a Pixiv link.
 
-## Twitch Stream Lookup
+## Twitter Video Embedder `/twittervid`
 
-The `twitch` command allows you to view current information on a Twitch livestream.
-
-Command: `twitch <username>`
-
-Example: `twitch dyrus`
+A very basic method to pull a playable video from a Twitter link.

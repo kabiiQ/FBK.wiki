@@ -4,13 +4,13 @@ The user welcoming feature (henceforth "welcomer") can be used to welcome users 
 
 # Enabling the Welcomer
 
-Welcome messages are enabled as soon as you set up a channel that the messages will be sent to. This can be done quickly by running the command **welcome here** in the channel you want to be for welcoming users. It can also be set to a different channel by using **welcome channel #channel** but you must make sure the bot has permission to send messages in that channel. 
+Welcome messages are enabled as soon as you set up a channel that the messages will be sent to. This can be done quickly by running the command `/welcome channel` and set `value` to the channel you would like to use for welcoming users. The bot must have permission to send messages in that channel. 
 
-**welcome channel remove** will **disable** the welcomer and stop welcome messages from being posted.
+`/welcome channel reset:True` will **disable** the welcomer and stop welcome messages from being posted.
 
 # Welcome Message Configuration
 
-Configuration for the Twitter tracker is accessible through the `welcome` command. This command works the same as other [[Configuration Commands]]. For example, `welcome list` will view the current settings without editing, and `welcome` on its own will provide an **interactive embed** to set up the tracker.
+Configuration for the Twitter tracker is accessible through the `/welcome` command. This command works the same as other [[Configuration Commands]]. For example, `/welcome setup` will present an interactive embed for configuration.
 
 See the bottom of this wiki page for visual examples of welcomer configurations.
 
@@ -20,14 +20,16 @@ See the bottom of this wiki page for visual examples of welcomer configurations.
 
 | Property Name | Description | Type | Default Value | Applies To 
 | ---           | ---         | ---  | ---           | ---
-| channel | The channel ID that messages will be set to.<br />To **disable the welcomer**, run the command **welcome channel remove** which will unset this property. | `text channel` | not set | all
+| channel | The channel ID that messages will be set to.<br />To **disable the welcomer**, run the command `/welcome channel reset:true` which will unset this property. | `text channel` | not set | all
 | message | The message that will be sent as TEXT when a user joins the server. <br /><br />Plain-text allows this field to support **@mentioning** the user who has joined. **If you want to mention the user** joining your server, you must configure this field to include `&mention` somewhere.<br /><br />This field will always be included if it is configured. See below for the variables that can be inserted into this message. | `string` | not set | `TEXT`
-| image | If this is set to a valid image, the welcomer will generate a custom welcome image for users joining the server. You can set this field to a direct image upload to Discord. | `image` | not set | `IMAGE`
+| image | If this is set to a valid image, the welcomer will generate a custom welcome image for users joining the server. You can set this field with a direct image upload to Discord. | `image` | not set | `IMAGE`
 | color | The color used for text on a generated welcome image.<br />You can find a color using any HEX [color picker](https://www.google.com/search?q=color+picker) online or use the one in Discord. | `color` | `#FFFFFF` (white) | `IMAGE`
-| tagline | A (very short) message that will be prominent in the welcome image/embed. This is not used if neither an image or embed is enabled. | `string` | WELCOME | `IMAGE|EMBED`
-| text | Additional text which will be placed on the bottom of the generated welcome image/embed. <br />See below for the variables that can be inserted into this message. | `string` | Welcome to the server! | `IMAGE|EMBED`
+| tagline | A (very short) message that will be prominent in the welcome image/embed, if `useTagline` is Enabled. This is not used if neither an image or embed is enabled. | `string` | WELCOME | `IMAGE|EMBED`
+| useTagline | If the tagline should be included in the welcome image/embed. | `toggle` | `Enabled`
+| text | Additional text which will be placed on the bottom of the generated welcome image/embed, if `useImageText` is Enabled. <br />See below for the variables that can be inserted into this message. | `string` | Welcome to the server! | `IMAGE|EMBED`
+| useImageText | If the 'text' should be included on the generated welcome image/embed. | `toggle` | `Enabled`
 | avatar | If enabled, the joining user's avatar will be included in the welcome image/embed (if also enabled). This is not used if neither an image or embed is enabled. | `toggle` | `enabled` | `IMAGE|EMBED`
-| username | If enabled, the joining user's avatar will be included in the welcome image/embed. This is not used if neither an image or embed is enabled. | `toggle` | `enabled` | `IMAGE|EMBED`
+| username | If enabled, the joining user's avatar will be included in the welcome image/embed. This is not used if neither an image or embed is enabled. | `toggle` | `Enabled` | `IMAGE|EMBED`
 
 
 ## Variables
@@ -42,9 +44,11 @@ The `message` and `text` support variables. When a welcome message is generated,
 
 # Testing Welcomer Configuration
 
-The current welcomer configuration can be tested without requiring a user to join the server by running the command `welcome test`. This command will simulate that the user running it has just joined the server. 
+The current welcomer configuration can be tested without requiring a user to join the server by running the command `/welcome test`. This command will simulate that the user running it has just joined the server. 
 
 # Resulting Welcome Styles
+
+> # ❗❗ These images are not updated to the Slash Command update. Commands may slightly differ.
 
 Based on the configuration table above, the bot will generate a welcome message when users join your server. 
 

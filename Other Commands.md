@@ -4,8 +4,8 @@ Other, perhaps random commands.
 
 # Text to Regional Indicator Emoji 🔠
 
-Usage: `emojify <text>`
+Usage: `/emojify <TEXT>`
 
 # Garble Text 🎲
 
-Usage: `pepega <text>`
+Usage: `/garble <TEXT>`

@@ -2,51 +2,24 @@
 
 #### FBK does not have a focus on server moderation commands, but some utility commands are available. 
 
-# Mass Drag Users in Voice Channels
-
-## Dragging all users from one channel into another
+# Mass Drag Users in Voice Channels with `/drag`
 
 > 🔐 Requires the `Move Members` permission.
 
-Command: `drag`
+#### `/drag all` can be used to drag all users in voice channels into a specific voice channel.
 
-Using the `drag` command prepares the bot to move the users in her channel. Once `drag` is executed, the next time the bot is moved she will bring all the users in her current channel along with her. 
+#### `/drag between` can be used to drag users from one specific voice channel into another.
 
-## Dragging all users in the server into your voice channel
-
-> 🔐 Requires the `Manage Channels` permission.
-
-Command usage: `drag all`
-
-# Randomizing a Role's Color
+# Randomizing a Role's Color with `/randomizecolor`
 
 > 🔐 Requires the `Manage Role` permission.
 
-If you would like some help picking a new color for a role, see `randomcolor`!
-
-Command usage: `randomcolor <role name>`
-
-# Generic Moderation Commands
-
-##  Kick or Ban by User ID
-
-Again, these commands are not intended for taking over moderation functionality for a server.
-
-However, you may find the `ban` command useful for adding a ban for any user's ID, even if they are not in the server.
-
-### Commands
- 
-`kick <user ID>` <br />
-`ban <user ID>` <br />
-`unban <user ID>` <br />
-`slowmode <time in seconds>`
+If you would like some help picking a new color for a role, see `/randomizecolor`!
 
 # Removing Empty/Unused Roles
 
 > 🔐 Requires the `Manage Roles` permission.
 
-The `cleanroles` helps to find and remove roles which do not have any members. 
+The `/cleanroles` helps to find and remove roles which do not have any members. 
 
 You will be asked to confirm before the roles are deleted.
-
-Usage: `cleanroles`

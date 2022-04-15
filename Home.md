@@ -10,7 +10,7 @@ FBK is a publicly-hosted chat bot for your [Discord](https://discord.com/) serve
 
 # Add FBK to your Discord server
 
-FBK is now available for invite and public use as of December 2020. I have not done any sort of advertising yet, but feel free to use it or share it.
+FBK is now available for invite and public use, I have not done any sort of advertising yet, but feel free to use it or share it.
 
 #### [Invite link granting permissions necessary for ALL bot features](https://discord.com/oauth2/authorize?client_id=314672047718531072&permissions=288681168&scope=applications.commands%20bot)
 
@@ -81,7 +81,7 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
 
 
 # Development 
-![Kotlin](https://img.shields.io/badge/Kotlin-1.6.0-blue.svg?logo=Kotlin)
+![Kotlin](https://img.shields.io/badge/Kotlin-1.6.20-blue.svg?logo=Kotlin)
 ![Commit](https://img.shields.io/github/last-commit/kabiiQ/fbk)
 
 

@@ -1,58 +1,37 @@
-> ❓ The safest and quickest way to use commands targeting a user is to instead use their unique Discord ID. See the [Discord help article](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) on retrieving Discord user IDs.
-
 # 🕑 Get the timestamp for any Discord ID (snowflake)
 
 All Discord objects (users, channels, roles, servers...) have a unique ID (called a [snowflake](https://discordapp.com/developers/docs/reference#snowflakes)) that both serves as the object's identity and contains information such as the time the object was created.
 
-You can right click most objects in the client and if you are in Developer Mode, you will have an option to copy the ID. Putting that ID into the `timestamp` command will provide the exact time that object was created. This allows you to find when:
+You can right click most objects in the client and if you are in Developer Mode, you will have an option to copy the ID. Putting that ID into the `/timestamp` command will provide the exact time that object was created. This allows you to find when:
 - A user first made their account
 - A server role was created
 - A channel was created
 - A server was created
 - A message was sent
 
-Usage: `timestamp <id>`
+Usage: `/timestamp <Discord ID>`
 
 
 # ℹ️ User Info Commands
 
-## User info summary (server join time)
-Usage: `jointime <username, mention, or user ID>`
+## User info summary (server join time) with `/who`
+If a target `user` is not provided, the bot will display **your** account's join time.
 
-If a target `user` is not provided, the bot will look display your account's join time.
+## Get user avatar with `/avatar`
 
-Examples:
-`jointime` to get your own join time for the current server.
-`jointime kabii` to get the join time for `kabii` in the current server.
+`user` is optional, if it is not provided your own avatar will be retrieved. A user ID can be used to get avatars from outside the current server.
 
-## Get user avatar
+## Get a user's Discord ID with `/id`
 
-Usage: `avatar <username, mention, or user ID>` 
-
-`user` is optional, if it is not provided your own avatar will be retrieved. 
-
-Examples:
-
-- `avatar` to get your own avatar.
-- `avatar kabii` to get the avatar for `kabii` (must be in current server)
-- `avatar 83452231084412928` to the avatar for `kabii` (can be any user ID anywhere on Discord)
-
-## Get a user's Discord ID
-
-Usage: `id <username>`
-
-Looks up a user's Discord ID by username. User IDs can be more quickly found using Discord's ["Copy ID"](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) function. 
-
+Looks up a user's Discord ID by username. User IDs can also be found easily by using Discord's ["Copy ID"](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) function. 
 
 # 🏢 Server Info Commands
 
-## Get server icon
+## Get server icon with `/icon`
 
 Gets the server icon/avatar for the current server.
 
-Usage: `icon`
-
-## Get server info
+## Get server info with `/server`
 
 Gets information about the current Discord server.
 
@@ -63,10 +42,6 @@ Gets information about the current Discord server.
 - Voice region
 - Basic Nitro boost stats
 
-Usage: `server`
-
-## Get all IDs in a server
+## Get all IDs in a server with `/ids`
 
 The `ids` command will provide you with a file containing a list of all **role**, **channel**, and **user** ids from your server.
-
-Command usage: `ids`

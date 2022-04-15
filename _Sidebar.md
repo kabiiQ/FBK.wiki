@@ -21,7 +21,6 @@
 * [Discord Info Commands](https://github.com/kabiiQ/FBK/wiki/Discord-Info-Commands)
 * [Custom Commands](https://github.com/kabiiQ/FBK/wiki/Custom-Commands)
 * [Bot Meta Commands](https://github.com/kabiiQ/FBK/wiki/Bot-Meta-Commands)
-* [Command Roles](https://github.com/kabiiQ/FBK/wiki/Command-Roles)
 * [General Utility Commands](https://github.com/kabiiQ/FBK/wiki/Utility-Commands)
 * [Other Commands](https://github.com/kabiiQ/FBK/wiki/Other-Commands)
 ## Configuration Stuffs
