@@ -39,6 +39,14 @@ Anyone can add audio to queue once the feature is enabled. Since music commands 
 
 ### - `/search` can be used to search for a track by name, displaying the top results and allowing you to select the correct track within Discord.
 
+## Skipping Tracks in Queue with `/skip` 
+
+`/skip` will begin a vote-skip for the current track.
+
+By default, the track will be instantly skipped (without any need to vote-skip) if you were the user who queued it, or if you are a channel moderator.
+
+Admins can configure how many /skips (as a percentage of users in the voice channel) are needed, see [[Music-Player#configuration-using-musiccfg]].
+
 ## Playback Manipulation
 
 > 🔐 By default users have **permission for these commands only on tracks they queued**, or if they have the `Manage Messages` permission. You can think of this as users having "DJ" control over only their own tracks. You can instead allow all users to manipulate playback using the **/musiccfg restrictseek False** command. 
