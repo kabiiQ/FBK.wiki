@@ -11,7 +11,7 @@
 
 - TwitCasting
 
-- ~~Twitter Spaces~~ (NOT YET FUNCTIONAL)
+- Twitter Spaces (IN TESTING)
 
 # User Commands
 
