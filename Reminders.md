@@ -1,4 +1,4 @@
-# Reminders
+# Reminders 
 
 Create timed reminders for yourself in a server channel or privately in DM.
 

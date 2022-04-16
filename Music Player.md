@@ -1,4 +1,4 @@
-# Music Player 🔈 
+# Music Player 🔈
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 

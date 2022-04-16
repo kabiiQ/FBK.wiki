@@ -1,4 +1,4 @@
-# 🔑 FBK: Required Permissions
+# 🔑 FBK: Required Permissions 
 
 Discord bots require permissions in your Discord server to operate, exactly the same as how your moderators require roles/permissions. If you know what you are doing, you can restrict many permissions for users and bots to specific channels. You also can use an existing bot/mod role instead of using the default invite permissions which creates a role specifically for the bot.
 

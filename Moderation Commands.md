@@ -1,4 +1,4 @@
-# 🔨 Moderation Utility Commands
+# 🔨 Moderation Utility Commands 
 
 #### FBK does not have a focus on server moderation commands, but some utility commands are available. 
 

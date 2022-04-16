@@ -1,4 +1,4 @@
-# 🧹 Message Purge Commands
+# 🧹 Message Purge Commands 
 
 > 🔒 Using purge commands to delete messages in a channel requires you to have the `Manage Messages` permission in that channel. 
 

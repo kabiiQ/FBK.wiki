@@ -1,4 +1,4 @@
-# 📺 Anime List Tracker
+# 📺 Anime List Tracker 
 
 > ❗️ **Warning regarding multiple site trackers**
 > 

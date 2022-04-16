@@ -1,4 +1,4 @@
-# Temporary Voice Channels
+# Temporary Voice Channels 
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
 > 

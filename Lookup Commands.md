@@ -1,4 +1,4 @@
-# Lookup Commands
+# Lookup Commands 
 
 Lookup commands allow you to access and display information from other websites within Discord.
 

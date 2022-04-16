@@ -1,4 +1,4 @@
-# 👋 Automatic User Welcoming
+# 👋 Automatic User Welcoming 
 
 The user welcoming feature (henceforth "welcomer") can be used to welcome users to your server in a more configurable/dramatic way than the default Discord messages.
 

@@ -1,4 +1,4 @@
- # 🔧 General Bot Configuration
+ # 🔧 General Bot Configuration 
 
  > 📓 See the [Configuration Commands](https://github.com/kabiiQ/FBK/wiki/Configuration-Commands) page for more specific configuration options that are available.
 

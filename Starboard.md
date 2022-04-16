@@ -1,4 +1,4 @@
-# Starboard ⭐
+# Starboard ⭐ 
 
 A starboard is a channel in your Discord server where messages that receive enough "star" (⭐) emoji reactions will be placed. 
 

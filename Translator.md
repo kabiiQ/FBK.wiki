@@ -1,4 +1,4 @@
-# 📚 Translation Commands
+# 📚 Translation Commands 
 
 The `/translate` command can be used to translate text to/from other languages. 
 

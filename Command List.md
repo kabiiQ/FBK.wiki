@@ -1,4 +1,4 @@
-# ℹ Command List
+# ℹ Command List 
 
 This page is an automatically generated list of all bot commands with a link to their wiki page for further information.
 

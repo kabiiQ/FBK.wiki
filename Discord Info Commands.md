@@ -1,4 +1,4 @@
-# 🕑 Get the timestamp for any Discord ID (snowflake)
+# 🕑 Get the timestamp for any Discord ID (snowflake) 
 
 All Discord objects (users, channels, roles, servers...) have a unique ID (called a [snowflake](https://discordapp.com/developers/docs/reference#snowflakes)) that both serves as the object's identity and contains information such as the time the object was created.
 

@@ -1,4 +1,4 @@
-# 🔁 Custom Commands
+# 🔁 Custom Commands 
 
 Custom commands are simple commands that post a message of your choice (they simply echo your selected message to your users). Anyone in your server can use the command.
 

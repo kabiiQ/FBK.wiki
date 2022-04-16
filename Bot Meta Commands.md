@@ -1,4 +1,4 @@
-# Bot Information Commands
+# Bot Information Commands 
 
 Bot status and meta information.
 

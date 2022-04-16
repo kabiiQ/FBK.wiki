@@ -1,4 +1,4 @@
-# 👀 Moderation Logs
+# 👀 Moderation Logs 
 
 ### **TL;DR**
 > 🙋‍ For quick setup, simply run the `/log setup` command in the channel you would like to be a mod log. This will display an interactive Discord message allowing you to choose and activate loggers.

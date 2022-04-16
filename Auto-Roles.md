@@ -1,4 +1,4 @@
- # 🛠 `Autorole` Setup 
+ # 🛠 `Autorole` Setup
 
 Autoroles are rules which can be set up to automatically assign users certain roles in your server when they perform certain actions. 
 

@@ -1,4 +1,4 @@
-# ⚙️ Configuration Commands
+# ⚙️ Configuration Commands 
 
 > 💡 All the following configuration commands are functionally similar and are used the same way. They have a number of properties that can be modified for your specific server. 
 
