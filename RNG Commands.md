@@ -53,3 +53,15 @@ The `/ask` command returns an original **Magic 8 Ball™** response.
 # The `/coinflip` Command
 
 Usage: `/coinflip`
+
+# 🐥 Other Commands
+
+Other, perhaps random commands.
+
+# Text to Regional Indicator Emoji 🔠
+
+Usage: `/emojify <TEXT>`
+
+# Garble Text 🎲
+
+Usage: `/garble <TEXT>`
