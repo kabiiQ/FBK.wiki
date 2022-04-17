@@ -1,4 +1,4 @@
-# ℹ Command List 
+# ℹ Command List
 
 This page is an automatically generated list of all bot commands with a link to their wiki page for further information.
 
@@ -82,14 +82,14 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/np`:
 
 - (Music bot) Displays info on the audio that is "now playing" (np).
-- Wiki: [[Music-Player#queue-information]]
+- Wiki: [[Music-Player#--music-queue-information]]
 
 
 
 ### - `/play`:
 
 - (Music bot) Add a song or audio clip to the queue.
-- Wiki: [[Music-Player#playing-audio]]
+- Wiki: [[Music-Player#Music-Player#playing-music-with-the-play-command]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -103,7 +103,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/queue`:
 
 - (Music bot) View and edit the music queue.
-- Wiki: [[Music-Player#queue-manipulation]]
+- Wiki: [[Music-Player#--music-queue-information]]
 
 #### -- `/queue list`
 
@@ -159,7 +159,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/search`:
 
 - (Music bot) Searches for a track by name, allowing you to select the correct track to play.
-- Wiki: [[Music-Player#playing-audio]]
+- Wiki: [[Music-Player#playing-music-with-the-play-command]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -170,7 +170,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/seek`:
 
 - (Music bot) Skip around in the currently playing audio.
-- Wiki: [[Music-Player#playback-manipulation]]
+- Wiki: [[Music-Player#playing-music-with-the-play-command]]
 
 #### -- `/seek time`
 
@@ -212,7 +212,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/join`:
 
 - (Music bot) Summon me into your voice channel. (This is done automatically when playing music.)
-- Wiki: [[Music-Player#playing-audio]]
+- Wiki: [[Music-Player#Music-Player#commands]]
 
 
 
@@ -334,14 +334,14 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/channels`:
 
 - List channels in this server with enabled features.
-- Wiki: [[Configuration-Commands#listing-enabled-channel-features-in-the-server]]
+- Wiki: [[Configuration-Commands#the-feature-command-channel-features]]
 
 
 
 ### - `/customcommand`:
 
 - Add or remove basic custom commands
-- Wiki: [[Custom-Commands#creating-a-command-with-addcommand]]
+- Wiki: [[Custom-Commands]]
 
 #### -- `/customcommand add`
 
@@ -442,7 +442,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/connect4`:
 
 - Play a game of Connect 4 within Discord.
-- Wiki: [[Games-(Connect-4)#connect-4]]
+- Wiki: [[Games-(Connect-4)]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -520,7 +520,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/randomizecolor`:
 
 - Selects a randomized color for a role.
-- Wiki: [[Moderation-Commands#randomizing-a-roles-color]]
+- Wiki: [[Moderation-Commands#randomizing-a-roles-color-with-randomizecolor]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -540,14 +540,14 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/coinflip`:
 
 - Flip a coin!
-- Wiki: [[RNG-Commands#the-flip-command]]
+- Wiki: [[RNG-Commands#the-coinflip-command]]
 
 
 
 ### - `/emojify`:
 
 - Convert some text to regional indicator emojis.
-- Wiki: [[Other-Commands#text-to-regional-indicator-emoji-]]
+- Wiki: [[RNG-Commands#text-to-regional-indicator-emoji-]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -557,7 +557,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/garble`:
 
 - Garble a text message like you can't consistently type.
-- Wiki: [[Other-Commands#garble-text-]]
+- Wiki: [[RNG-Commands#garble-text-]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -600,19 +600,19 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/remind`:
 
 - Create a reminder to be sent to you in the near future.
-- Wiki: [[Utility-Commands#commands]]
+- Wiki: [[Reminders]]
 
 | Option | Type | Description
 | ---    | ---  | ---
-| `when*` | String | The time until this reminder should be sent. Examples: 2m or 6h or 1w
-| `what` | String | What you would like to be reminded about.
+| `time*` | String | The time until this reminder should be sent. Examples: 2m or 6h or 1w
+| `message` | String | What you would like to be reminded about.
 | `dm` | True/False | If you would like this reminder sent via DM rather than in this channel.
 
 
 ### - `/remindcancel`:
 
 - Cancel an existing reminder that is no longer needed.
-- Wiki: [[Utility-Commands#commands]]
+- Wiki: [[Reminders]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -622,7 +622,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/calc`:
 
 - Perform a calculation using the WolframAlpha knowledge engine.
-- Wiki: [[Lookup-Commands#wolframalpha-queries]]
+- Wiki: [[Lookup-Commands#wolframalpha-queries-calc]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -643,6 +643,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/skeb`:
 
 - Search skeb.jp for a user's profile.
+- Wiki: [[Lookup-Commands#skeb-profile-lookup-skeb]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -652,7 +653,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/ttv`:
 
 - Look up current information on a Twitch livestream.
-- Wiki: [[Lookup-Commands#twitch-stream-lookup]]
+- Wiki: [[Lookup-Commands#twitch-stream-lookup-ttv]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -671,7 +672,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/ud`:
 
 - Look up a term on Urban Dictionary.
-- Wiki: [[Lookup-Commands#urbandictionary-lookup]]
+- Wiki: [[Lookup-Commands#urbandictionary-lookup-ud]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -681,7 +682,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/xkcd`:
 
 - Look up a comic from xkcd.
-- Wiki: [[Lookup-Commands#xkcd-comics]]
+- Wiki: [[Lookup-Commands#xkcd-comics-xkcd]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -691,7 +692,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/setmention`:
 
 - Configure a role to be mentioned when a tracked channel goes live.
-- Wiki: [[Livestream-Tracker#content-creator-example-setting-a-default-channel]]
+- Wiki: [[Livestream-Tracker#-pinging-a-role-with-setmention]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -703,7 +704,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/streamrenamecfg`:
 
 - Configure the 'channel rename' stream tracker feature.
-- Wiki: [[Livestream-Tracker#configuration]]
+- Wiki: [[Livestream-Tracker#setting-stream-specific-charactersemoji]]
 
 #### -- `/streamrenamecfg set`
 
@@ -734,7 +735,6 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/tracked`:
 
 - List targets that are currently tracked in this channel.
-- Wiki: [[Livestream-Tracker#listing-tracked-streams-with-tracked]]
 
 
 
@@ -779,10 +779,22 @@ This page is an automatically generated list of all bot commands with a link to 
 | `language*` | String | The new default translation "target" language.
 
 
+### - `/tl`:
+
+- Translate text between languages
+- Wiki: [[Translator#-translation-commands]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `text*` | String | The text to translate.
+| `to` | String | The language to translate the text into, if not specified, the server's default will be used.
+| `from` | String | The language to translate the text from. Only needed if the language detection is incorrect.
+
+
 ### - `/translate`:
 
 - Translate text between languages
-- Wiki: [[Translator#simple-translation-to-your-default-language-with-translate-most-common]]
+- Wiki: [[Translator#-translation-commands]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -794,7 +806,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/avatar`:
 
 - Get a user's avatar.
-- Wiki: [[Discord-Info-Commands#get-user-avatar]]
+- Wiki: [[Discord-Info-Commands#get-user-avatar-with-avatar]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -834,7 +846,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/ids`:
 
 - Get a list of role, channel, and optionally user IDs for this server.
-- Wiki: [[Discord-Info-Commands#get-all-ids-in-a-server]]
+- Wiki: [[Discord-Info-Commands#get-all-ids-in-a-server-with-ids]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -844,7 +856,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/server`:
 
 - Get information on this Discord server.
-- Wiki: [[Discord-Info-Commands#get-server-info]]
+- Wiki: [[Discord-Info-Commands#get-server-info-with-server]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -864,7 +876,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/who`:
 
 - Pull information on user account creation and join date.
-- Wiki: [[Discord-Info-Commands#user-info-summary-server-join-time]]
+- Wiki: [[Discord-Info-Commands#user-info-summary-server-join-time-with-who]]
 
 | Option | Type | Description
 | ---    | ---  | ---
@@ -874,7 +886,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/drag`:
 
 - Mass-drag users between voice channels.
-- Wiki: [[Moderation-Commands#mass-drag-users-in-voice-channels]]
+- Wiki: [[Moderation-Commands#mass-drag-users-in-voice-channels-with-drag]]
 
 #### -- `/drag all`
 
@@ -932,7 +944,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/twitter`:
 
 - Configurable twitter tracker settings. Run '/twitter setup' to view all.
-- Wiki: [[Twitter-Tracker]]
+- Wiki: [[Twitter-Tracker#twitter-feed-notification-configuration]]
 
 #### -- `/twitter tweets`
 
@@ -999,7 +1011,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/feature`:
 
 - Configurable channel settings. Run '/feature setup' to view all.
-- Wiki: [[Configuration-Commands#the-config-command-channel-features]]
+- Wiki: [[Configuration-Commands#the-feature-command-channel-features]]
 
 #### -- `/feature anime`
 
@@ -1202,7 +1214,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/yt`:
 
 - Configurable youtube tracker settings. Run '/yt setup' to view all.
-- Wiki: [[Livestream-Tracker#-youtube-tracker-configuration-with-youtube]]
+- Wiki: [[Livestream-Tracker#-youtube-tracker-configuration-with-yt]]
 
 #### -- `/yt streams`
 
@@ -1257,7 +1269,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/cleanreactionscfg`:
 
 - Configurable reaction role settings. Run '/cleanreactionscfg setup' to view all.
-- Wiki: [[Configuration-Commands#the-reactions-command]]
+- Wiki: [[Configuration-Commands#the-cleanreactionscfg-command]]
 
 #### -- `/cleanreactionscfg clean`
 
@@ -1275,7 +1287,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/musiccfg`:
 
 - Configurable music bot settings. Run '/musiccfg setup' to view all.
-- Wiki: [[Music-Player#configuration]]
+- Wiki: [[Music-Player#configuration-using-musiccfg]]
 
 #### -- `/musiccfg deleteold`
 
@@ -1395,7 +1407,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/streamcfg`:
 
 - Configurable livestream tracker settings. Run '/streamcfg setup' to view all.
-- Wiki: [[Livestream-Tracker#configuration]]
+- Wiki: [[Livestream-Tracker#stream-notification-configuration-with-streamcfg]]
 
 #### -- `/streamcfg summary`
 
@@ -1582,7 +1594,7 @@ This page is an automatically generated list of all bot commands with a link to 
 ### - `/starboard`:
 
 - Configurable starboard settings. Run '/starboard setup' to view all.
-- Wiki: [[Starboard#starboard-configuration-starboard]]
+- Wiki: [[Starboard]]
 
 #### -- `/starboard channel`
 
