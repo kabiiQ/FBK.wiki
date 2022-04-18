@@ -2,6 +2,14 @@
 
 The `/translate` command can be used to translate text to/from other languages. 
 
+# Translating a Message in Discord
+
+You can request a translation of a message in Discord through the context menu (right-click menu) within Discord. 
+
+Right-click on the message -> Apps -> Translate Message
+
+This will request a translation of that message, including embedded link previews, into into the guild's [default target language.](Translator#set-the-default-target-language-with-setlang)
+
 # Simple translation to your 'default' language with `/translate` (most common)
 
 `/translate` can be ran without any language specified if you just want to translate all messages to your 'default' target language.
@@ -15,12 +23,6 @@ This language can be changed using the `setlang` command as mentioned below.
 ## Set the 'default' target language with `/setlang`
 
 The `/setlang` command will change the default translation target language. By default, this is `en` (English).
-
-# Triggering a translation with reactions
-
-Reacting to a message with 🗣 (`:speaking_head:`) will request a translation of that message, including embedded link previews, into the guild's [default target language.](Translator#set-the-default-target-language-with-setlang)
-
-Users can only request a translation to be sent if they have permission to speak in that channel. This feature can be further disabled guild-wide if required in the server's configuration. `servercfg reactiontl disable`.
 
 # Specifying the 'target' language for some text (common)
 
