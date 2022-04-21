@@ -11,7 +11,7 @@
 * [Reminders](https://github.com/kabiiQ/FBK/wiki/Reminders)
 * [Roll/RNG commands](https://github.com/kabiiQ/FBK/wiki/RNG-Commands)
 * [Internet "Lookup" Commands](https://github.com/kabiiQ/FBK/wiki/Lookup-Commands)
-* [Games](https://github.com/kabiiQ/FBK/wiki/Games-(Connect-4))
+* [Games](https://github.com/kabiiQ/FBK/wiki/Games)
 * [Message Purge Commands](https://github.com/kabiiQ/FBK/wiki/Purge-Messages)
 * [Starboard](https://github.com/kabiiQ/FBK/wiki/Starboard)
 ## More Commands
