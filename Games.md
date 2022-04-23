@@ -8,6 +8,10 @@ Games can be started using the `/game` command.
 
 `/game rps <USER>`
 
+# Tic-Tac-Toe
+
+`/game tictactoe <USER>`
+
 # Connect 4™
 
 Challenge your friends to a game of [Connect 4™](https://www.fgbradleys.com/rules/Connect%20Four.pdf) within Discord.
