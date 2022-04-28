@@ -12,7 +12,6 @@ Specific command wiki link: `/help command <COMMAND NAME>`
 Command information provided:
 - **A link to the command's wiki page**
 - All usable aliases for this command
-- If the command is currently enabled (using that server's current blacklist or whitelist settings)
 - A link to the command's source code 
 
 # Ping

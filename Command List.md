@@ -296,6 +296,64 @@ This page is an automatically generated list of all bot commands with a link to 
 
 - Manually reset the reaction counts for reaction roles in this channel back to 0
 
+#### -- `/autorole button`
+
+- Configure auto-roles where users can press a button to receive a role.
+
+#### -- `/autorole button create`
+
+- Create an auto-role where users can press a button to receive a role.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `style*` | Integer | Select to use separate buttons for each role or a drop-down list to select roles.
+| `message` | String | A message to be written above the auto-role buttons. Can be edited later. Use 
+ for new lines.
+#### -- `/autorole button edit`
+
+- Edit an existing button-based auto-role message.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `id*` | String | The message ID of the button-based auto-roles to be edited.
+| `style` | Integer | Include to edit the style: separate buttons for each role or a drop-down list to select roles.
+| `message` | String | Include to edit the message written above the auto-role buttons. Use 
+ for new lines.
+| `maxroles` | Integer | For role LISTS only. Limit the roles a user can select, such as for color roles. 0=Unlimited
+#### -- `/autorole button addrole`
+
+- Add a role to an existing button-based auto-role message.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `id*` | String | The message ID of the button-based auto-roles to be edited.
+| `role*` | Role | The role that users will be assigned.
+| `info` | String | Information about this role that will be presented to users.
+| `emoji` | String | An emoji that will represent this role on buttons.
+| `name` | String | An alternate name to use for this role on buttons/lists. Otherwise, the role name will be used.
+#### -- `/autorole button removerole`
+
+- Remove a role from an existing button-based auto-role message.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `id*` | String | The message ID of the button-based auto-roles to be edited.
+| `role*` | String | The role ID to be removed. Use /autorole button to remove a button setup entirely.
+#### -- `/autorole button delete`
+
+- DELETE a button-based auto-role message. Use /autorole button removerole to remove a single role.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `id*` | String | The message ID of the button-based auto-roles to be edited.
+#### -- `/autorole button convert`
+
+- Convert existing FBK reaction-roles on a message into button-roles
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `message*` | String | The Discord ID of the message containing FBK reaction-roles to be converted into button-roles.
+| `style*` | Integer | Include to edit the style: separate buttons for each role or a drop-down list to select roles.
 
 
 ### - `/blacklist`:

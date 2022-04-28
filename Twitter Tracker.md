@@ -35,7 +35,10 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | rt | If enabled, an update will be posted when tracked Twitter feeds retweet other users. | `Disabled`
 | mediaOnly | if enabled, ONLY Tweets containing media will be posted. Text-only Tweets will be dropped completely. This applies to all Tweets automatically posted in the current channel, including re-tweets. | `Disabled`
 | translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `Disabled`
-| stream | If enabled, Tweets will be recieved faster. (for high priority feeds only please, this is experimental and if enabled for a large number of feeds this will need to be restricted) | `Disabled`
+
+# High Visibility Twitter Feeds
+
+If you have a Twitter feed that has high visibility (**it pings users or you/your users want fast-as-possible tweets**) let me know the Twitter handle via Discord (I can be reached in the bot Discord or through DM if needed). It can be prioritized for near-instant Tweet updates. Currently this is manually maintained (most feeds, near-instant updates does not matter and this functionality is limited), but there is plenty of space if you have any desire for speed.
 
 # 🔔 Pinging a Role for Tweet activity with `/setmention`
 
