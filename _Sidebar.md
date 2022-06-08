@@ -26,4 +26,4 @@
 ## Configuration Stuffs
 * [Required Permissions](https://github.com/kabiiQ/FBK/wiki/Required-Permissions)
 * [More Configuration](https://github.com/kabiiQ/FBK/wiki/Configuration)
-* [Configuration Commands](https://github.com/kabiiQ/FBK/wiki/Configuration)
+* [Configuration Commands](https://github.com/kabiiQ/FBK/wiki/Configuration-Commands)
