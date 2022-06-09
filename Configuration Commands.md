@@ -8,7 +8,7 @@ Configuration commands accept the following types of input:
 
 ## **Basic Command Usage Example**
 
-Using a configuration command with `setup` will provide an interactive embed you can use to view and modify its settings. **For example**, the configuration command containing channel features is `/feature`. Running the `/feature setup` command will allow you to edit channel features through an interactive Discord message.
+Using a configuration command with `setup` or `config` will provide an interactive embed you can use to view and modify its settings. **For example**, the configuration command containing channel features is `/feature`. Running the `/feature setup` command will allow you to edit channel features through an interactive Discord message.
 
 ### **Advanced Command Usage**
 
@@ -28,6 +28,12 @@ The majority of configuration settings will be the `toggle` (boolean) type, and 
 Some properties may take a `string`, allowing you to set any custom message you want.
 
 Some properties may take a `number`.
+
+<br />
+
+# List of Configuration Commands in Discord
+
+The `/configs` command provides a reference to the configuration commands described here.
 
 <br />
 
