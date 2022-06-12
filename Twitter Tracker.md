@@ -44,7 +44,11 @@ If you have a Twitter feed that has high visibility (**it pings users or you/you
 
 To have a role mentioned when an account sends a new Tweet, you can use `/setmention`. 
 
-Currently there is no configuration for which types of Tweets will mention, it is designed such that if a role ping is configured, any Tweets (including quote and replies, but NOT retweets), will ping the assigned role. Let me know if you have a use case for this to be configurable. Currently, it could still be done with 2 channels combining a combination of enabling only certain Tweet types in one channel using `/twitter setup`, and disabling pings in the other channel `/twitter pings Disabled`, but there is no direct configuration. 
+## Changing which Tweets will ping with `/twitterping config`
+
+By default, if a role ping is configured, any Tweets (including quote and replies, but NOT retweets), will ping the assigned role. This can be changed using `/twitterping config`. 
+
+(Advanced) If you have the same feed tracked in two channels (and a role is configured to be pinged) in the same server and want to simply disable all pings in one of the channels, you can use `/twitterping pings Disabled`. 
 
 The role must already exist. This allows you to use an existing role in your server or create a new one for this purpose before running this command.
 
