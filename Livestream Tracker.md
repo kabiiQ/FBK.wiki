@@ -41,6 +41,12 @@ To REMOVE a configured role, run `/setmention` for the specific channel and do n
 
 Twitch/TwitCasting streams will currently not ping when going live if it was pinged in the last 6 hours.
 
+## Regarding YouTube membership streams 
+
+Members-only streams will often be picked up and displayed, which can create a notification and ping users who may not even be able to view that stream.
+
+If a YouTube membership stream is detected to be locked members-only content, the regular assigned role with `setmention` will NOT be pinged. This is a recent behavior change. `/setmention` has an option `membershiprole` if you have a role that you want pinged for these types of streams. It can be set to the same role as regular streams if that is the desired behavior. 
+
 ![](https://i.imgur.com/SncWTgh.png)
 ![](https://i.imgur.com/rKCpyr8.png)
 
