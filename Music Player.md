@@ -80,7 +80,7 @@ Admins can configure how many /skips (as a percentage of users in the voice chan
 | /music speed | Manipulate this track's playback speed anywhere 10% and 300% of the original speed. Specify the `percent`. `/music speed 200` would play a track twice as fast. `/music speed 100` or `/music reset` will return the playback to normal (100% speed).
 | /music pitch | Manipulate this track's pitch anywhere between 10% and 200% of the original. Specify the `percent`.
 | /music bass | Apply a bass boost to this track. Specify the percent of the `boost` from `0` (no boost) to `100` (maximum supported boost).
-| /music rotate | Apply a 3D anudio effect where the audio rotates 'around' the listener. Note that not all clients receive stereo audio from Discord, including Android. The rotation effect can be sped up by specifying a `speed`, the default is .25.
+| /music rotate | Apply a 3D audio effect where the audio rotates 'around' the listener. Note that not all clients receive stereo audio from Discord, including Android. The rotation effect can be sped up by specifying a `speed`, the default is .25.
 | /music doubletime | Apply a filter equivalent to `/music speed 125`.
 | /music nightcore | Apply a filter equivalent to `/music speed 125` + `/music pitch 125`
 | /music daycore | Apply a filter equivalent to `/music speed 75` + `/music pitch 75`
