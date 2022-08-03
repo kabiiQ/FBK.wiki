@@ -41,7 +41,7 @@ To REMOVE a configured role, run `/setmention` for the specific channel and do n
 
 Twitch/TwitCasting streams will currently not ping when going live if it was pinged in the last 6 hours.
 
-The `alternatementionrole` option allows you to set a different role that should be pinged for YouTube uploads and premieres. This is a requested feature, and if you want the same role pinged for all content (most common), you can just ignore this option in setmention.
+The `alternateuploadrole` option allows you to set a different role that should be pinged for YouTube uploads and premieres. This is a requested feature, and if you want the same role pinged for all content (most common), you can just ignore this option in setmention.
 
 ![](https://i.imgur.com/SncWTgh.png)
 ![](https://i.imgur.com/rKCpyr8.png)
