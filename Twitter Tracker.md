@@ -36,9 +36,12 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | mediaOnly | if enabled, ONLY Tweets containing media will be posted. Text-only Tweets will be dropped completely. This applies to all Tweets automatically posted in the current channel, including re-tweets. | `Disabled`
 | translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `Disabled`
 
-# High Visibility Twitter Feeds
+# Twitter Relay Speed
 
-If you have a Twitter feed that has high visibility (**it pings users or you/your users want fast-as-possible tweets**) let me know the Twitter handle via Discord (I can be reached in the bot Discord or through DM if needed). It can be prioritized for near-instant Tweet updates. Currently this is manually maintained (most feeds, near-instant updates does not matter and this functionality is limited), but there is plenty of space if you have any desire for speed.
+Currently new Twitter feeds are added to the high-priority "streaming" service (fast as possible Twitter updates) semi-manually. When I refresh the lists, all tracked Twitter feeds are added to this service. If you track a feed and want immediate updates, I can be reached in the bot discord or through DM if needed if you want me to refresh this list immediately. This should be automated eventually, but will require work to create a solution, and for now it's not super common that users track high priority feeds.
+
+Newly tracked feeds (feeds that are not tracked in ANY server) may receive signifigantly slower updates until added to the list. 
+
 
 # 🔔 Pinging a Role for Tweet activity with `/setmention`
 
