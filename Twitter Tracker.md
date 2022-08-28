@@ -55,7 +55,10 @@ By default, if a role ping is configured, any Tweets (including quote and replie
 
 The role must already exist. This allows you to use an existing role in your server or create a new one for this purpose before running this command.
 
+The currently configured role/text can be checked using the `/getmention` command.
+
 Example: `setmention username:@ninomaeinanis role:@Tweet Alerts`
+
 
 # Twitter Spaces 
 

@@ -39,6 +39,8 @@ The role must already exist. This allows you to use an existing role in your ser
 
 To REMOVE a configured role, run `/setmention` for the specific channel and do not specify a `role`.
 
+The currently configured role/text can be checked using the `/getmention` command.
+
 Twitch/TwitCasting streams will currently not ping when going live if it was pinged in the last 6 hours.
 
 The `alternateuploadrole` option allows you to set a different role that should be pinged for YouTube uploads and premieres. This is a requested feature, and if you want the same role pinged for all content (most common), you can just ignore this option in setmention.
