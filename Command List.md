@@ -674,6 +674,16 @@ This page is an automatically generated list of all bot commands with a link to 
 | `site` | Integer | The site name may need to be specified if it can not be inferred.
 
 
+### - `/getmention`:
+
+- Test the configured '/setmention' role ping for a tracked Twitter/livestream feed. (WILL PING ROLES)
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `username*` | String | The tracked stream/twitter feed that should send a ping
+| `site` | Integer | The site name may need to be specified if it can not be inferred.
+
+
 ### - `/streamrenamecfg`:
 
 - Configure the 'channel rename' stream tracker feature.
@@ -702,10 +712,11 @@ This page is an automatically generated list of all bot commands with a link to 
 | Option | Type | Description
 | ---    | ---  | ---
 | `username*` | String | The tracked stream/twitter feed that should send a ping
-| `role` | Role | The role that should be pinged. If empty, any configured role will no longer be pinged.
-| `membershiprole` | Role | A role to ping for YouTube member-only streams. Can be the same role as regular streams or none.
-| `text` | String | Text to be included along with the ping. If empty, any existing text will be removed.
 | `site` | Integer | The site name may need to be specified if it can not be inferred.
+| `role` | Role | The role that should be pinged. If empty, any configured role will no longer be pinged.
+| `text` | String | Text to be included along with the ping. If empty, any existing text will be removed.
+| `membershiprole` | Role | A role to ping for YouTube member-only streams. Can be the same role as regular streams or none.
+| `alternateuploadrole` | Role | An alternate role pinged for YouTube uploads/premieres. Most users should not touch this setting.
 
 
 ### - `/temp`:
@@ -1483,6 +1494,13 @@ This page is an automatically generated list of all bot commands with a link to 
 | Option | Type | Description
 | ---    | ---  | ---
 | `value` | Integer | The new value for pingRoles. Leave blank to check current value.
+#### -- `/streamcfg korotagger`
+
+- Send the video URL as plain text for YouTube livestreams (for KoroTagger compatibility)
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `value` | Integer | The new value for korotagger. Leave blank to check current value.
 #### -- `/streamcfg rename`
 
 - Rename this channel based on live channels
