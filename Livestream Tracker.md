@@ -11,7 +11,7 @@
 
 - TwitCasting
 
-- Twitter Spaces (IN TESTING)
+- Twitter Spaces
 
 # User Commands
 
@@ -19,7 +19,7 @@
 
 | Command | Description
 | ---     | ---      
-| /track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. <br /> <br />If a username is provided, the bot will assume another enabled tracker, such as **Twitch** or **Twitter**, was the intended target. <br /> Generally, YouTube channels can **NOT be tracked by username**. New YouTube "usernames" are not directly searchable through the YouTube API. <br />A YouTube URL such as `http://youtube.com/c/kabiiTV` will **NOT WORK**. Ensure you are using the 24-digit channel ID, for example `UC023Ti_L0wTJo6os1Bmuaew` <br /> <br />There is an alternate syntax available: `/track twitch:username`
+| /track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. <br /> <br />If a username is provided, the bot will assume another enabled tracker, such as **Twitch** or **Twitter**, was the intended target. <br /> Generally, YouTube channels can **NOT be tracked by username**. New YouTube "usernames" are not directly searchable through the YouTube API. **You must find the 24-character channel ID.** <br />A YouTube URL such as `http://youtube.com/c/kabiiTV` will **NOT WORK**. Ensure you are using the 24-digit channel ID, for example `UC023Ti_L0wTJo6os1Bmuaew` <br /> <br />There is an alternate syntax available to do everything in one option: `/track twitch:username`
 | /untrack | Untrack a livestream in the current channel. 
 | /trackvid | (YouTube-specific) Track a specific upcoming YouTube livestream and receive a ping reminder when it goes live. Optionally specify a role  to instead ping a role when this stream goes live.
 
@@ -48,9 +48,17 @@ The `alternateuploadrole` option allows you to set a different role that should 
 
 ## Regarding YouTube membership streams 
 
-Members-only streams will often be picked up and displayed, which can create a notification and ping users who may not even be able to view that stream.
+Members-only streams will often be picked up and displayed. To avoid pinging users who may not even be able to view that stream:
 
 If a YouTube membership stream is detected to be locked members-only content, the regular assigned role with `setmention` will NOT be pinged. `/setmention` has an option `membershiprole` if you have a role that you want pinged for these types of streams. It can be set to the same role as regular streams if that is the desired behavior. 
+
+Members-only streams can be missed by the bot if they are never listed as public. YouTube does not expose those videos. If the streamer is tracked on Twitter and ever tweets about the members-only stream with a YouTube link (common), the bot is able to use this information to discover the video and post it automatically.
+
+# Multiple Tracker Demonstration
+
+ ### (With `setmention` configured the same for all)
+
+![](https://i.imgur.com/vcC4CBe.png)
 
 
 # ❗❗ YouTube Tracker Configuration with `/yt`
@@ -139,22 +147,3 @@ You can view existing configurations using `/streamrenamecfg list`.
 # Listing Tracked Streams with `/tracked`
 
 The `/tracked` command will list all ;track'ed targets (yt, twitch, myanimelist).
-
-<br /><hr />
-
-# Twitch Demonstration
-## Stream Notification Example
-
-![](https://i.imgur.com/BtOEWRP.png)
-
-## Post-stream `summary` (with `setmention` configured)
-
-![](https://i.imgur.com/yTAKxS6.png)
-
-# YouTube Demonstration 
-
-## Stream Notification Example
-
-## Post-stream `summary` (with `setmention` configured)
-
-![](https://i.imgur.com/Ke6KrMu.png)
