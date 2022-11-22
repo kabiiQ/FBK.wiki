@@ -7,213 +7,15 @@ This page is an automatically generated list of all bot commands with a link to 
 
 > ❓ For all command options, `*` indicates it is required to run the command. All other options are "optional" and are not required in the Discord client, but may be useful to change the behavior of some commands.
 
-### - `/music`:
+### - Message Command: `Translate Message`
 
-- (Music bot) Apply a "filter" to the currently playing audio.
-- Wiki: [[Music-Player#audio-manipulationfilters]]
 
-#### -- `/music volume`
 
-- Change the playback volume.
 
-| Option | Type | Description
-| ---    | ---  | ---
-| `percent` | Integer | The volume level. Default volume is 15.
-#### -- `/music sample`
+### - `/configs`:
 
-- Play the current track for a specified amount of time and then automatically skip it.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `duration*` | String | Duration of the track to sample. For example, 'sample 2m' will play 2 more minutes of audio.
-#### -- `/music sampleto`
-
-- Similar to sample, instead sampleto only plays the current track until a specific timestamp.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `timestamp*` | String | Timestamp at which to skip. For example, 'sampleto 2m' will skip the current track at 2:00 in.
-#### -- `/music speed`
-
-- Manipulate the playback speed.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `percent*` | Integer | % to manipulate the audio playback speed. "100" or using /reset will restore normal speed.
-#### -- `/music pitch`
-
-- Manipulate the playback pitch.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `percent*` | Integer | % to manipulate the audio pitch. "100" or using /reset will return the pitch to normal.
-#### -- `/music bass`
-
-- Apply a bass boost.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `boost` | Integer | % of maximum bass boost to apply (0-100). "0" or using /reset will remove the boost.
-#### -- `/music rotate`
-
-- Apply a 3D audio effect where the audio rotates 'around' the listener.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `speed` | Decimal | The speed of the rotation effect. The default is .25
-#### -- `/music doubletime`
-
-- Applies a "double time" filter equivalent to: speed 125
-
-#### -- `/music nightcore`
-
-- Applies a "nightcore" filter equivalent to: speed 125 + pitch 125
-
-#### -- `/music daycore`
-
-- Applies a "daycore" filter equivalent to: speed 75 + pitch 75
-
-#### -- `/music reset`
-
-- Resets all active audio filters to return audio to normal.
-
-
-
-### - `/np`:
-
-- (Music bot) Displays info on the audio that is "now playing" (np).
-- Wiki: [[Music-Player#--music-queue-information]]
-
-
-
-### - `/play`:
-
-- (Music bot) Add a song or audio clip to the queue.
-- Wiki: [[Music-Player#Music-Player#playing-music-with-the-play-command]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `song*` | String | Provide either: a YouTube video ID, a YouTube search query, or a direct link to a supported source.
-| `playlist` | True/False | Set to True to add ALL tracks from a YouTube playlist to the queue.
-| `forceplay` | True/False | Play this track immediately, pausing any current track until the new one ends.
-| `next` | True/False | Add this track to the front of the queue rather than the end ("skipping the line")
-| `attachment` | Attachment | Optionally play an attached audio file directly. The 'song' text will be ignored.
-| `volume` | Integer | Set the volume level for this track (for example, if this track is known to be very quiet)
-
-
-### - `/queue`:
-
-- (Music bot) View and edit the music queue.
-- Wiki: [[Music-Player#--music-queue-information]]
-
-#### -- `/queue list`
-
-- View the current music queue.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `from` | Integer | Optionally specify the track to start listing the queue from, such as queue 10.
-#### -- `/queue remove`
-
-- Remove music from the queue.
-
-#### -- `/queue remove tracks`
-
-- Remove tracks by their position in the queue.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `numbers*` | String | Track # in queue to remove. Accepts ranges such as: remove 1, remove 1-4, remove 3-, remove all
-#### -- `/queue remove user`
-
-- Remove tracks by the user who queued them.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `who*` | User | The user to remove queued tracks from.
-#### -- `/queue pause`
-
-- Pause audio playback indefinitely.
-
-#### -- `/queue resume`
-
-- Resume audio playback if paused.
-
-#### -- `/queue loop`
-
-- Toggle queue looping. When enabled, tracks are re-added to the queue after they finish playing.
-
-#### -- `/queue replay`
-
-- Re-add the currently playing audio track to the end of the queue.
-
-#### -- `/queue shuffle`
-
-- Shuffles the audio tracks currently in queue.
-
-#### -- `/queue clear`
-
-- Removes all audio tracks waiting in queue. Does not skip the current track.
-
-
-
-### - `/search`:
-
-- (Music bot) Searches for a track by name, allowing you to select the correct track to play.
-- Wiki: [[Music-Player#playing-music-with-the-play-command]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `search*` | String | The text to search for
-| `site` | Integer | The site to search on. If not provided, default to YouTube
-
-
-### - `/seek`:
-
-- (Music bot) Skip around in the currently playing audio.
-- Wiki: [[Music-Player#playing-music-with-the-play-command]]
-
-#### -- `/seek time`
-
-- Seek to a specific timestamp in this track.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `timestamp*` | String | Timestamp to skip playback to in this track. Example, /seek time 2:10
-#### -- `/seek forward`
-
-- Skip forward in this track. (Fast-forward)
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `time` | String | Time to skip forwards in the current track. If no time is provided, 30 seconds will be used.
-#### -- `/seek backward`
-
-- Skip backward in this track. (Rewind)
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `time` | String | Time to skip backwards in the current track. If no time is provided, 30 seconds will be used.
-
-
-### - `/skip`:
-
-- (Music bot) Vote to skip the currently playing audio. Will instantly skip if you have permission.
-- Wiki: [[Music-Player#queue-manipulation]]
-
-
-
-### - `/stop`:
-
-- (Music bot) Combines 'clear' and 'skip'. Skips all tracks in queue (for which you have permission).
-- Wiki: [[Music-Player#queue-manipulation]]
-
-
-
-### - `/summon`:
-
-- (Music bot) Summon me into your voice channel. (This is done automatically when playing music.)
-- Wiki: [[Music-Player#Music-Player#commands]]
+- List available FBK configuration commands.
+- Wiki: [[https://github.com/kabiiQ/FBK/wiki/Configuration-Commands]]
 
 
 
@@ -358,20 +160,6 @@ This page is an automatically generated list of all bot commands with a link to 
 | `style*` | Integer | Include to edit the style: separate buttons for each role or a drop-down list to select roles.
 
 
-### - `/channels`:
-
-- List channels in this server with enabled features.
-- Wiki: [[Configuration-Commands#the-feature-command-channel-features]]
-
-
-
-### - `/configs`:
-
-- List available FBK configuration commands.
-- Wiki: [[https://github.com/kabiiQ/FBK/wiki/Configuration-Commands]]
-
-
-
 ### - `/customcommand`:
 
 - Add or remove basic custom commands
@@ -440,85 +228,257 @@ This page is an automatically generated list of all bot commands with a link to 
 
 
 
-### - `/connect4`:
+### - `/channels`:
 
-- Connect 4 has moved! Use /game connect4
-
-
-
-### - `/game`:
-
-- Challenge a friend to a game within Discord!
-- Wiki: [[Games]]
-
-#### -- `/game connect4`
-
-- Challenge a friend to a game of Connect 4!
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `user*` | User | The user to challenge.
-#### -- `/game rps`
-
-- Challenge a friend to a game of Rock Paper Scissors.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `user*` | User | The user to challenge.
-| `rounds` | Integer | Change how many rounds are played! Defaults to best of 3.
-#### -- `/game tictactoe`
-
-- Challenge a friend to a game of Tic-tac-toe.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `user*` | User | The user to challenge.
-
-
-### - `/botinfo`:
-
-- Display basic bot information: uptime, version
-- Wiki: [[Bot-Meta-Commands#bot-info-command]]
+- List channels in this server with enabled features.
+- Wiki: [[Configuration-Commands#the-feature-command-channel-features]]
 
 
 
-### - `/datadeletionrequest`:
+### - `/skip`:
 
-- (Privacy) Delete any collected data on your Discord user account or server.
-
-#### -- `/datadeletionrequest user`
-
-- Delete ALL INFORMATION concerning your USER ACCOUNT. Irreversible, breaking operation.
-
-#### -- `/datadeletionrequest server`
-
-- Delete ALL INFORMATION concerning this Discord server. Irreversible, breaking operation.
+- (Music bot) Vote to skip the currently playing audio. Will instantly skip if you have permission.
+- Wiki: [[Music-Player#queue-manipulation]]
 
 
 
-### - `/help`:
+### - `/np`:
 
-- Display information about FBK's commands
-- Wiki: [[Bot-Meta-Commands#command-information]]
+- (Music bot) Displays info on the audio that is "now playing" (np).
+- Wiki: [[Music-Player#--music-queue-information]]
 
-#### -- `/help command`
 
-- Display information on a specific command
+
+### - `/stop`:
+
+- (Music bot) Combines 'clear' and 'skip'. Skips all tracks in queue (for which you have permission).
+- Wiki: [[Music-Player#queue-manipulation]]
+
+
+
+### - `/play`:
+
+- (Music bot) Add a song or audio clip to the queue.
+- Wiki: [[Music-Player#Music-Player#playing-music-with-the-play-command]]
 
 | Option | Type | Description
 | ---    | ---  | ---
-| `command*` | String | The command to look up.
-#### -- `/help wiki`
+| `song*` | String | Provide either: a YouTube video ID, a YouTube search query, or a direct link to a supported source.
+| `playlist` | True/False | Set to True to add ALL tracks from a YouTube playlist to the queue.
+| `forceplay` | True/False | Play this track immediately, pausing any current track until the new one ends.
+| `next` | True/False | Add this track to the front of the queue rather than the end ("skipping the line")
+| `attachment` | Attachment | Optionally play an attached audio file directly. The 'song' text will be ignored.
+| `volume` | Integer | Set the volume level for this track (for example, if this track is known to be very quiet)
 
-- Display a link to the general FBK wiki page
+
+### - `/search`:
+
+- (Music bot) Searches for a track by name, allowing you to select the correct track to play.
+- Wiki: [[Music-Player#playing-music-with-the-play-command]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `search*` | String | The text to search for
+| `site` | Integer | The site to search on. If not provided, default to YouTube
+
+
+### - `/queue`:
+
+- (Music bot) View and edit the music queue.
+- Wiki: [[Music-Player#--music-queue-information]]
+
+#### -- `/queue list`
+
+- View the current music queue.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `from` | Integer | Optionally specify the track to start listing the queue from, such as queue 10.
+#### -- `/queue remove`
+
+- Remove music from the queue.
+
+#### -- `/queue remove tracks`
+
+- Remove tracks by their position in the queue.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `numbers*` | String | Track # in queue to remove. Accepts ranges such as: remove 1, remove 1-4, remove 3-, remove all
+#### -- `/queue remove user`
+
+- Remove tracks by the user who queued them.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `who*` | User | The user to remove queued tracks from.
+#### -- `/queue pause`
+
+- Pause audio playback indefinitely.
+
+#### -- `/queue resume`
+
+- Resume audio playback if paused.
+
+#### -- `/queue loop`
+
+- Toggle queue looping. When enabled, tracks are re-added to the queue after they finish playing.
+
+#### -- `/queue replay`
+
+- Re-add the currently playing audio track to the end of the queue.
+
+#### -- `/queue shuffle`
+
+- Shuffles the audio tracks currently in queue.
+
+#### -- `/queue clear`
+
+- Removes all audio tracks waiting in queue. Does not skip the current track.
 
 
 
-### - `/ping`:
+### - `/music`:
 
-- Test FBK's ability to respond to you on Discord.
-- Wiki: [[Bot-Meta-Commands#ping]]
+- (Music bot) Apply a "filter" to the currently playing audio.
+- Wiki: [[Music-Player#audio-manipulationfilters]]
 
+#### -- `/music volume`
+
+- Change the playback volume.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `percent` | Integer | The volume level. Default volume is 15.
+#### -- `/music sample`
+
+- Play the current track for a specified amount of time and then automatically skip it.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `duration*` | String | Duration of the track to sample. For example, 'sample 2m' will play 2 more minutes of audio.
+#### -- `/music sampleto`
+
+- Similar to sample, instead sampleto only plays the current track until a specific timestamp.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `timestamp*` | String | Timestamp at which to skip. For example, 'sampleto 2m' will skip the current track at 2:00 in.
+#### -- `/music speed`
+
+- Manipulate the playback speed.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `percent*` | Integer | % to manipulate the audio playback speed. "100" or using /reset will restore normal speed.
+#### -- `/music pitch`
+
+- Manipulate the playback pitch.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `percent*` | Integer | % to manipulate the audio pitch. "100" or using /reset will return the pitch to normal.
+#### -- `/music bass`
+
+- Apply a bass boost.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `boost` | Integer | % of maximum bass boost to apply (0-100). "0" or using /reset will remove the boost.
+#### -- `/music rotate`
+
+- Apply a 3D audio effect where the audio rotates 'around' the listener.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `speed` | Decimal | The speed of the rotation effect. The default is .25
+#### -- `/music doubletime`
+
+- Applies a "double time" filter equivalent to: speed 125
+
+#### -- `/music nightcore`
+
+- Applies a "nightcore" filter equivalent to: speed 125 + pitch 125
+
+#### -- `/music daycore`
+
+- Applies a "daycore" filter equivalent to: speed 75 + pitch 75
+
+#### -- `/music reset`
+
+- Resets all active audio filters to return audio to normal.
+
+
+
+### - `/summon`:
+
+- (Music bot) Summon me into your voice channel. (This is done automatically when playing music.)
+- Wiki: [[Music-Player#Music-Player#commands]]
+
+
+
+### - `/seek`:
+
+- (Music bot) Skip around in the currently playing audio.
+- Wiki: [[Music-Player#playing-music-with-the-play-command]]
+
+#### -- `/seek time`
+
+- Seek to a specific timestamp in this track.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `timestamp*` | String | Timestamp to skip playback to in this track. Example, /seek time 2:10
+#### -- `/seek forward`
+
+- Skip forward in this track. (Fast-forward)
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `time` | String | Time to skip forwards in the current track. If no time is provided, 30 seconds will be used.
+#### -- `/seek backward`
+
+- Skip backward in this track. (Rewind)
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `time` | String | Time to skip backwards in the current track. If no time is provided, 30 seconds will be used.
+
+
+### - `/tl`:
+
+- Translate text between languages
+- Wiki: [[Translator#-translation-commands]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `text*` | String | The text to translate.
+| `to` | String | The language to translate the text into, if not specified, the server's default will be used.
+| `from` | String | The language to translate the text from. Only needed if the language detection is incorrect.
+| `translator` | String | The preferred translator to complete this request. Changes based on availability.
+
+
+### - `/translate`:
+
+- Translate text between languages
+- Wiki: [[Translator#-translation-commands]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `text*` | String | The text to translate.
+| `to` | String | The language to translate the text into, if not specified, the server's default will be used.
+| `from` | String | The language to translate the text from. Only needed if the language detection is incorrect.
+| `translator` | String | The preferred translator to complete this request. Changes based on availability.
+
+
+### - `/setlang`:
+
+- Change the default translation "target" language.
+- Wiki: [[Translator#set-the-default-target-language-with-setlang]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `language*` | String | The new default translation "target" language.
 
 
 ### - `/purge`:
@@ -553,14 +513,239 @@ This page is an automatically generated list of all bot commands with a link to 
 | `role*` | Role | The role to change the color of.
 
 
-### - `/ask`:
+### - `/linkyoutubemembers`:
 
-- Ask the bot a question (get a random Magic 8 Ball response)
-- Wiki: [[RNG-Commands#the-ask-command]]
+- Link a YouTube chat's members to a Discord role on this server.
 
 | Option | Type | Description
 | ---    | ---  | ---
-| `question` | String | The "question".
+| `channel` | String | The YouTube channel ID to link to.
+| `reset` | True/False | If any current YouTube chat should be unlinked.
+
+
+### - `/ytlink`:
+
+- Link a YouTube account (from your Discord profile) to FBK.
+
+
+
+### - `/remind`:
+
+- Create a reminder to be sent to you in the near future.
+- Wiki: [[Reminders]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `time*` | String | The time until this reminder should be sent. Examples: 2m or 6h or 1w
+| `message` | String | What you would like to be reminded about.
+| `dm` | True/False | If you would like this reminder sent via DM rather than in this channel.
+
+
+### - `/remindcancel`:
+
+- Cancel an existing reminder that is no longer needed.
+- Wiki: [[Reminders]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `reminder*` | Integer | The ID of the reminder you would like to cancel, found where you created the reminder.
+
+
+### - `/streamrenamecfg`:
+
+- Configure the 'channel rename' stream tracker feature.
+- Wiki: [[Livestream-Tracker#setting-stream-specific-charactersemoji]]
+
+#### -- `/streamrenamecfg set`
+
+- Set a character to represent a specific stream. See wiki for details
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `stream*` | String | The username/id of the tracked stream being configured.
+| `character` | String | The character/oshi mark for this channel. Will be removed if not specified
+| `site` | Integer | The site name may need to be specified if it can not be inferred.
+#### -- `/streamrenamecfg list`
+
+- List the existing configured characters/marks.
+
+
+
+### - `/editmention`:
+
+- Configure a role to be mentioned when a tracked channel goes live. Edits the specified options.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `username*` | String | The tracked stream/twitter feed pings to edit
+| `role` | Role | The role that should be pinged. If empty, any configured role will no longer be pinged.
+| `site` | Integer | The site name may need to be specified if it can not be inferred.
+| `text` | String | Text to be included along with the ping.
+| `membershiprole` | Role | A role to ping for YouTube member-only streams. Can be the same role as regular streams or none.
+| `membershiptext` | String | Text to be included for YouTube member-only streams.
+| `upcomingrole` | Role | A role to ping for 'upcoming' YouTube streams (must be configured to be posted)
+| `creationrole` | Role | A role to ping when YouTube streams are initially scheduled (must be configured to be posted)
+| `alternateuploadrole` | Role | An alternate role pinged for YouTube uploads/premieres. Most users should not touch this setting.
+| `twittercolor` | String | A custom color to apply to Tweet messages for this feed.
+
+
+### - `/setmention`:
+
+- REMOVES PREVIOUS CONFIGS. Configure a role to be mentioned when a tracked channel goes live.
+- Wiki: [[Livestream-Tracker#-pinging-a-role-with-setmention]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `username*` | String | The tracked stream/twitter feed that should send a ping
+| `role` | Role | The role that should be pinged. If empty, any configured role will no longer be pinged.
+| `site` | Integer | The site name may need to be specified if it can not be inferred.
+| `text` | String | Text to be included along with the ping. If empty, any existing text will be removed.
+| `membershiprole` | Role | A role to ping for YouTube member-only streams. Can be the same role as regular streams or none.
+| `membershiptext` | String | Text to be included for YouTube member-only streams.
+| `upcomingrole` | Role | A role to ping for 'upcoming' YouTube streams (must be configured to be posted)
+| `creationrole` | Role | A role to ping when YouTube streams are initially scheduled (must be configured to be posted)
+| `alternateuploadrole` | Role | An alternate role pinged for YouTube uploads/premieres. Most users should not touch this setting.
+| `twittercolor` | String | A custom color to apply to Tweet messages for this feed.
+
+
+### - `/getmention`:
+
+- Test the configured '/setmention' role ping for a tracked Twitter/livestream feed. (WILL PING ROLES)
+- Wiki: [[Livestream-Tracker#-pinging-a-role-with-setmention]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `username*` | String | The tracked stream/twitter feed that should send a ping
+| `site` | Integer | The site name may need to be specified if it can not be inferred.
+
+
+### - `/untrack`:
+
+- Untrack a currently tracked channel/feed.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `username*` | String | The username to untrack. @username for Twitter, Twitch username, YouTube channel ID (see wiki)
+| `site` | Integer | The site name may need to be specified if it can not be inferred.
+
+
+### - `/trackvid`:
+
+- Track a specific upcoming YouTube live stream.
+- Wiki: [[Livestream-Tracker#user-commands]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `video*` | String | The YouTube video ID or URL of an UPCOMING live stream to track.
+| `role` | Role | If specified, a role will be pinged when this stream goes live.
+
+
+### - `/track`:
+
+- Track a streamer's channel (yt, twitch, twitcasting) or Twitter feed. See the wiki for more details.
+- Wiki: [[Livestream-Tracker]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `username*` | String | The username to track. @username for Twitter, username for Twitch, channel ID for YouTube (see wiki)
+| `site` | Integer | The site name may need to be specified if it can not be inferred.
+
+
+### - `/tracked`:
+
+- List targets that are currently tracked in this channel.
+
+
+
+### - `/usetracker`:
+
+- Set the default site for 'track' commands in this channel.
+- Wiki: [[Configuration#overriding-the-default-website-for-track-with-the-usetracker-command]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `site*` | Integer | The site to use as the new default tracker.
+
+
+### - `/game`:
+
+- Challenge a friend to a game within Discord!
+- Wiki: [[Games]]
+
+#### -- `/game connect4`
+
+- Challenge a friend to a game of Connect 4!
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `user*` | User | The user to challenge.
+#### -- `/game rps`
+
+- Challenge a friend to a game of Rock Paper Scissors.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `user*` | User | The user to challenge.
+| `rounds` | Integer | Change how many rounds are played! Defaults to best of 3.
+#### -- `/game tictactoe`
+
+- Challenge a friend to a game of Tic-tac-toe.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `user*` | User | The user to challenge.
+
+
+### - `/connect4`:
+
+- Connect 4 has moved! Use /game connect4
+
+
+
+### - `/ping`:
+
+- Test FBK's ability to respond to you on Discord.
+- Wiki: [[Bot-Meta-Commands#ping]]
+
+
+
+### - `/help`:
+
+- Display information about FBK's commands
+- Wiki: [[Bot-Meta-Commands#command-information]]
+
+#### -- `/help command`
+
+- Display information on a specific command
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `command*` | String | The command to look up.
+#### -- `/help wiki`
+
+- Display a link to the general FBK wiki page
+
+
+
+### - `/botinfo`:
+
+- Display basic bot information: uptime, version
+- Wiki: [[Bot-Meta-Commands#bot-info-command]]
+
+
+
+### - `/datadeletionrequest`:
+
+- (Privacy) Delete any collected data on your Discord user account or server.
+
+#### -- `/datadeletionrequest user`
+
+- Delete ALL INFORMATION concerning your USER ACCOUNT. Irreversible, breaking operation.
+
+#### -- `/datadeletionrequest server`
+
+- Delete ALL INFORMATION concerning this Discord server. Irreversible, breaking operation.
+
 
 
 ### - `/coinflip`:
@@ -568,36 +753,6 @@ This page is an automatically generated list of all bot commands with a link to 
 - Flip a coin!
 - Wiki: [[RNG-Commands#the-coinflip-command]]
 
-
-
-### - `/emojify`:
-
-- Convert some text to regional indicator emojis.
-- Wiki: [[RNG-Commands#text-to-regional-indicator-emoji-]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `text*` | String | The text to convert to emojis.
-
-
-### - `/garble`:
-
-- Garble a text message like you can't consistently type.
-- Wiki: [[RNG-Commands#garble-text-]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `text*` | String | The text to garble.
-
-
-### - `/pick`:
-
-- Pick an option from a list.
-- Wiki: [[RNG-Commands#the-pick-command]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `list` | String | Space-separated list of "options" to pick randomly from.
 
 
 ### - `/roll`:
@@ -623,286 +778,50 @@ This page is an automatically generated list of all bot commands with a link to 
 | `count` | Integer | How many 'dice' to roll. Default: 1
 
 
-### - `/remind`:
+### - `/emojify`:
 
-- Create a reminder to be sent to you in the near future.
-- Wiki: [[Reminders]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `time*` | String | The time until this reminder should be sent. Examples: 2m or 6h or 1w
-| `message` | String | What you would like to be reminded about.
-| `dm` | True/False | If you would like this reminder sent via DM rather than in this channel.
-
-
-### - `/remindcancel`:
-
-- Cancel an existing reminder that is no longer needed.
-- Wiki: [[Reminders]]
+- Convert some text to regional indicator emojis.
+- Wiki: [[RNG-Commands#text-to-regional-indicator-emoji-]]
 
 | Option | Type | Description
 | ---    | ---  | ---
-| `reminder*` | Integer | The ID of the reminder you would like to cancel, found where you created the reminder.
+| `text*` | String | The text to convert to emojis.
 
 
-### - `/calc`:
+### - `/ask`:
 
-- Perform a calculation using the WolframAlpha knowledge engine.
-- Wiki: [[Lookup-Commands#wolframalpha-queries-calc]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `query*` | String | The calculation to perform.
-
-
-### - `/pixiv`:
-
-- A very rudimentary Pixiv image embedder.
+- Ask the bot a question (get a random Magic 8 Ball response)
+- Wiki: [[RNG-Commands#the-ask-command]]
 
 | Option | Type | Description
 | ---    | ---  | ---
-| `url*` | String | The Pixiv URL to get images from.
-| `start` | Integer | The first image in the Pixiv album to include. Defaults to 1.
-| `count` | Integer | How many images to include. Default behavior will include up to 6 images after StartImage.
+| `question` | String | The "question".
 
 
-### - `/skeb`:
+### - `/pick`:
 
-- Search skeb.jp for a user's profile.
-- Wiki: [[Lookup-Commands#skeb-profile-lookup-skeb]]
+- Pick an option from a list.
+- Wiki: [[RNG-Commands#the-pick-command]]
 
 | Option | Type | Description
 | ---    | ---  | ---
-| `username*` | String | The skeb username to look up
+| `list` | String | Space-separated list of "options" to pick randomly from.
 
 
-### - `/ttv`:
+### - `/garble`:
 
-- Look up current information on a Twitch livestream.
-- Wiki: [[Lookup-Commands#twitch-stream-lookup-ttv]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `username*` | String | The Twitch username to look up.
-
-
-### - `/twittervid`:
-
-- Gets a playable video from a Tweet.
+- Garble a text message like you can't consistently type.
+- Wiki: [[RNG-Commands#garble-text-]]
 
 | Option | Type | Description
 | ---    | ---  | ---
-| `url*` | String | The Tweet URL to check for a video.
-
-
-### - `/ud`:
-
-- Look up a term on Urban Dictionary.
-- Wiki: [[Lookup-Commands#urbandictionary-lookup-ud]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `term*` | String | The term to look up on Urban Dictionary.
-
-
-### - `/xkcd`:
-
-- Look up a comic from xkcd.
-- Wiki: [[Lookup-Commands#xkcd-comics-xkcd]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `id` | Integer | The ID of the xkcd comic to retrieve. If not provided, returns the current comic.
-
-
-### - `/getmention`:
-
-- Test the configured '/setmention' role ping for a tracked Twitter/livestream feed. (WILL PING ROLES)
-- Wiki: [[Livestream-Tracker#-pinging-a-role-with-setmention]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `username*` | String | The tracked stream/twitter feed that should send a ping
-| `site` | Integer | The site name may need to be specified if it can not be inferred.
-
-
-### - `/setmention`:
-
-- Configure a role to be mentioned when a tracked channel goes live.
-- Wiki: [[Livestream-Tracker#-pinging-a-role-with-setmention]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `username*` | String | The tracked stream/twitter feed that should send a ping
-| `site` | Integer | The site name may need to be specified if it can not be inferred.
-| `role` | Role | The role that should be pinged. If empty, any configured role will no longer be pinged.
-| `text` | String | Text to be included along with the ping. If empty, any existing text will be removed.
-| `membershiprole` | Role | A role to ping for YouTube member-only streams. Can be the same role as regular streams or none.
-| `alternateuploadrole` | Role | An alternate role pinged for YouTube uploads/premieres. Most users should not touch this setting.
-
-
-### - `/streamrenamecfg`:
-
-- Configure the 'channel rename' stream tracker feature.
-- Wiki: [[Livestream-Tracker#setting-stream-specific-charactersemoji]]
-
-#### -- `/streamrenamecfg set`
-
-- Set a character to represent a specific stream. See wiki for details
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `stream*` | String | The username/id of the tracked stream being configured.
-| `character` | String | The character/oshi mark for this channel. Will be removed if not specified
-| `site` | Integer | The site name may need to be specified if it can not be inferred.
-#### -- `/streamrenamecfg list`
-
-- List the existing configured characters/marks.
-
-
-
-### - `/track`:
-
-- Track a streamer's channel (yt, twitch, twitcasting) or Twitter feed. See the wiki for more details.
-- Wiki: [[Livestream-Tracker]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `username*` | String | The username to track. @username for Twitter, username for Twitch, channel ID for YouTube (see wiki)
-| `site` | Integer | The site name may need to be specified if it can not be inferred.
-
-
-### - `/tracked`:
-
-- List targets that are currently tracked in this channel.
-
-
-
-### - `/trackvid`:
-
-- Track a specific upcoming YouTube live stream.
-- Wiki: [[Livestream-Tracker#user-commands]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `video*` | String | The YouTube video ID or URL of an UPCOMING live stream to track.
-| `role` | Role | If specified, a role will be pinged when this stream goes live.
-
-
-### - `/untrack`:
-
-- Untrack a currently tracked channel/feed.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `username*` | String | The username to untrack. @username for Twitter, Twitch username, YouTube channel ID (see wiki)
-| `site` | Integer | The site name may need to be specified if it can not be inferred.
-
-
-### - `/usetracker`:
-
-- Set the default site for 'track' commands in this channel.
-- Wiki: [[Configuration#overriding-the-default-website-for-track-with-the-usetracker-command]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `site*` | Integer | The site to use as the new default tracker.
-
-
-### - `/setlang`:
-
-- Change the default translation "target" language.
-- Wiki: [[Translator#set-the-default-target-language-with-setlang]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `language*` | String | The new default translation "target" language.
-
-
-### - `/tl`:
-
-- Translate text between languages
-- Wiki: [[Translator#-translation-commands]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `text*` | String | The text to translate.
-| `to` | String | The language to translate the text into, if not specified, the server's default will be used.
-| `from` | String | The language to translate the text from. Only needed if the language detection is incorrect.
-| `translator` | String | The preferred translator to complete this request. Changes based on availability.
-
-
-### - `/translate`:
-
-- Translate text between languages
-- Wiki: [[Translator#-translation-commands]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `text*` | String | The text to translate.
-| `to` | String | The language to translate the text into, if not specified, the server's default will be used.
-| `from` | String | The language to translate the text from. Only needed if the language detection is incorrect.
-| `translator` | String | The preferred translator to complete this request. Changes based on availability.
-
-
-### - `/avatar`:
-
-- Get a user's avatar.
-- Wiki: [[Discord-Info-Commands#get-user-avatar-with-avatar]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `user` | User | The user to get the avatar for. If not provided, your own avatar will be retrieved.
-
-
-### - `/cleanroles`:
-
-- Delete roles on this server with no members.
-- Wiki: [[Moderation-Commands#removing-emptyunused-roles]]
-
+| `text*` | String | The text to garble.
 
 
 ### - `/top`:
 
 - Jump to the top of a channel.
 
-
-
-### - `/icon`:
-
-- Get the Discord server's icon.
-- Wiki: [[Discord-Info-Commands#get-server-icon]]
-
-
-
-### - `/id`:
-
-- Get the ID of a user in your server.
-- Wiki: [[Discord-Info-Commands#get-a-users-discord-id]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `user` | User | The user to get the ID of. Defaults to yourself.
-
-
-### - `/ids`:
-
-- Get a list of role, channel, and optionally user IDs for this server.
-- Wiki: [[Discord-Info-Commands#get-all-ids-in-a-server-with-ids]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `users` | True/False | Include all user IDs in this list.
-
-
-### - `/server`:
-
-- Get information on this Discord server.
-- Wiki: [[Discord-Info-Commands#get-server-info-with-server]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `id` | String | The server to get info on. Defaults to current server if not specified.
 
 
 ### - `/timestamp`:
@@ -925,6 +844,140 @@ This page is an automatically generated list of all bot commands with a link to 
 | `user` | User | The user to pull account information for.
 
 
+### - `/avatar`:
+
+- Get a user's avatar.
+- Wiki: [[Discord-Info-Commands#get-user-avatar-with-avatar]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `user` | User | The user to get the avatar for. If not provided, your own avatar will be retrieved.
+
+
+### - `/ids`:
+
+- Get a list of role, channel, and optionally user IDs for this server.
+- Wiki: [[Discord-Info-Commands#get-all-ids-in-a-server-with-ids]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `users` | True/False | Include all user IDs in this list.
+
+
+### - `/id`:
+
+- Get the ID of a user in your server.
+- Wiki: [[Discord-Info-Commands#get-a-users-discord-id]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `user` | User | The user to get the ID of. Defaults to yourself.
+
+
+### - `/icon`:
+
+- Get the Discord server's icon.
+- Wiki: [[Discord-Info-Commands#get-server-icon]]
+
+
+
+### - `/cleanroles`:
+
+- Delete roles on this server with no members.
+- Wiki: [[Moderation-Commands#removing-emptyunused-roles]]
+
+
+
+### - `/server`:
+
+- Get information on this Discord server.
+- Wiki: [[Discord-Info-Commands#get-server-info-with-server]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `id` | String | The server to get info on. Defaults to current server if not specified.
+
+
+### - `/twittervid`:
+
+- Gets a playable video from a Tweet.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `url*` | String | The Tweet URL to check for a video.
+
+
+### - `/pixiv`:
+
+- A very rudimentary Pixiv image embedder.
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `url*` | String | The Pixiv URL to get images from.
+| `start` | Integer | The first image in the Pixiv album to include. Defaults to 1.
+| `count` | Integer | How many images to include. Default behavior will include up to 6 images after StartImage.
+
+
+### - `/xkcd`:
+
+- Look up a comic from xkcd.
+- Wiki: [[Lookup-Commands#xkcd-comics-xkcd]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `id` | Integer | The ID of the xkcd comic to retrieve. If not provided, returns the current comic.
+
+
+### - `/skeb`:
+
+- Search skeb.jp for a user's profile.
+- Wiki: [[Lookup-Commands#skeb-profile-lookup-skeb]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `username*` | String | The skeb username to look up
+
+
+### - `/ud`:
+
+- Look up a term on Urban Dictionary.
+- Wiki: [[Lookup-Commands#urbandictionary-lookup-ud]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `term*` | String | The term to look up on Urban Dictionary.
+
+
+### - `/ttv`:
+
+- Look up current information on a Twitch livestream.
+- Wiki: [[Lookup-Commands#twitch-stream-lookup-ttv]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `username*` | String | The Twitch username to look up.
+
+
+### - `/calc`:
+
+- Perform a calculation using the WolframAlpha knowledge engine.
+- Wiki: [[Lookup-Commands#wolframalpha-queries-calc]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `query*` | String | The calculation to perform.
+
+
+### - `/temp`:
+
+- Create a temporary voice channel.
+- Wiki: [[Utility-Commands#temporary-voice-channels]]
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `name` | String | The name for the new voice channel.
+
+
 ### - `/drag`:
 
 - Mass-drag users between voice channels.
@@ -945,27 +998,6 @@ This page is an automatically generated list of all bot commands with a link to 
 | ---    | ---  | ---
 | `from*` | Channel | Voice channel to drag users FROM.
 | `to*` | Channel | Voice channel to drag users into.
-
-
-### - `/temp`:
-
-- Create a temporary voice channel.
-- Wiki: [[Utility-Commands#temporary-voice-channels]]
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `name` | String | The name for the new voice channel.
-
-
-### - `/ytlink`:
-
-- Link a YouTube account (from your Discord profile) to FBK.
-
-
-
-### - Message Command: `Translate Message`
-
-
 
 
 ### - User Command: `Get User Avatar`
