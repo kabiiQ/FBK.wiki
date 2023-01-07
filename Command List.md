@@ -907,17 +907,6 @@ This page is an automatically generated list of all bot commands with a link to 
 | `url*` | String | The Tweet URL to check for a video.
 
 
-### - `/pixiv`:
-
-- A very rudimentary Pixiv image embedder.
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `url*` | String | The Pixiv URL to get images from.
-| `start` | Integer | The first image in the Pixiv album to include. Defaults to 1.
-| `count` | Integer | How many images to include. Default behavior will include up to 6 images after StartImage.
-
-
 ### - `/xkcd`:
 
 - Look up a comic from xkcd.
@@ -1615,6 +1604,13 @@ This page is an automatically generated list of all bot commands with a link to 
 | Option | Type | Description
 | ---    | ---  | ---
 | `value` | Integer | The new value for useimagetext. Leave blank to check current value.
+#### -- `/welcome textoutline`
+
+- Use a black outline to make image text more visible
+
+| Option | Type | Description
+| ---    | ---  | ---
+| `value` | Integer | The new value for textoutline. Leave blank to check current value.
 #### -- `/welcome message`
 
 - Text message sent when welcoming new user
