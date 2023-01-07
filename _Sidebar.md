@@ -7,7 +7,6 @@
 * [Twitter tracker](https://github.com/kabiiQ/FBK/wiki/Twitter-Tracker)
 ## Common Features
 * [Translator](https://github.com/kabiiQ/FBK/wiki/Translator)
-* [Music Player](https://github.com/kabiiQ/FBK/wiki/Music-Player)
 * [Reminders](https://github.com/kabiiQ/FBK/wiki/Reminders)
 * [Roll/RNG commands](https://github.com/kabiiQ/FBK/wiki/RNG-Commands)
 * [Internet "Lookup" Commands](https://github.com/kabiiQ/FBK/wiki/Lookup-Commands)
