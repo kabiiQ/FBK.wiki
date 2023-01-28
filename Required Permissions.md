@@ -2,7 +2,7 @@
 
 Discord bots require permissions in your Discord server to operate, exactly the same as how your moderators require roles/permissions. If you know what you are doing, you can restrict many permissions for users and bots to specific channels. You also can use an existing bot/mod role instead of using the default invite permissions which creates a role specifically for the bot.
 
-> 🔓 If you truly do not want to understand Discord permissions, you can use the alternate bot invite link which assigns Administrator permission (all permissions, access to all channels): [Administrator Invite Link](https://discord.com/api/oauth2/authorize?client_id=1040265007247663144&permissions=8&scope=bot)
+> 🔓 If you truly do not want to understand Discord permissions, you can use the alternate bot invite link which assigns Administrator permission (all permissions, access to all channels): [Administrator Invite Link](https://discord.com/api/oauth2/authorize?client_id=966202845865074738&permissions=8&scope=bot)
 > 
 > ![](https://i.imgur.com/Bgjt4bW.png)
 
