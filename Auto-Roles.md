@@ -7,10 +7,35 @@ All autorole commands follow the basic command format of `/autorole <trigger typ
 > 🔐 Modifying a server's autorole rules requires you to have the `Manage Roles` permission in that server.
 
 #### ⚙️ Currently supported triggers: 
+    - Users selecting roles with Buttons
     - Users joining your server
     - Users joining/leaving a voice channel
     - Users reacting to a specific message
 
+
+# Assigning a Role Automatically Using Buttons
+
+Users can be allowed to select roles in a server using Buttons. Buttons are a relatively new Discord feature and are good to replace "reaction" role assignment entirely.
+
+They can be used similarly to reaction roles, and there is a command to convert directly from exisitng FBK reaction roles.
+
+With buttons, the bot must send the message that the buttons will be added to. However, you are still able to edit this message later using commands.
+
+# **Tasks**
+
+## Creating a new "button role" (bot) message
+
+
+
+## Adding a role to a "button role" message
+
+## Removing a role from a "button role" message
+
+## Editing the content of an existing "button role" message
+
+## Deleting a "button role" message entirely
+
+## Creating a "button role" message from an FBK reaction role message
 
 # Assigning a Role to Users Joining your Server
 
@@ -96,6 +121,11 @@ Command: `/autorole voice list`
 <hr />
 
 # Assigning a Role to Users Reacting to a Specific Message
+
+# NOT RECOMMENDED. USE BUTTON ROLES
+
+## It is recommended to use **Button Roles** (at the top of this page) instead of reaction roles. Reactions were not originally intended for this use, and we finally have a proper alternative.
+<br />
 
 A role can automatically be assigned to users reacting to a specific pre-configured message.
 
