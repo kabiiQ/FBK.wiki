@@ -25,17 +25,68 @@ With buttons, the bot must send the message that the buttons will be added to. H
 
 ## Creating a new "button role" (bot) message
 
+Command: `/autorole button create <STYLE> (message)`
+
+Both `style` and `message` are optional when creating a new button role message. They can be set here, or edited later on after adding roles.
+
+The `message` is the content sent within the bot embed. You can always edit this later.
+
+### Styles
+
+The `style` can be set to either `buttons` or `dropdown`. 
+
+The `buttons` style will use a dedicated button for each role added to this message, while the `dropdown` style will use a drop-down list allowing users to select their roles. In general, `dropdown` makes more sense if you are adding more than one or two roles. The `dropdown` style allows users to see which roles from this message they currently have selected when they go to edit their roles.
+
+### Individual button style:
+
+![](https://i.imgur.com/FyxKqgR.png)
+
+### Drop-down list style:
+
+![](https://i.imgur.com/LSz4Vbc.png)
 
 
 ## Adding a role to a "button role" message
 
+Command: `/autorole button addrole <ID> <ROLE> (info) (emoji) (name)`
+
+`ID` is the message ID of the button role message to add a role to. Clicking on this field provides autocomplete suggestions of all the active button role messages in this channel. 
+
+`ROLE` is the role that users can add/remove by interacting with the button role message. Clicking on this field allows you to select any role from your server, but please ensure FBK has permission to assign users to this role **(Manage Role permissions and a role ABOVE the role being assigned)**.
+
+`info` is an optional field for a description of the role. It is displayed in the `dropdown` style and next to the roles in the message (if `listroles` is enabled on the message).
+
+`emoji` is an emoji representing this role. It is displayed similarly to the `info` field.
+
+`name` is an alternative name to represent this role. It is displayed on both `button` and `dropdown` styles, if you would like users to see a different name than the actual role name when they select their roles.
+
 ## Removing a role from a "button role" message
+
+Command: `/autorole button removerole <ID> <ROLE>`
+
+Both the `ID` and `ROLE` fields will provide autocomplete suggestions to quickly provide valid IDs.
 
 ## Editing the content of an existing "button role" message
 
+Command: `/autorole button edit <ID> (style) (message) (maxroles) (listroles)`
+
+The edit command allows you to change an existing button role message, with some additional options.
+
+`style` and `message` can be changed at any time and have the same role as described in creating a button role message.
+
+`maxroles` can be set to the number of maximum roles a user can select from this message. This limitation only works with the `dropdown` style, as it provides an interactive way to represent the limit. The default value, 0, represents no limit on roles selected.
+
+`listroles` can be disabled to remove the "listing" of roles in the button role message, which will otherwise be included underneath the `message` that is set.
+
 ## Deleting a "button role" message entirely
 
+Command: `/autorole button delete <ID>`
+
 ## Creating a "button role" message from an FBK reaction role message
+
+Command: `/autorole button convert <MESSAGE ID> <STYLE>`
+
+The convert command allows you to create a button role message in the current channel, with information copied from an existing FBK reaction role setup. 
 
 # Assigning a Role to Users Joining your Server
 
