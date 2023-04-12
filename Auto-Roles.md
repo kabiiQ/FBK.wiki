@@ -88,6 +88,12 @@ Command: `/autorole button convert <MESSAGE ID> <STYLE>`
 
 The convert command allows you to create a button role message in the current channel, with information copied from an existing FBK reaction role setup. 
 
+<hr /> <hr />
+
+> END OF BUTTON ROLES INFO. It is highly recommended to use button roles over reaction roles.
+
+<hr /> <hr />
+
 # Assigning a Role to Users Joining your Server
 
 A role can be automatically assigned to users joining your server. You can configure this to only give the role to users joining with a specific invite*, or to any user joining the server.
