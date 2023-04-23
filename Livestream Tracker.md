@@ -11,8 +11,6 @@
 
 - TwitCasting
 
-- Twitter Spaces
-
 # User Commands
 
 > 🔒 By default, channel moderators (Manage Messages permission) can track streams. Tracking can be enabled for all users by running `feature lock disable`. You may want to disable the other tracker types (anime, twitter) using the `feature` command for this use-case.
@@ -54,7 +52,7 @@ Members-only streams will often be picked up and displayed. To avoid pinging use
 
 If a YouTube membership stream is detected to be locked members-only content, the regular assigned role with `setmention` will NOT be pinged. `/setmention` has an option `membershiprole` if you have a role that you want pinged for these types of streams. It can be set to the same role as regular streams if that is the desired behavior. 
 
-Members-only streams can be missed by the bot if they are never listed as public. YouTube does not expose those videos. If the streamer is tracked on Twitter and ever tweets about the members-only stream with a YouTube link (common), the bot is able to use this information to discover the video and post it automatically.
+Members-only streams can be missed by the bot if they are never listed as public. YouTube does not expose those videos. If the streamer is tracked on Twitter and ever tweets about the members-only stream with a YouTube link (common), the bot is able to use this information to discover the video and post it automatically. Otherwise, it can be discovered by any user running /trackvid with the video (in any Discord channel with the bot).
 
 # Multiple Tracker Demonstration
 

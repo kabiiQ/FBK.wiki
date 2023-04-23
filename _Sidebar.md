@@ -4,7 +4,6 @@
 ## "Tracker" Commands
 * [Livestream trackers](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker)
 * [Anime list trackers](https://github.com/kabiiQ/FBK/wiki/Anime-List-Tracker)
-* [Twitter tracker](https://github.com/kabiiQ/FBK/wiki/Twitter-Tracker)
 ## Common Features
 * [Translator](https://github.com/kabiiQ/FBK/wiki/Translator)
 * [Music Player](https://github.com/kabiiQ/FBK/wiki/Music-Player)

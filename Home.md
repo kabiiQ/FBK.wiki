@@ -35,12 +35,10 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
   - [Livestream/Video notifications](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker)
     - Post information on specific streams while they are live
     - Optionally mention a role when they become live
-    - Currently supports **Twitch**, **TwitCasting**, **Twitter Spaces** livestreams, and **YouTube** livestreams/video uploads.
+    - Currently supports **Twitch**, **TwitCasting**, and **YouTube** livestreams/video uploads.
   - [Anime/manga list update notifications](https://github.com/kabiiQ/FBK/wiki/Anime-List-Tracker)
     - Post information when tracked user's lists are updated
     - Currently supports **MyAnimeList, kitsu.io, anilist.co**
-  - [Twitter feed update notifications](https://github.com/kabiiQ/FBK/wiki/Twitter-Tracker)
-    - Post information when specific users post a Tweet!
 
   - ## **[Music Player](https://github.com/kabiiQ/FBK/wiki/Music-Player)**
   - [Play songs from multiple locations](https://github.com/kabiiQ/FBK/wiki/Music-Player#playing-music-with-the-play-command)

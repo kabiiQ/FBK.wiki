@@ -1,5 +1,11 @@
 # 📭 Twitter Tracker 
 
+# 🔒 NOTICE: TWITTER INTEGRATION PUBLIC ACCESS NO LONGER AVAILABLE 🔒
+
+After Twitter removed free access to their API, it has become much more difficult to retreive Tweets for tracking and posting. Currently anyone can run these commands, but there is a very limited set of feeds that are able to be tracked. 
+
+<hr /> <hr /> <hr /> <hr />
+
 > ❗️ **Warning regarding multiple site trackers**
 > 
 > The bot will not be able to always guess the site you are trying to track. In this case, if a username was provided with an @ before it the bot would assume Twitter, otherwise it would assume Twitch. You will need to specify the site name, track using a full profile URL, or set the default for the channel using the [/usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
@@ -35,12 +41,6 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | rt | If enabled, an update will be posted when tracked Twitter feeds retweet other users. | `Disabled`
 | mediaOnly | if enabled, ONLY Tweets containing media will be posted. Text-only Tweets will be dropped completely. This applies to all Tweets automatically posted in the current channel, including re-tweets. | `Disabled`
 | translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `Disabled`
-
-# Twitter Relay Speed
-
-Currently new Twitter feeds are added to the high-priority "streaming" service (fast as possible Twitter updates) semi-manually. When I refresh the lists, all tracked Twitter feeds are added to this service. If you track a feed and want immediate updates, I can be reached in the bot discord or through DM if needed if you want me to refresh this list immediately. This should be automated eventually, but will require work to create a solution, and for now it's not super common that users track high priority feeds.
-
-Newly tracked feeds (feeds that are not tracked in ANY server) may receive signifigantly slower updates until added to the list. 
 
 
 # 🔔 Pinging a Role for Tweet activity with `/setmention`
