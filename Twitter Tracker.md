@@ -31,7 +31,7 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | ---           | ---         | ---
 | tweets | If enabled, an update will be posted when tracked Twitter feeds post a `normal Tweet`. | `Enabled`
 | quote | If enabled, an update will be posted when tracked Twitter feeds `quote tweet` other users. | `Enabled`
-| reply | If enabled, an update will be posted when tracked Twitter feeds post a `reply` to a Tweet. | `Disabled`
+| ~~reply~~ | ~~If enabled, an update will be posted when tracked Twitter feeds post a `reply` to a Tweet.~~ | 
 | rt | If enabled, an update will be posted when tracked Twitter feeds retweet other users. | `Disabled`
 | mediaOnly | if enabled, ONLY Tweets containing media will be posted. Text-only Tweets will be dropped completely. This applies to all Tweets automatically posted in the current channel, including re-tweets. | `Disabled`
 | translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `Disabled`
