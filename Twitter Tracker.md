@@ -1,11 +1,5 @@
 # 📭 Twitter Tracker 
 
-# 🔒 NOTICE: TWITTER INTEGRATION PUBLIC ACCESS NO LONGER AVAILABLE 🔒
-
-After Twitter removed free access to their API, it has become much more difficult to retreive Tweets for tracking and posting. Currently anyone can run these commands, but there is a very limited set of feeds that are able to be tracked. 
-
-<hr /> <hr /> <hr /> <hr />
-
 > ❗️ **Warning regarding multiple site trackers**
 > 
 > The bot will not be able to always guess the site you are trying to track. In this case, if a username was provided with an @ before it the bot would assume Twitter, otherwise it would assume Twitch. You will need to specify the site name, track using a full profile URL, or set the default for the channel using the [/usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
