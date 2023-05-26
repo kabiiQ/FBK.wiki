@@ -22,7 +22,6 @@ See the bottom of this wiki page for visual examples of welcomer configurations.
 | ---           | ---         | ---  | ---           | ---
 | channel | The channel ID that messages will be set to.<br />To **disable the welcomer**, run the command `/welcome channel reset:true` which will unset this property. | `text channel` | not set | all
 | message | The message that will be sent as TEXT when a user joins the server. <br /><br />Plain-text allows this field to support **@mentioning** the user who has joined. **If you want to mention the user** joining your server, you must configure this field to include `&mention` somewhere.<br /><br />This field will always be included if it is configured. See below for the variables that can be inserted into this message. | `string` | not set | `TEXT`
-| image | If this is set to a valid image, the welcomer will generate a custom welcome image for users joining the server. You can set this field with a direct image upload to Discord. | `image` | not set | `IMAGE`
 | color | The color used for text on a generated welcome image.<br />You can find a color using any HEX [color picker](https://www.google.com/search?q=color+picker) online or use the one in Discord. | `color` | `#FFFFFF` (white) | `IMAGE`
 | textOutline | If a black text outline should be drawn to improve text visibility in welcome images. | `toggle` | `Enabled` | `IMAGE`
 | tagline | A (very short) message that will be prominent in the welcome image/embed, if `useTagline` is Enabled. This is not used if neither an image or embed is enabled. | `string` | WELCOME | `IMAGE|EMBED`
@@ -31,6 +30,18 @@ See the bottom of this wiki page for visual examples of welcomer configurations.
 | useImageText | If the 'text' should be included on the generated welcome image/embed. | `toggle` | `Enabled`
 | avatar | If enabled, the joining user's avatar will be included in the welcome image/embed (if also enabled). This is not used if neither an image or embed is enabled. | `toggle` | `enabled` | `IMAGE|EMBED`
 | username | If enabled, the joining user's avatar will be included in the welcome image/embed. This is not used if neither an image or embed is enabled. | `toggle` | `Enabled` | `IMAGE|EMBED`
+
+The old `banner` has been removed in favor of `/welcomebanners` which allows multiple banner upload.
+
+# Uploading Welcome Banners
+
+Welcome banners are the image used for greeting users with this welcomer. Some text options from above can be displayed directly on top of the image, screenshot examples of this can be seen below. When selecting/creating a banner, you should be mindful of the contrast requirements to make the text legible and look good. 
+
+Welcome banners can be uploaded using `/welcomebanners add`. If multiple banners are uploaded, a random one will be selected each time a welcome message is generated.
+
+Banners must be of a supported file format: .png, .jpg, .psd. Banners should be exactly `1024x512`, otherwise they will be altered to fit this size. As long as the image is exactly 2:1, it can be resized without cropping.
+
+Uploaded banner images can be viewed/downloaded using `/welcomebanners list`, and deleted using `/welcomebanners remove`.
 
 
 ## Variables
@@ -50,7 +61,7 @@ The current welcomer configuration can be tested without requiring a user to joi
 
 # Resulting Welcome Styles
 
-> # ❗❗ These images are not updated to the Slash Command update. Commands may slightly differ.
+> ### ❗❗ These images are not updated to the Slash Command update. Commands may slightly differ.
 
 Based on the configuration table above, the bot will generate a welcome message when users join your server. 
 
