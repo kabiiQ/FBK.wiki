@@ -14,11 +14,11 @@ Using a configuration command with `setup` or `config` will provide an interacti
 
 > ❗️ The following examples continue to use the `/feature` command as an example, but the command syntax is the **same for all configuration commands listed below**. ❗️
 
-> ❓ If you are confused with the advanced command usage, the basic command usage above will provide you with all the options you need. However, in the wiki it may be referred to with the more advanced syntax to allow you to run a specific command, or one that you could paste directly into Discord, such as `/feature music value:Enabled`. 
+> ❓ If you are confused with the advanced command usage, the basic command usage above will provide you with all the options you need. However, in the wiki it may be referred to with the more advanced syntax to allow you to run a specific command, or one that you could paste directly into Discord, such as `/feature streams value:Enabled`. 
 
-To view the current value of a specific setting within `/feature`, for example `music`, you would use `/feature music`. 
+To view the current value of a specific setting within `/feature`, for example `twitter`, you would use `/feature twitter`. 
 
-To manually set the value of a specific setting within `/feature`, for example `music`, you would use `/feature music Enabled`, 
+To manually set the value of a specific setting within `/feature`, for example `twitter`, you would use `/feature twitter Disabled`, 
 
 ### **Property types** 
 Different configuration properties take different types of values. 
