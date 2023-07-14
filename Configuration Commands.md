@@ -51,23 +51,14 @@ To view an interactive embed within Discord to change enabled features, simply r
 | anime | Allows the anime list tracker feature in this channel, allowing users to track their anime lists and have any updates posted automatically in the channel by the bot. | `toggle`  | `enabled`
 | streams | Allows the livestream/video upload trackers in this channel. This includes `youtube` (uploads/streams), `twitch` (streams), `twitcasting` (streams). | `toggle` | `enabled`
 | twitter | Allows the Twitter tracker to be used in this channel. | `toggle` | `enabled`
-| music | Enables music bot commands to be used in this channel. | `toggle` | `disabled`
 | tempvc | Enables temporary voice channel creation from the `/temp` command in this channel. | `toggle` | `disabled`
 | logs | Enables moderation logs in this channel. This is automatically enabled through the **log** command, so this property should not be touched unless you want to disable all logs to a channel. | `toggle` | `disabled` <br /> (but automatically enabled by using **log** command)
 | restricted | If enabled, the **track** command will be restricted to channel moderators (`Manage Messages` permission). | `toggle` | `enabled`
 | allowstarboarding | If enabled, messages in this channel are able to be voted onto your server's starboard (if a starboard is also configured). | `toggle` | `enabled`
 
-## Example to enable `music` commands in a channel:
-
-![](https://i.imgur.com/PZ6DinV.png)
-
 ## Listing enabled channel features in the server
 
 You can check the channels in your server with currently enabled features with the `/channels` command.
-
-# [The `/musiccfg` Command](https://github.com/kabiiQ/FBK/wiki/Music-Player#configuration)
-
-[musiccfg](https://github.com/kabiiQ/FBK/wiki/Music-Player#configuration) allows you to configure settings that directly affect the behavior of the music bot feature. 
 
 # [The `/animeconfig` Command](https://github.com/kabiiQ/FBK/wiki/Anime-List-Tracker#configuration)
 
