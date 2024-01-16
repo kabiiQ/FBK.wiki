@@ -35,6 +35,7 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | rt | If enabled, an update will be posted when tracked Twitter feeds retweet other users. | `Disabled`
 | mediaOnly | if enabled, ONLY Tweets containing media will be posted. Text-only Tweets will be dropped completely. This applies to all Tweets automatically posted in the current channel, including re-tweets. | `Disabled`
 | translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `Disabled`
+| customurl | If set, Tweets will be posted using this URL instead of twitter.com. Additionally, FBK will **not generate** a custom embed message for any Tweets, instead allowing the website you have set to make the embed. For example, you may set this field to `vxtwitter.com` or `fixupx.com` if you want to use their embeds instead. Note that you will be responsible for keeping up with the status of the site you choose, and it will not fall back onto FBK's embeds if that site does not embed properly. Additionally, features such as Tweet **translations** will not be available as you are overriding the embed where FBK would post these.
 
 
 # 🔔 Pinging a Role for Tweet activity with `/setmention`

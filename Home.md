@@ -42,7 +42,6 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
 - ## [**Welcome users** to your server](https://github.com/kabiiQ/FBK/wiki/Welcoming-Users)
 - ## [**Translator**](https://github.com/kabiiQ/FBK/wiki/Translator)
 - ## [Set timed **reminders**](https://github.com/kabiiQ/FBK/wiki/Reminders)
-- ## [**Starboard**](https://github.com/kabiiQ/FBK/wiki/Starboard)
 
 - ## **General Utility**
   - [Teamspeak-style temporary voice channels](https://github.com/kabiiQ/FBK/wiki/Utility-Commands#temporary-voice-channels)

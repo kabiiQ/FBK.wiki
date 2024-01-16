@@ -2,7 +2,7 @@
 
 > ❗️ **Warning regarding multiple site trackers**
 > 
-> The bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or set the default for the channel using the [tracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
+> The bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or set the default for the channel using the [/usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
 
 #### ⚙️ Currently supported websites: 
 - Twitch
@@ -10,6 +10,8 @@
 - YouTube (Live streams and/or regular uploads)
 
 - TwitCasting
+
+- Kick (Available but untested)
 
 # User Commands
 
@@ -77,6 +79,7 @@ The settings specific to YouTube channel tracking can be configured using the `/
 | upcomingChannel | If this value is set, `notice` and messages from the current channel will instead be posted into an alternate channel. To unset this and deliver `upcoming` messages to the normal tracker channel, use `/youtube upcomingchannel reset:true`. | `text channel` | not set
 | memberVideos | If this value is set, videos which are detected as members-only (see above for caveat on membership stream detection) will be included in this channel. Only disable this if you do not want membership videos posted in a channel at all. Generally, you should not touch this setting unless specifically need it. Membership streams will already not ping the general role as other videos. | `toggle` | `enabled`
 | publicVideos | If this value is set, videos which are NOT member-restricted will be included in this channel. The only reason you would disable this would be to have a specific channel that ONLY posts membership content. | `toggle` | `enabled`
+| events | If this value is set, a Discord "scheduled event" will be created for upcoming/live streams tracked in this channel.
 
 `memberVideos` and `publicVideos` are both enabled by default and should not be touched unless you are trying to achieve a specific "members-only" channel setup. Please do not mess with `memberVideos` just because a membership stream was not posted. Read [the section above](#regarding-youtube-membership-streams) for details on membership stream detection.
 
