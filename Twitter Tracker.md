@@ -1,10 +1,17 @@
 # 📭 Twitter Tracker 
 
-> ❗️ **Warning regarding multiple site trackers**
-> 
-> The bot will not be able to always guess the site you are trying to track. In this case, if a username was provided with an @ before it the bot would assume Twitter, otherwise it would assume Twitch. You will need to specify the site name, track using a full profile URL, or set the default for the channel using the [/usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
-
 The Twitter tracker is a feature that, when enabled, allows users to track any Twitter feed and share updates in the server.
+
+# ❗️ TWITTER UPDATE - READ FIRST
+
+Due to changes made by Twitter (X) which make it ever-increasingly difficult to access the website, a very limited number of Twitter feeds (mostly high-visibility VTuber and some manually requested feeds) are currently enabled for tracking. 
+
+At this time, it does not seem likely that general feed tracking will be practical to enable again any time soon. If you have feeds tracked from before, they are recorded and would automatically begin working again if this functionality is ever restored.
+
+A list of feeds which are currently able to be tracked is generated at http://content.kabii.moe:8080/twitterfeeds.
+
+The feeds listed above are able to be tracked by any servers using the bot in Discord channels by using `/track`. **Other feeds are not trackable at this time.**
+
 
 # User Commands
 
@@ -14,8 +21,7 @@ The `/track` command can be used to track a Twitter feed.
 
 | Command | Description
 | ---     | ---   
-| /track | Track a Twitter feed in the current channel. Include the @ to make sure Twitter is used instead of another site. `/track @irys_en`<br />Alternatively, select Twitter as the `site` option in Discord. <br /> Alternatively, specify it manually: `/track twitter:irys_en`
-| /untrack | Untrack a Twitter feed in the current channel. 
+| /track | Track a Twitter feed in the current channel. Include the @ to make sure Twitter is used instead of another site. `/track @irys_en`<br />Alternatively, select Twitter as the `site` option in Discord. <br /> Alternatively, specify it manually: `/track twitter:irys_en`<br /><br />**Only a very limited number of Twitter feeds are currently enabled for tracking, see the warning at the top of this page.**
 
 # Twitter Feed Notification Configuration
 
@@ -56,11 +62,9 @@ The role must already exist. This allows you to use an existing role in your ser
 The currently configured role/text can be checked using the `/getmention` command.
 
 
-# Twitter Spaces 
+# ~~Twitter Spaces~~
 
-For notifications when Twitter Spaces from specific users are live, the livestream tracker module is used instead. More information is available on the [Livestream Tracker](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker) page, but the basic command is: `/track username:username site:Twitter Spaces`.
-
-This is seperated to allow use of other 'stream' features, such as `/setmention` to ping specifically for Spaces being live, as well as to allow channel renaming during live events.
+This feature is no longer available for any users after changes made by Twitter.
 
 # Quick Setup
 
