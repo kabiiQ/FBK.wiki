@@ -67,7 +67,7 @@ Members-only streams can be missed by the bot if they are never listed as public
 
 > ❗ In addition to **live streams**, the **YouTube** tracker can also post notifications when videos are uploaded or when scheduled streams are approaching. 
 
-The settings specific to YouTube channel tracking can be configured using the `/yt` command. This command requires the `Manage Channel` permission in the current channel, and  works the same as other [[Configuration Commands]]. For example, `/yt setup`will present you with an interactive embed for configuration.
+The settings specific to YouTube channel tracking can be configured using the `/yt` command. This command requires the `Manage Channel` permission in the current channel, and  works the same as other [[Configuration Commands]]. For example, `/yt config`will present you with an interactive embed for configuration.
 
 | Property Name | Description | Type | Default Value
 | ---           | ---         | ---  | ---
@@ -84,7 +84,7 @@ The settings specific to YouTube channel tracking can be configured using the `/
 
 # Stream Notification Configuration with `/streamcfg`
 
-Configuration for the livestream tracker is accessible through the `/streamcfg` command. This command works the same as other [[Configuration Commands]]. For example, `/streamcfg setup` will provide an interactive embed for configuration.
+Configuration for the livestream tracker is accessible through the `/streamcfg` command. This command works the same as other [[Configuration Commands]]. For example, `/streamcfg config` will provide an interactive embed for configuration.
 
 > 🔓 Modifying the livestream tracker configuration only affects the **current channel**, and requires the `Manage Channel` permission.
 

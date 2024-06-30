@@ -10,7 +10,7 @@ Welcome messages are enabled as soon as you set up a channel that the messages w
 
 # Welcome Message Configuration
 
-Configuration for the welcomer feature is accessible through the `/welcome` command. This command works the same as other [[Configuration Commands]]. For example, `/welcome setup` will present an interactive embed for configuration.
+Configuration for the welcomer feature is accessible through the `/welcome` command. This command works the same as other [[Configuration Commands]]. For example, `/welcome config` will present an interactive embed for configuration.
 
 See the bottom of this wiki page for visual examples of welcomer configurations.
 

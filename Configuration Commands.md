@@ -8,7 +8,7 @@ Configuration commands accept the following types of input:
 
 ## **Basic Command Usage Example**
 
-Using a configuration command with `setup` or `config` will provide an interactive embed you can use to view and modify its settings. **For example**, the configuration command containing channel features is `/feature`. Running the `/feature setup` command will allow you to edit channel features through an interactive Discord message.
+Using a configuration command with `all` or `config` will provide an interactive embed you can use to view and modify its settings. **For example**, the configuration command containing channel features is `/feature`. Running the `/feature all` command will allow you to edit channel features through an interactive Discord message.
 
 ### **Advanced Command Usage**
 
@@ -43,7 +43,7 @@ The `/feature` command is used to modify the **optional features** enabled in a 
 
 Tracker features are enabled but locked to moderators by default.
 
-To view an interactive embed within Discord to change enabled features, simply run the `/feature setup` command. 
+To view an interactive embed within Discord to change enabled features, simply run the `/feature config` command. 
 
 ## Available options in `features`:
 | Setting | Description | Type | Default Value

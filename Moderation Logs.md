@@ -1,9 +1,9 @@
 # 👀 Moderation Logs 
 
 ### **TL;DR**
-> 🙋‍ For quick setup, simply run the `/log setup` command in the channel you would like to be a mod log. This will display an interactive Discord message allowing you to choose and activate loggers.
+> 🙋‍ For quick setup, simply run the `/log config` command in the channel you would like to be a mod log. This will display an interactive Discord message allowing you to choose and activate loggers.
 
-"Logging" channels are channels that FBK will post a message in when chosen events occur. You can edit which events are posted in each channel with the `/log setup` command.
+"Logging" channels are channels that FBK will post a message in when chosen events occur. You can edit which events are posted in each channel with the `/log config` command.
 
 > 🔒 If the bot does not have permissions to send messages in a log channel, the feature will be automatically disabled and can be manually re-enabled.
 

@@ -25,7 +25,7 @@ The `/track` command can be used to track a Twitter feed.
 
 # Twitter Feed Notification Configuration
 
-Configuration for the Twitter tracker is accessible through the `twitter` command. This command works the same as other [[Configuration Commands]]. For example, `/twitter setup` will provide an interactive embed for configuration.
+Configuration for the Twitter tracker is accessible through the `twitter` command. This command works the same as other [[Configuration Commands]]. For example, `/twitter config` will provide an interactive embed for configuration.
 
 > 🔒 Modifying the Twitter tracker only affects the **current channel** and thus requires the `Manage Channel` permission.
 

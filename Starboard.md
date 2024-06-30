@@ -60,7 +60,7 @@ This can be done by server moderators (`Manage Messages` permission), using the 
 >
 > The emote can be changed from the star by changing the `emoji` field. For example, **`/starboard emoji 🔥`** would make this board more of a "fireboard". 
 
-Configuration for the starboard is accessible through the `/starboard` command. This command works the same as other [[Configuration Commands]]. For example, `/starboard setup` will present an interative embed for configuration.
+Configuration for the starboard is accessible through the `/starboard` command. This command works the same as other [[Configuration Commands]]. For example, `/starboard config` will present an interative embed for configuration.
 
 > 🔓 Modifying the starboard configuration affects the **server**, and requires the `Manage Channels` permission.
 

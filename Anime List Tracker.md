@@ -46,7 +46,7 @@ It is intended to only track your own list, as it will be associated with your u
 
 # Configuration
 
-Configuration for the anime list tracker is accessible through the `/animeconfig` command. This command works the same as other Configuration commands. For example, `/animeconfig setup` will provide you with an interactive embed for configuration.
+Configuration for the anime list tracker is accessible through the `/animeconfig` command. This command works the same as other Configuration commands. For example, `/animeconfig config` will provide you with an interactive embed for configuration.
 
 > 🔓 Modifying the anime list tracker configuration only affects the **current channel**, and requires the `Manage Channel` permission.
 
