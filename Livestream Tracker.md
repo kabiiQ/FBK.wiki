@@ -45,6 +45,10 @@ Twitch/TwitCasting streams will currently not ping when going live if it was pin
 
 The `alternateuploadrole` option allows you to set a different role that should be pinged for YouTube uploads and premieres. This is a requested feature, and if you want the same role pinged for all content (most common), you can just ignore this option in setmention.
 
+The `alternatepremiererole` option allows you to set a different role that should be pinged for YouTube premieres specifically. This is a requested feature, and if you want the same role pinged for all content, you can just ignore this option.
+
+The `alternateshortsrole` option allows you to set a different role that should be pinged for YouTube "shorts" (technically, just videos under 60 seconds, so it is possible to have false positives here on videos that are not truly "shorts"). This is a requested feature, and if you want the same role pinged for regular uploads and shorts, you should not touch this option.
+
 ![](https://i.imgur.com/SncWTgh.png)
 ![](https://i.imgur.com/rKCpyr8.png)
 
@@ -79,6 +83,8 @@ The settings specific to YouTube channel tracking can be configured using the `/
 | upcomingChannel | If this value is set, `notice` and messages from the current channel will instead be posted into an alternate channel. To unset this and deliver `upcoming` messages to the normal tracker channel, use `/youtube upcomingchannel reset:true`. | `text channel` | not set
 | memberVideos | If this value is set, videos which are detected as members-only (see above for caveat on membership stream detection) will be included in this channel. Only disable this if you do not want membership videos posted in a channel at all. Generally, you should not touch this setting unless specifically need it. Membership streams will already not ping the general role as other videos. | `toggle` | `enabled`
 | publicVideos | If this value is set, videos which are NOT member-restricted will be included in this channel. The only reason you would disable this would be to have a specific channel that ONLY posts membership content. | `toggle` | `enabled`
+| includeShorts | If this value is set, videos which are detected as "shorts" (less 60 seconds) will be included in this channel. Only disable this if you do not want any shorts posted in a specific tracker channel. | `toggle` | `enabled`
+| includeNonShorts | If this value is set, videos which are NOT shorts will be included in this channel. Only disable this if you ONLY want shorts posted in a specific tracker channel. | `toggle` | `enabled`
 
 `memberVideos` and `publicVideos` are both enabled by default and should not be touched unless you are trying to achieve a specific "members-only" channel setup. Please do not mess with `memberVideos` just because a membership stream was not posted. Read [the section above](#regarding-youtube-membership-streams) for details on membership stream detection.
 
