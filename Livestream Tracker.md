@@ -159,4 +159,4 @@ You can view existing configurations using `/streamrenamecfg list`.
 
 # Listing Tracked Streams with `/tracked`
 
-The `/tracked` command will list all ;track'ed targets (yt, twitch, myanimelist).
+The `/tracked` command will list all /track'ed targets (yt, twitch, myanimelist).

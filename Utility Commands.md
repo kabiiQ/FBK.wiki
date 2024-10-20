@@ -1,3 +1,7 @@
+# Jump to Start of Discord Channel
+
+`/top`
+
 # Temporary Voice Channels 
 
 > 🛑 **This feature needs to be enabled per-channel** 🛑
