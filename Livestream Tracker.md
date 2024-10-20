@@ -11,8 +11,6 @@
 
 - TwitCasting
 
-- Kick (Available but untested)
-
 # User Commands
 
 > 🔒 By default, channel moderators (Manage Messages permission) can track streams. Tracking can be enabled for all users by running `feature lock disable`. You may want to disable the other tracker types (anime, twitter) using the `feature` command for this use-case.

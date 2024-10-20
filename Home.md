@@ -38,6 +38,7 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
     - Currently supports **MyAnimeList, kitsu.io, anilist.co**
   - [Twitter feed update notifications](https://github.com/kabiiQ/FBK/wiki/Twitter-Tracker)
     - Post information when specific users post a Tweet!
+    - Available feeds for tracking are highly limited in 2024, as Twitter has made it very difficult to access their data.
 
 - ## [**Welcome users** to your server](https://github.com/kabiiQ/FBK/wiki/Welcoming-Users)
 - ## [**Translator**](https://github.com/kabiiQ/FBK/wiki/Translator)

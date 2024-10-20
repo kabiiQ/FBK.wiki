@@ -14,9 +14,9 @@
 * [Message Purge Commands](https://github.com/kabiiQ/FBK/wiki/Purge-Messages)
 * [Starboard](https://github.com/kabiiQ/FBK/wiki/Starboard)
 ## More Commands
+* [User Welcomer](https://github.com/kabiiQ/FBK/wiki/Welcoming-Users)
 * [Auto-Roles](https://github.com/kabiiQ/FBK/wiki/Auto-Roles)
 * [Moderation Logs](https://github.com/kabiiQ/FBK/wiki/Moderation-Logs)
-* [User Welcomer](https://github.com/kabiiQ/FBK/wiki/Welcoming-Users)
 * [Moderation Utilities (Voice Channel Dragging)](https://github.com/kabiiQ/FBK/wiki/Moderation-Commands)
 * [Discord Info Commands](https://github.com/kabiiQ/FBK/wiki/Discord-Info-Commands)
 * [Custom Commands](https://github.com/kabiiQ/FBK/wiki/Custom-Commands)

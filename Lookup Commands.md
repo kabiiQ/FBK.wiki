@@ -28,10 +28,6 @@ The `/ttv` command allows you to view current information on a Twitch livestream
 
 Pull basic information on a Skeb user profile.
 
-## Pixiv Image Embedder `/pixiv`
-
-A very basic method to embed images for a Pixiv link.
-
 ## Twitter Video Embedder `/twittervid`
 
 A very basic method to pull a playable video from a Twitter link.
