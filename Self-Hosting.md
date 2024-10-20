@@ -49,6 +49,8 @@ The FBK "console" can be interacted with by using `docker attach fbk` in your te
 
 This is all you need for a basic instance of FBK. Many services, as noted in the log on startup, will be disabled without credentials provided.
 
+If you are new to Docker: you do not need to be afraid of deleting the FBK container or associated database containers. They can be deleted and re-created at any time. The data is within the folders created alongside the `compose.yaml` file. 
+
 
 7. Acquire/provide credentials for the external services you want. 
     - Edit `fbk/keys.toml`. Additional instructions can be found here. 
