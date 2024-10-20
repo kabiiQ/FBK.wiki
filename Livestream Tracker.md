@@ -41,6 +41,8 @@ The currently configured role/text can be checked using the `/getmention` comman
 
 Twitch/TwitCasting streams will currently not ping when going live if it was pinged in the last 6 hours.
 
+This command has many additional options, which should explain themselves with their name/description in the Discord command, but you may need to read carefully. The options will not all be documented here.
+
 The `alternateuploadrole` option allows you to set a different role that should be pinged for YouTube uploads and premieres. This is a requested feature, and if you want the same role pinged for all content (most common), you can just ignore this option in setmention.
 
 The `alternatepremiererole` option allows you to set a different role that should be pinged for YouTube premieres specifically. This is a requested feature, and if you want the same role pinged for all content, you can just ignore this option.
