@@ -23,6 +23,7 @@ I will include what *should* be all the steps and commands required for a basic 
     
 2. From the FBK repo folder, build the Docker image with Gradle (wrapper included, install not needed, but JAVA_HOME must be set correctly).
     - `./gradlew dockerBuildImage`
+    - This will compile the bot from source (thus you can make changes to the code) and build the Docker image. Can download ~2GB to create the environment, especially on first run.
     - After building, `docker.kabii.moe/fbk:latest` should be available to your Docker install.
 
 
@@ -49,7 +50,7 @@ The FBK "console" can be interacted with by using `docker attach fbk` in your te
 
 This is all you need for a basic instance of FBK. Many services, as noted in the log on startup, will be disabled without credentials provided.
 
-If you are new to Docker: you do not need to be afraid of deleting the FBK container or associated database containers. They can be deleted and re-created at any time. The data is within the folders created alongside the `compose.yaml` file. 
+If you are new to Docker: you do not need to be afraid of deleting the FBK container or associated database containers. They can be deleted and re-created at any time. The data is within the folders created alongside the `compose.yaml` file, these you do not want to delete. 
 
 
 7. (Optional) Acquire/provide credentials for the external services you want. 
