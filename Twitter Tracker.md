@@ -33,15 +33,15 @@ Configuration for the Twitter tracker is accessible through the `twitter` comman
 
 These settings are all of type `toggle` and allow you to adjust the content included in the notification message when a Twitter feed is updated.
 
-| Property Name | Description | Default Value
-| ---           | ---         | ---
-| tweets | If enabled, an update will be posted when tracked Twitter feeds post a `normal Tweet`. | `Enabled`
-| quote | If enabled, an update will be posted when tracked Twitter feeds `quote tweet` other users. | `Enabled`
-| ~~reply~~ | ~~If enabled, an update will be posted when tracked Twitter feeds post a `reply` to a Tweet.~~ | 
-| rt | If enabled, an update will be posted when tracked Twitter feeds retweet other users. | `Disabled`
-| mediaOnly | if enabled, ONLY Tweets containing media will be posted. Text-only Tweets will be dropped completely. This applies to all Tweets automatically posted in the current channel, including re-tweets. | `Disabled`
-| translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. | `Disabled`
-| customurl | If set, Tweets will be posted using this URL instead of twitter.com. Additionally, FBK will **not generate** a custom embed message for any Tweets, instead allowing the website you have set to make the embed. For example, you may set this field to `vxtwitter.com` or `fixupx.com` if you want to use their embeds instead. Note that you will be responsible for keeping up with the status of the site you choose, and it will not fall back onto FBK's embeds if that site does not embed properly. Additionally, features such as Tweet **translations** will not be available as you are overriding the embed where FBK would post these.
+| Property Name | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Default Value
+| ---           |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------| ---
+| tweets | If enabled, an update will be posted when tracked Twitter feeds post a `normal Tweet`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | `Enabled`
+| quote | If enabled, an update will be posted when tracked Twitter feeds `quote tweet` other users.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | `Enabled`
+| ~~reply~~ | ~~If enabled, an update will be posted when tracked Twitter feeds post a `reply` to a Tweet.~~                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | 
+| rt | If enabled, an update will be posted when tracked Twitter feeds retweet other users.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | `Disabled`
+| mediaOnly | if enabled, ONLY Tweets containing media will be posted. Text-only Tweets will be dropped completely. This applies to all Tweets automatically posted in the current channel, including re-tweets.                                                                                                                                                                                                                                                                                                                                                                                                                                                  | `Disabled`
+| translate | If enabled, a translation will be automatically requested for Tweets posted by the bot. This feature may be restricted in the future. See details on translator access below.                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | `Disabled`
+| customurl | If set, Tweets will be posted using this URL instead of twitter.com. Additionally, FBK will **not generate** a custom embed message for any Tweets, instead allowing the website you have set to make the embed. For example, you may set this field to `vxtwitter.com` or `fixupx.com` if you want to use their embeds instead. Note that you will be responsible for keeping up with the status of the site you choose, and it will not fall back onto FBK's embeds if that site does not embed properly. Additionally, features such as Tweet **translations** will not be available as you are overriding the embed where FBK would post these. 
 
 
 # 🔔 Pinging a Role for Tweet activity with `/setmention`
@@ -60,6 +60,25 @@ By default, if a role ping is configured, any Tweets (including quote and replie
 The role must already exist. This allows you to use an existing role in your server or create a new one for this purpose before running this command.
 
 The currently configured role/text can be checked using the `/getmention` command.
+
+# Translator Access
+
+The translator used for Tweets when the `translate` feature flag is enabled is not simple, but in general follows the following priority:
+
+1. DeepL
+    - Limitde language support, only used if language is detected as one DeepL supports.
+    - Available until monthly quota expires (shared by all users).
+    - DeepL API Free key can be provided by your server in the `/apikeys` command to ensure DeepL is used. 
+2. Google
+   - ONLY if feed is whitelisted for Google Translator access, mostly popular Hololive feeds
+3. Microsoft 
+    - Available until monthly quota expires (shared by all users)
+4. [Argos](https://github.com/argosopentech/argos-translate)
+    - Local translation used as a last-resort with no monthly limitations (so at least SOME translation is always available).
+    - Worst translations, especially with Japanese, and even worse with slang.
+    - RETWEETS go straight to this translator by default to preserve other translator's quota for all users.
+      - Providing your own DeepL API key is the only way to bypass this limitation, otherwise it overrides normal translator priority.
+      - Retweet translation can be alternatively disabled completely by enabling `/languagecfg noretweets`.
 
 
 # ~~Twitter Spaces~~
