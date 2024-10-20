@@ -99,3 +99,15 @@ The `servercfg` command provides access to certain server-wide features that you
 | auditlog | Allows FBK to pull this server's Audit Log to provide more logging info.
 | publish | If enabled, messages from tracked targets (e.g. YouTube/Twitch/Twitter feeds) the bot posts in an Announcement channel will be "published" to subscribed servers automatically. | `toggle` | `disabled`
 | ps2Commands | If enabled, the PS2 lookup commands will be enabled. This is not relevant for most servers. | `toggle` | `disabled`
+
+# The `/languagecfg` Command
+
+The `languagecfg` command provides access to certain server-wide translation settings that have mostly been added at request for very specific use-cases.
+
+## Available options in `/languagecfg`:
+
+| Setting | Description | Type | Default Value
+| ---  | ---         | ---  | ---
+| ephemeral | If enabled, the output of the "Translate Message" command (found on the context menu on messages) will be displayed to the requesting user only. ("Only you can see this message") | `toggle` | false
+| noretweets | If enabled, Tweet translations (if also enabled) will skip translation of retweets completely. | `toggle` | true 
+| targetlang | The default target language for translations in this server. | `language code` | `en`
