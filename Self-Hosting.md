@@ -1,0 +1,55 @@
+# Running FBK for Yourself
+
+
+Self-hosting FBK is much more practical as of version 2.2, but will not be fully supported.
+
+It may be straightforward or have complex issues depending on your knowledge. If you are trying to run your own personal bot and keep it updated to my changes, it is possible that I will break something in the future that requires you to understand the tech.
+
+Basic understanding of git, Terminal, as well as a [Docker installation](https://www.docker.com/) and port forwarding is required to run a fully functional bot.
+Features such as the Twitter tracker may require additional steps.
+
+I will include what *should* be all the steps and commands required for a basic self-hosted instance of FBK.
+
+### The process for getting FBK running is as follows:
+
+0. Prerequisites:
+   - Docker installed and functional. I can recommend [Docker Desktop](https://www.docker.com/products/docker-desktop/) for a more friendly Windows installation, especially for viewing logs and attaching to containers, but you will still want to be familiar with executing commands in your terminal.
+   - [Java JDK 22](https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html) set as your JAVA_HOME. 
+
+
+1. Clone or otherwise download the [FBK GitHub repo](https://github.com/kabiiQ/FBK) into a folder for development.
+   - `git clone https://github.com/kabiiQ/FBK.git`
+
+    
+2. From the FBK repo folder, build the Docker image with Gradle (wrapper included, install not needed, but JAVA_HOME must be set correctly).
+    - `./gradlew dockerBuildImage`
+    - After building, `docker.kabii.moe/fbk:latest` should be available to your Docker install.
+
+
+3. Create a different directory you want to actually run the bot from.  
+    - Move `compose.yaml`, `db_password` files, as well as the `fbk/` directory from the repo download to your permanent bot location.
+    - The FBK repo folder is no longer needed unless you want to pull changes and recompile the Docker image in the future.
+
+
+4. Edit `db_password` file with something random.
+
+
+5. Create the actual Discord bot.
+    - Create a [Discord application](https://discord.com/developers/applications).
+    - Take the token from the "Bot" tab and edit `fbk/files/instances/example.json` with your bot token and rename it something better. Leave the id as 1.
+
+
+6. Start the Docker container stack from the directory you made which now contains the `compose.yaml` file.
+    - `docker compose up -d`
+
+
+From here, the containers should be running and should appear and logs can be viewed in your Docker Desktop installation by clicking the appropriate container.
+
+The FBK "console" can be interacted with by using `docker attach fbk` in your terminal, ctrl+p ctrl+q to detach.  
+
+This is all you need for a basic instance of FBK. Many services, as noted in the log on startup, will be disabled without credentials provided.
+
+
+7. Acquire/provide credentials for the external services you want. 
+    - Edit `fbk/keys.toml`. Additional instructions can be found here. 
+    - Note the comments in this file will disappear if/when the bot rewrites the file, so you may want to view the original file later.

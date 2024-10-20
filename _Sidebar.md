@@ -1,6 +1,7 @@
 # FBK Docs 
 * [Home](https://github.com/kabiiQ/FBK/wiki)
 * [List of All Commands](https://github.com/kabiiQ/FBK/wiki/Command-List)
+* [Self-Hosting FBK](https://github.com/kabiiQ/FBK/wiki/Self-Hosting)
 ## "Tracker" Commands
 * [Livestream trackers](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker)
 * [Anime list trackers](https://github.com/kabiiQ/FBK/wiki/Anime-List-Tracker)

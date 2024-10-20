@@ -70,7 +70,7 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
 
 
 # Development 
-![Kotlin](https://img.shields.io/badge/Kotlin-1.8.20-blue.svg?logo=Kotlin)
+![Kotlin](https://img.shields.io/badge/Kotlin-2.1.0-blue.svg?logo=Kotlin)
 ![Commit](https://img.shields.io/github/last-commit/kabiiQ/fbk)
 
 
@@ -81,6 +81,14 @@ Current feature/issue plans are tracked on [Trello](https://trello.com/b/S1bfvZi
 Feature ideas/requests, issue reports, and general questions are welcome in the bot's [Discord server](https://discord.com/invite/ucVhtnh).
 
 This bot is written in [Kotlin](https://kotlinlang.org/) using the [Discord4J](https://github.com/Discord4J/Discord4J/) library for interaction with Discord.
+
+# Self-Hosting
+
+FBK has been converted to [Docker](https://www.docker.com/) as of FBK version 2.2. As a result, it is now much easier to run the bot on your own PC/server.
+
+This is useful if you want to contribute/debug, or just run your own private instance ("self-hosting"), but will not be fully supported. 
+
+The process for self-hosting is now documented on the wiki page here: **[Self-Hosting](https://github.com/kabiiQ/FBK/wiki/Self-Hosting)**
 
 # Licensing / Liability
 
