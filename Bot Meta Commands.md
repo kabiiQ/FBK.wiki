@@ -25,3 +25,7 @@ The `/botinfo` command displays basic bot information:
 - Bot uptime 
 - Guild count
 - Current version number.
+
+# Data Deletion
+
+Use `/datadeletionrequest`. See the [Privacy Policy](https://github.com/kabiiQ/FBK/blob/master/PRIVACY.md#deletion-of-user-or-server-information) for details.
