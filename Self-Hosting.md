@@ -26,9 +26,9 @@ I will include what *should* be all the steps and commands required for a basic 
     - After building, `docker.kabii.moe/fbk:latest` should be available to your Docker install.
 
 
-3. Create a different directory you want to actually run the bot from.  
+3. (Optional) Create a different directory you want to actually run the bot from.  
     - Move `compose.yaml`, `db_password` files, as well as the `fbk/` directory from the repo download to your permanent bot location.
-    - The FBK repo folder is no longer needed unless you want to pull changes and recompile the Docker image in the future.
+    - If you move these files out, the FBK repo folder will not be used for the rest of these steps. You will use it in the future if you want to pull changes or make changes to the FBK code yourself, so you can recompile the bot and Docker image in the future (repeat step 2).
 
 
 4. Edit `db_password` file with something random.
@@ -52,6 +52,6 @@ This is all you need for a basic instance of FBK. Many services, as noted in the
 If you are new to Docker: you do not need to be afraid of deleting the FBK container or associated database containers. They can be deleted and re-created at any time. The data is within the folders created alongside the `compose.yaml` file. 
 
 
-7. Acquire/provide credentials for the external services you want. 
+7. (Optional) Acquire/provide credentials for the external services you want. 
     - Edit `fbk/keys.toml`. Additional instructions can be found here. 
     - Note the comments in this file will disappear if/when the bot rewrites the file, so you may want to view the original file later.
