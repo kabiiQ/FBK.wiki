@@ -49,6 +49,16 @@ The `alternatepremiererole` option allows you to set a different role that shoul
 
 The `alternateshortsrole` option allows you to set a different role that should be pinged for YouTube "shorts" (technically, just videos under 60 seconds, so it is possible to have false positives here on videos that are not truly "shorts"). This is a requested feature, and if you want the same role pinged for regular uploads and shorts, you should not touch this option.
 
+## `/setmention` vs. `/editmention`
+
+Using `/setmention` will ALWAYS overwrite any existing roles/text/etc you have configured for a channel. (it "sets" the configuration to what you run the command with). 
+
+This means that you can also **erase/clear** a channel to make it no longer mention any role on updates by simply running `/setmention` for the channel with no options provided.
+
+If you want to **add** more options to the mention configuration, you should use `/editmention` instead. `/editmention` will add/overwrite only the options you give to it.
+
+For example, if you already have a YouTube channel set up to ping a role when it goes live and want to add text, you would use `/editmention` with the `text`option. 
+
 ![](https://i.imgur.com/SncWTgh.png)
 ![](https://i.imgur.com/rKCpyr8.png)
 
