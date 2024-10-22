@@ -14,14 +14,14 @@ I will include what *should* be all the steps and commands required for a basic 
 
 0. Prerequisites:
    - Docker installed and functional. I can recommend [Docker Desktop](https://www.docker.com/products/docker-desktop/) for a more friendly Windows installation, especially for viewing logs and attaching to containers, but you will still want to be familiar with executing commands in your terminal.
-   - [Java JDK 22](https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html) set as your JAVA_HOME. 
+   - [Java JDK 22](https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html) set as your primary Java installation or set as `JAVA_HOME`.
 
 
 1. Clone or otherwise download the [FBK GitHub repo](https://github.com/kabiiQ/FBK) into a folder for development.
    - `git clone https://github.com/kabiiQ/FBK.git`
 
     
-2. From the FBK repo folder, build the Docker image with Gradle (wrapper included, install not needed, but JAVA_HOME must be set correctly).
+2. From the FBK repo folder, build the Docker image with Gradle (wrapper included, install not needed, but Java version must be set correctly).
     - `./gradlew dockerBuildImage`
     - This will compile the bot from source (thus you can make changes to the code) and build the Docker image. Can download ~2GB to create the environment, especially on first run.
     - After building, `docker.kabii.moe/fbk:latest` should be available to your Docker install, which we will run later.
@@ -38,6 +38,7 @@ I will include what *should* be all the steps and commands required for a basic 
 5. Create the actual Discord bot.
     - Create a [Discord application](https://discord.com/developers/applications).
     - Take the token from the "Bot" tab and edit `fbk/files/instances/example.json` with your bot token and rename it something better. Leave the id as 1.
+    - While on the Bot tab, enable the Privileged Gateway Intents toggles.
 
 
 6. Start the Docker container stack from the directory you made which now contains the `compose.yaml` file.

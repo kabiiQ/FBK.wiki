@@ -64,11 +64,19 @@ For example, if you already have a YouTube channel set up to ping a role when it
 
 ## Regarding YouTube membership streams 
 
-Members-only streams will often be picked up and displayed. To avoid pinging users who may not even be able to view that stream:
+Members-only streams will sometimes be picked up and displayed. To avoid pinging users who may not even be able to view that stream:
 
 If a YouTube membership stream is detected to be locked members-only content, the regular assigned role with `setmention` will NOT be pinged. `/setmention` has an option `membershiprole` if you have a role that you want pinged for these types of streams. It can be set to the same role as regular streams if that is the desired behavior. 
 
-Members-only streams can be missed by the bot if they are never listed as public. YouTube does not expose those videos. If the streamer is tracked on Twitter and ever tweets about the members-only stream with a YouTube link (common), the bot is able to use this information to discover the video and post it automatically. Otherwise, it can be discovered by any user running /trackvid with the video (in any Discord channel with the bot).
+**Members-only streams can be missed by the bot if they are never listed as public. YouTube does not expose those videos.**
+
+In the past, FBK had fairly consistent discovery of members-only streams. This was achieved mostly by using the Twitter integration behind-the-scenes.
+Since most streamer-related servers would have the related Twitter feed tracked, and the streamers usually DO link the members-only stream. (so people can find it...)
+The bot was already processing the tweets, so it was simple to just process any videos that were mentioned in a tweet.
+
+As a result of Twitter limitations, **members-only streams are not as likely to show up now or in the future** except for streamers who are also whitelisted for Twitter feed access (mostly VTubers).  
+
+Members-only streams can still be discovered by any user running /trackvid with the video (in any Discord server/channel with the bot). Once the bot knows about the members-only video, it will be posted anywhere the streamer is tracked. 
 
 # Multiple Tracker Demonstration
 
