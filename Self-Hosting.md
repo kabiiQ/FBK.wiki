@@ -47,7 +47,7 @@ I will include what *should* be all the steps and commands required for a basic 
 
 From here, the containers should be running and should appear and logs can be viewed in your Docker Desktop installation by clicking the appropriate container.
 
-The FBK "console" can be interacted with by using `docker attach fbk` in your terminal, ctrl+p ctrl+q to detach.  
+The FBK "console" can be interacted with by using `docker attach fbk` in your terminal (or run the helper script included `./attach`), ctrl+p ctrl+q to detach.  
 
 This is all you need for a basic instance of FBK. Many services, as noted in the log on startup, will be disabled without credentials provided.
 
