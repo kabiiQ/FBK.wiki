@@ -15,14 +15,15 @@ I will include what *should* be all the steps and commands required for a basic 
 0. Prerequisites:
    - Docker installed and functional. I can recommend [Docker Desktop](https://www.docker.com/products/docker-desktop/) for a more friendly Windows installation, especially for viewing logs and attaching to containers, but you will still want to be familiar with executing commands in your terminal.
    - [Java JDK 22](https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html) set as your primary Java installation or set as `JAVA_HOME`.
+   - Know the basics of your platform's terminal to run the commands listed here. Windows 11: shift + right-click in a folder, "Open in Terminal". 
 
 
 1. Clone or otherwise download the [FBK GitHub repo](https://github.com/kabiiQ/FBK) into a folder for development.
-   - `git clone https://github.com/kabiiQ/FBK.git`
+   - Command: `git clone https://github.com/kabiiQ/FBK.git`
 
     
 2. From the FBK repo folder, build the Docker image with Gradle (wrapper included, install not needed, but Java version must be set correctly).
-    - `./gradlew dockerBuildImage`
+    - Command: `./gradlew dockerBuildImage`
     - This will compile the bot from source (thus you can make changes to the code) and build the Docker image. Can download ~2GB to create the environment, especially on first run.
     - After building, `docker.kabii.moe/fbk:latest` should be available to your Docker install, which we will run later.
 
@@ -42,18 +43,18 @@ I will include what *should* be all the steps and commands required for a basic 
 
 
 6. Start the Docker container stack from the directory you made which now contains the `compose.yaml` file.
-    - `docker compose up -d`
+    - Command: `docker compose up -d`
 
 
 From here, the containers should be running and should appear and logs can be viewed in your Docker Desktop installation by clicking the appropriate container.
 
-The FBK "console" can be interacted with by using `docker attach fbk` in your terminal (or run the helper script included `./attach`), ctrl+p ctrl+q to detach.  
+The FBK "console" can be interacted with by using `docker attach fbk` in your terminal, ctrl+p ctrl+q to detach.  
 
 This is all you need for a basic instance of FBK. Many services, as noted in the log on startup, will be disabled without credentials provided.
 
 If you are new to Docker: you do not need to be afraid of deleting the FBK container or associated database containers. They can be deleted and re-created at any time. The data is within the folders created alongside the `compose.yaml` file, these you do not want to delete. 
 
 
-7. (Optional) Acquire/provide credentials for the external services you want. 
+7. (Optional?) Acquire/provide credentials for the external services you want. 
     - Edit `fbk/keys.toml`. Additional instructions can be found here. 
     - Note the comments in this file will disappear if/when the bot rewrites the file, so you may want to view the original file later.
