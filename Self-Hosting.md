@@ -14,7 +14,7 @@ I will include what *should* be all the steps and commands required for a basic 
 
 0. Prerequisites:
    - Docker installed and functional. I can recommend [Docker Desktop](https://www.docker.com/products/docker-desktop/) for a more friendly Windows installation, especially for viewing logs and attaching to containers, but you will still want to be familiar with executing commands in your terminal.
-   - [Java JDK 22](https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html) set as your primary Java installation or set as `JAVA_HOME`.
+   - [Java JDK 22](https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html) set as your primary Java installation or set as `JAVA_HOME`. This is for compiling the bot, so other versions will not work. 
    - Know the basics of your platform's terminal to run the commands listed here. Windows 11: shift + right-click in a folder, "Open in Terminal". 
 
 
@@ -24,7 +24,7 @@ I will include what *should* be all the steps and commands required for a basic 
     
 2. From the FBK repo folder, build the Docker image with Gradle (wrapper included, install not needed, but Java version must be set correctly).
     - Command: `./gradlew dockerBuildImage`
-    - This will compile the bot from source (thus you can make changes to the code) and build the Docker image. Can download ~2GB to create the environment, especially on first run.
+    - This will compile the bot from source (thus you can make changes to the code) and build the Docker image. Can download ~2GB to create the environment, especially on first run. 
     - After building, `docker.kabii.moe/fbk:latest` should be available to your Docker install, which we will run later.
 
 
