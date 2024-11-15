@@ -14,8 +14,9 @@ I will include what *should* be all the steps and commands required for a basic 
 
 0. Prerequisites:
    - Docker installed and functional. I can recommend [Docker Desktop](https://www.docker.com/products/docker-desktop/) for a more friendly Windows installation, especially for viewing logs and attaching to containers, but you will still want to be familiar with executing commands in your terminal.
-   - [Java JDK 22](https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html) set as your primary Java installation or set as `JAVA_HOME`. This is for compiling the bot, so other versions will not work. 
+   - [Java JDK 22](https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html) set as your primary Java installation or set as `JAVA_HOME`. This is for compiling the bot, so other versions will not work.
    - Know the basics of your platform's terminal to run the commands listed here. Windows 11: shift + right-click in a folder, "Open in Terminal". 
+   - Text editor to edit config files, such as Notepad++ or Visual Studio Code, to edit the `db_password` and `keys.toml` files. The standard Windows Notepad can do it if desired, but you will need to be more careful with formatting.  
 
 
 1. Clone or otherwise download the [FBK GitHub repo](https://github.com/kabiiQ/FBK) into a folder for development.
@@ -28,9 +29,10 @@ I will include what *should* be all the steps and commands required for a basic 
     - After building, `docker.kabii.moe/fbk:latest` should be available to your Docker install, which we will run later.
 
 
-3. (Optional) Create a different directory you want to actually run the bot from.  
+3. (Recommended) Create a different directory you want to actually run the bot from.  
     - Move `compose.yaml`, `db_password` files, as well as the `fbk/` directory from the repo download to your permanent bot location.
     - If you move these files out, the FBK repo folder will not be used for the rest of these steps. You will use it in the future if you want to pull changes or make changes to the FBK code yourself, so you can recompile the bot and Docker image in the future (repeat step 2).
+    - If you do not use a different directory, you may overwrite and lose your bot token file or `keys.toml` when you attempt to update your FBK instance. 
 
 
 4. Edit `db_password` file with something random.
@@ -58,3 +60,19 @@ If you are new to Docker: you do not need to be afraid of deleting the FBK conta
 7. (Optional?) Acquire/provide credentials for the external services you want. 
     - Edit `fbk/keys.toml`. Additional instructions can be found here. 
     - Note the comments in this file will disappear if/when the bot rewrites the file, so you may want to view the original file later.
+
+
+
+### Updating your FBK
+
+To update your instance of FBK with changes made to the public version in the future:
+
+1. Pull changes from GitHub
+    - In your FBK repo folder (where you originally ran `git clone`, now containing a `.git` folder), run the command: `git pull`
+    - Alternatively, grab the source code fresh by running the original step 1 in a new folder.
+
+
+2. Follow the original steps 2 and 6.
+
+
+3. Update your `fbk/keys.toml` file if there are new properties added to the [repo version](https://github.com/kabiiQ/FBK/blob/master/fbk/keys.toml).
