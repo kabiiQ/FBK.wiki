@@ -46,6 +46,10 @@ I will include what *should* be all the steps and commands required for a basic 
 
 6. Start the Docker container stack from the directory you made which now contains the `compose.yaml` file.
     - Command: `docker compose up -d`
+    - Will take a few minutes on first startup, as it will download ~9GB of translation models for the internal translator.
+      - These models will be saved into the bot folder so they are only fully downloaded on first start. 
+      - If you definitely never want this feature and the download time is not worth it for you, you could remove the `libretranslate` service and dependency section from `compose.yaml` before running `docker compose up -d`.
+    - I did encounter some errors when launching the stack on a Linux system, due to more precise handling of host file permissions. I have noted some small changes you may need to make if you are using Linux in comments in `compose.yaml`. 
 
 
 From here, the containers should be running and should appear and logs can be viewed in your Docker Desktop installation by clicking the appropriate container.

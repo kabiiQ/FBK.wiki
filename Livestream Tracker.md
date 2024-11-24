@@ -39,9 +39,12 @@ To REMOVE a configured role, run `/setmention` for the specific channel and do n
 
 The currently configured role/text can be checked using the `/getmention` command.
 
-Twitch/TwitCasting streams will currently not ping when going live if it was pinged in the last 6 hours.
+Twitch/TwitCasting streams will currently not ping when going live if it was pinged in the last hour.
 
 This command has many additional options, which should explain themselves with their name/description in the Discord command, but you may need to read carefully. The options will not all be documented here.
+
+The `text` option allows you to add any custom text to the notification. This text is always sent, except for YouTube members-only streams which instead use the `membershiptext` option. While the `text` field is meant for adding a custom message, the text is not limited in any way, so it is possible to add role "pings" to this text. 
+This allows you the flexibility to ping multiple roles, specific users, or @everyone if needed by utilizing `text`.
 
 The `alternateuploadrole` option allows you to set a different role that should be pinged for YouTube uploads and premieres. This is a requested feature, and if you want the same role pinged for all content (most common), you can just ignore this option in setmention.
 
@@ -57,10 +60,27 @@ This means that you can also **erase/clear** a channel to make it no longer ment
 
 If you want to **add** more options to the mention configuration, you should use `/editmention` instead. `/editmention` will add/overwrite only the options you give to it.
 
-For example, if you already have a YouTube channel set up to ping a role when it goes live and want to add text, you would use `/editmention` with the `text`option. 
+For example, if you already have a YouTube channel set up to ping a role when it goes live and want to add text, you would use `/editmention` with the `text`option.
+
 
 ![](https://i.imgur.com/SncWTgh.png)
 ![](https://i.imgur.com/rKCpyr8.png)
+
+## Using Variables in the `text` option of `/setmention`
+
+Adding variables to the mention text is an advanced configuration option available to you. Most servers will not care about configuring notifications to this extent. 
+
+The following placeholders will be replaced with their corresponding information, if they are used within the `text` option for a channel:
+
+| Variable   | Inserted Content                                                                                                                            |
+|------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| &name      | The posting user's display name, already included in most notification embeds. Can access Twitter display names which are currently unused. |
+| &timestamp | The timestamp of the post, already included in most notification embeds. Displays relative time, i.e. "4 hours ago"                         |
+| &url       | The URL for the stream/post, already included in social media post notifications, but not stream notifications.                             |
+| &id        | The raw user ID of the post author. Not included in any notification embeds, and not likely useful for anyone.                              |
+
+
+
 
 ## Regarding YouTube membership streams 
 

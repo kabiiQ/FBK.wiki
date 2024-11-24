@@ -52,6 +52,9 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 
 To have a role mentioned when an account makes a new post, you can use `/setmention`. 
 
+See the [Livestream tracker section on `/setmention`](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#-pinging-a-role-with-setmention) for more details and available variables.
+
+The `twittercolor` option is unique to Twitter/Bluesky feeds and will change the color of the notification embed to a custom hex color code. 
 
 Example: `setmention username:@ninomaeinanis role:@Tweet Alerts`
 
