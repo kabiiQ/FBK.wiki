@@ -1,4 +1,6 @@
-# Starboard ⭐ 
+# Starboard ⭐
+
+> # Starboard is no longer available on the public, verified version of FBK.
 
 A starboard is a channel in your Discord server where messages that receive enough "star" (⭐) emoji reactions will be placed. 
 
