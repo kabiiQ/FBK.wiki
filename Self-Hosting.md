@@ -13,20 +13,20 @@ I will include what *should* be all the steps and commands required for a basic 
 ### The process for getting FBK running is as follows:
 
 0. Prerequisites:
-   - Docker installed and functional. I can recommend [Docker Desktop](https://www.docker.com/products/docker-desktop/) for a more friendly Windows installation, especially for viewing logs and attaching to containers, but you will still want to be familiar with executing commands in your terminal.
+   - Docker installed and running. I can recommend [Docker Desktop](https://www.docker.com/products/docker-desktop/) for a more friendly Windows installation, especially for viewing logs and attaching to containers, but you will still want to be familiar with executing commands in your terminal.
    - [Java JDK 22](https://www.oracle.com/java/technologies/javase/jdk22-archive-downloads.html) set as your primary Java installation or set as `JAVA_HOME`. This is for compiling the bot, so other versions will not work.
    - Know the basics of your platform's terminal to run the commands listed here. Windows 11: shift + right-click in a folder, "Open in Terminal". 
    - Text editor to edit config files, such as Notepad++ or Visual Studio Code, to edit the `db_password` and `keys.toml` files. The standard Windows Notepad can do it if desired, but you will need to be more careful with formatting.  
 
 
 1. Clone or otherwise download the [FBK GitHub repo](https://github.com/kabiiQ/FBK) into a folder for development.
-   - Command: `git clone https://github.com/kabiiQ/FBK.git`
+   - Command: `git clone https://github.com/kabiiQ/FBK.git` (or use `Code` -> `Download ZIP` on website, but updating in the future will be manual)
 
     
-2. From the FBK repo folder, build the Docker image with Gradle (wrapper included, install not needed, but Java version must be set correctly).
+2. From the FBK repo folder, build the Docker image with Gradle (using `gradlew`, installing Gradle separately is not needed).
     - Command: `./gradlew dockerBuildImage`
     - This will compile the bot from source (thus you can make changes to the code) and build the Docker image. Can download ~2GB to create the environment, especially on first run. 
-    - After building, `docker.kabii.moe/fbk:latest` should be available to your Docker install, which we will run later.
+    - After building, `fbk:latest` should be available to your Docker install, which we will run later.
 
 
 3. (Recommended) Create a different directory you want to actually run the bot from.  
