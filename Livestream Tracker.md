@@ -141,6 +141,7 @@ These settings are all of type `toggle` and allow you adjust the content include
 | viewers | If enabled, the stream summary will include the peak and average viewer counts. <br /> **summary** must be enabled. | `Enabled`
 | game | If enabled, the stream summary will include the stream's ending game. <br /> **summary** must be enabled. Twitch only. | `Enabled`
 | pingRoles | When enabled, the `setmention` config in this server will be used for streams in this channel. If a channel has an assigned role, it will be pinged when the stream goes live (this is the default behavior). Only disable this if, for example, you have the same streams tracked in multiple channels and only want pings in one channel. | `Enabled`
+| videoUrl | If enabled, a link to the video will be sent as plain text outside the notification embed. This may be desired for compatibility with other bots picking up video links. | `Disabled`
 | pinLive | If enabled, active stream summaries will be pinned in the channel (bot must have Manage Messages permission) | `Disabled`
 | rename | Enables automatic channel renaming for live streams (described below). | `Disabled`
 | events | If this feature is enabled, a Discord "scheduled event" will be created for upcoming/live streams tracked in this channel. Experimental feature.| `Disabled`
