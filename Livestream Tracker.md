@@ -209,9 +209,9 @@ Notes:
 | Content Type + Filters | Enabled/Disabled | Default | Role Pinged | Text Sent
 | ---          | ---              | ---     | ---         | ---  
 | Livestreams <br />`publicVideos`<br />`includeNonShorts` | /yt - `streams` | Yes | /setmention - `role` | /setmention - `text`
-| Premiere <br />`publicVideos`<br />`includeNonShorts`  | /yt - `premieres` | Yes | /setmention - `role` <br /> Overridden by `alternateuploadrole` if set<br />Overridden by `alternatepremiererole` if set | /setmention - `text`
-| Video Upload <br />`publicVideos`<br />`includeNonShorts`  | /yt - `uploads` | Yes | /setmention - `role` <br />Overridden by `alternateuploadrole` if set | /setmention - `text`
-| YouTube Shorts <br />`publicVideos`<br />`includeShorts`  | /yt - `uploads` | Yes | /setmention - `role` <br />Overridden by `alternateuploadrole` if set <br />Overridden by `alternateshortsrole` if set | /setmention - `text`
+| Premiere <br />`publicVideos`<br />`includeNonShorts`  | /yt - `premieres` | Yes | /setmention - `role` <br /> Overridden by `alternateuploadrole`<br />Overridden by `alternatepremiererole` | /setmention - `text`
+| Video Upload <br />`publicVideos`<br />`includeNonShorts`  | /yt - `uploads` | Yes | /setmention - `role` <br />Overridden by `alternateuploadrole` | /setmention - `text`
+| YouTube Shorts <br />`publicVideos`<br />`includeShorts`  | /yt - `uploads` | Yes | /setmention - `role` <br />Overridden by `alternateuploadrole` <br />Overridden by `alternateshortsrole` | /setmention - `text`
 | New Stream Scheduled <br />`publicVideos`<br />`includeNonShorts`  | /yt - `creation` | No | /setmention - `creationrole` | None
 | Live Stream Upcoming <br />`publicVideos`<br />`includeNonShorts` | /yt - `upcoming`<br />[(see /yt for info)](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#-youtube-tracker-configuration-with-yt) | No | /setmention - `upcomingrole` | None
 
