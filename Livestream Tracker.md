@@ -2,12 +2,12 @@
 
 > ❗️ **Warning regarding multiple site trackers**
 > 
-> The bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name, track using a full profile URL, or set the default for the channel using the [/usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
+> The bot will not be able to always guess the site you are trying to track. In this case, you will need to specify the site name (using the `site` option in the tracker command), track using a full profile URL, or set the default for the channel using the [/usetracker](https://github.com/kabiiQ/FBK/wiki/Configuration#overriding-the-default-website-for-track-with-the-tracker-command) command.
 
 #### ⚙️ Currently supported websites: 
 - Twitch
 
-- YouTube (Live streams and/or regular uploads)
+- YouTube (Livestreams + Uploads)
 
 - TwitCasting
 
@@ -17,9 +17,9 @@
 
 | Command | Description
 | ---     | ---      
-| /track | Track a livestream in the current channel. <br /> If possible, the bot will assume the target to be tracked. If a YouTube channel ID is provided, the bot will assume **YouTube** is the target. <br /> <br />If a username is provided, the bot will assume another enabled tracker, such as **Twitch** or **Twitter**, was the intended target. <br /> Generally, YouTube channels can **NOT be tracked by username**. New YouTube "usernames" are not directly searchable through the YouTube API. **You must find the 24-character channel ID.** <br />A YouTube URL such as `http://youtube.com/c/kabiiTV` will **NOT WORK**. Ensure you are using the 24-digit channel ID, for example `UC023Ti_L0wTJo6os1Bmuaew` <br /> <br />There is an alternate syntax available to do everything in one option: `/track twitch:username`
+| /track | Track a livestream in the current channel. Prefer using a definitive channel ID (such as the 24-character channel ID `UC...` for YouTube), or the full profile URL. <br /><br /> If you are tracking with just a username, you will likely need to use the `site` option that can be selected in the track command. <br /> <br /> You may ocassionally encounter unsupported channel URLs, for example a YouTube URL with the format `https://youtube.com/c/user` will not work, and you will want to find the full channel ID or use the @handle for that channel instead.
 | /untrack | Untrack a livestream in the current channel. 
-| /trackvid | (YouTube-specific) Track a specific upcoming YouTube livestream and receive a ping reminder when it goes live. Optionally specify a role  to instead ping a role when this stream goes live.
+| /trackvid | (YouTube-specific) Track a specific upcoming YouTube livestream and receive a ping reminder when it goes live. Optionally specify a channel to copy the ping settings from to be used with this video notification.
 
 ## Some Track Examples
 
@@ -39,18 +39,20 @@ To REMOVE a configured role, run `/setmention` for the specific channel and do n
 
 The currently configured role/text can be checked using the `/getmention` command.
 
-Twitch/TwitCasting streams will currently not ping when going live if it was pinged in the last hour.
-
 This command has many additional options, which should explain themselves with their name/description in the Discord command, but you may need to read carefully. The options will not all be documented here.
+
+**See the [YouTube Configuration Matrix](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#YouTube-Configuration-Matrix) at the very bottom of this page for these settings in a table format.**
+
 
 The `text` option allows you to add any custom text to the notification. This text is always sent, except for YouTube members-only streams which instead use the `membershiptext` option. While the `text` field is meant for adding a custom message, the text is not limited in any way, so it is possible to add role "pings" to this text. 
 This allows you the flexibility to ping multiple roles, specific users, or @everyone if needed by utilizing `text`.
 
-The `alternateuploadrole` option allows you to set a different role that should be pinged for YouTube uploads and premieres. This is a requested feature, and if you want the same role pinged for all content (most common), you can just ignore this option in setmention.
+The `alternateuploadrole` option allows you to set a different role that should be pinged for YouTube uploads and premieres. This is for a specific use-case, and if you want the same role pinged for all content (most common), you can just ignore this option in setmention.
 
-The `alternatepremiererole` option allows you to set a different role that should be pinged for YouTube premieres specifically. This is a requested feature, and if you want the same role pinged for all content, you can just ignore this option.
+The `alternatepremiererole` option allows you to set a different role that should be pinged for YouTube premieres specifically. This is for a specific use-case, and if you want the same role pinged for all content, you can just ignore this option.
 
-The `alternateshortsrole` option allows you to set a different role that should be pinged for YouTube "shorts" (technically, just videos under 60 seconds, so it is possible to have false positives here on videos that are not truly "shorts"). This is a requested feature, and if you want the same role pinged for regular uploads and shorts, you should not touch this option.
+The `alternateshortsrole` option allows you to set a different role that should be pinged for YouTube "shorts" (the bot will flag all short uploads). This is for a specific use-case, and if you want the same role pinged both regular uploads and shorts, you should not touch this option.
+
 
 ## `/setmention` vs. `/editmention`
 
@@ -66,21 +68,6 @@ For example, if you already have a YouTube channel set up to ping a role when it
 ![](https://i.imgur.com/SncWTgh.png)
 ![](https://i.imgur.com/rKCpyr8.png)
 
-## Using Variables in the `text` option of `/setmention`
-
-Adding variables to the mention text is an advanced configuration option available to you. Most servers will not care about configuring notifications to this extent. 
-
-The following placeholders will be replaced with their corresponding information, if they are used within the `text` option for a channel:
-
-| Variable   | Inserted Content                                                                                                                            |
-|------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| &name      | The posting user's display name, already included in most notification embeds. Can access Twitter display names which are currently unused. |
-| &timestamp | The timestamp of the post, already included in most notification embeds. Displays relative time, i.e. "4 hours ago"                         |
-| &url       | The URL for the stream/post, already included in social media post notifications, but not stream notifications.                             |
-| &id        | The raw user ID of the post author. Not included in any notification embeds, and not likely useful for anyone.                              |
-
-
-
 
 ## Regarding YouTube membership streams 
 
@@ -91,12 +78,13 @@ If a YouTube membership stream is detected to be locked members-only content, th
 **Members-only streams can be missed by the bot if they are never listed as public. YouTube does not expose those videos.**
 
 In the past, FBK had fairly consistent discovery of members-only streams. This was achieved mostly by using the Twitter integration behind-the-scenes.
-Since most streamer-related servers would have the related Twitter feed tracked, and the streamers usually DO link the members-only stream. (so people can find it...)
+Most streamer-related servers would have the related Twitter feed tracked, and the streamers usually DO link the members-only stream.
 The bot was already processing the tweets, so it was simple to just process any videos that were mentioned in a tweet.
 
 As a result of Twitter limitations, **members-only streams are not as likely to show up now or in the future** except for streamers who are also whitelisted for Twitter feed access (mostly VTubers).  
 
 Members-only streams can still be discovered by any user running /trackvid with the video (in any Discord server/channel with the bot). Once the bot knows about the members-only video, it will be posted anywhere the streamer is tracked. 
+
 
 # Multiple Tracker Demonstration
 
@@ -119,12 +107,12 @@ The settings specific to YouTube channel tracking can be configured using the `/
 | creation | If enabled, a notification will be made when tracked channels create and initially schedule a future live stream event. | `toggle` | `false`
 | upcoming | If this value is set, a notification will be made when a tracked channel has an upcoming stream within the specified `duration`. For example, set `upcoming` to `1h` to include any streams going live in the next hour. Use `/yt upcoming reset:true` to reset this value and disable the summary feature. | `duration` | not set
 | upcomingChannel | If this value is set, `notice` and messages from the current channel will instead be posted into an alternate channel. To unset this and deliver `upcoming` messages to the normal tracker channel, use `/youtube upcomingchannel reset:true`. | `text channel` | not set
-| memberVideos | If this value is set, videos which are detected as members-only (see above for caveat on membership stream detection) will be included in this channel. Only disable this if you do not want membership videos posted in a channel at all. Generally, you should not touch this setting unless specifically need it. Membership streams will already not ping the general role as other videos. | `toggle` | `enabled`
-| publicVideos | If this value is set, videos which are NOT member-restricted will be included in this channel. The only reason you would disable this would be to have a specific channel that ONLY posts membership content. | `toggle` | `enabled`
-| includeShorts | If this value is set, videos which are detected as "shorts" (less 60 seconds) will be included in this channel. Only disable this if you do not want any shorts posted in a specific tracker channel. | `toggle` | `enabled`
-| includeNonShorts | If this value is set, videos which are NOT shorts will be included in this channel. Only disable this if you ONLY want shorts posted in a specific tracker channel. | `toggle` | `enabled`
+| memberVideos | If this **filter** is set, videos which are detected as members-only (see above for caveat on membership stream detection) will be included in this channel. Only disable this if you do not want membership videos posted in a channel at all. Generally, **you should not touch this setting** unless specifically need it. Membership streams will already not ping the general role as other videos. | `toggle` | `enabled`
+| publicVideos | If this **filter** is set, videos which are NOT member-restricted will be included in this channel. The **only reason** you would disable this would be to have a specific channel that ONLY posts membership content. | `toggle` | `enabled`
+| includeShorts | If this **filter** is set, videos which are detected as "shorts" (less 60 seconds) will be included in this channel. **Only disable this** if you do not want any shorts posted in a specific tracker channel. | `toggle` | `enabled`
+| includeNonShorts | If this **filter** is set, videos which are NOT shorts will be included in this channel. **Only disable this** if you ONLY want shorts posted in a specific tracker channel. | `toggle` | `enabled`
 
-`memberVideos` and `publicVideos` are both enabled by default and should not be touched unless you are trying to achieve a specific "members-only" channel setup. Please do not mess with `memberVideos` just because a membership stream was not posted. Read [the section above](#regarding-youtube-membership-streams) for details on membership stream detection.
+`memberVideos` and `publicVideos` are both enabled by default and should not be touched unless you are trying to achieve a specific "members-only" channel setup. Please do not mess with `memberVideos` just because a membership stream was not posted. Read [the section above](#regarding-youtube-membership-streams) for details on membership stream detection, and see the [YouTube Configuration Matrix](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#YouTube-Configuration-Matrix) if you are trying to achieve a complex configuration.
 
 # Stream Notification Configuration with `/streamcfg`
 
@@ -192,10 +180,51 @@ You can view existing configurations using `/streamrenamecfg list`.
 ![](https://i.imgur.com/l77gFE2.png)
 ![](https://i.imgur.com/fpUxBzi.png)
 
-<br />
 
 <hr />
 
 # Listing Tracked Streams with `/tracked`
 
 The `/tracked` command will list all /track'ed targets (yt, twitch, myanimelist).
+
+
+<hr />
+
+# YouTube Configuration Matrix 
+
+If you are simply tracking a stream and setting a role to be pinged, you will **not** need to reference this chart.
+
+However, if you are trying to achieve a specific setup and change the bot behavior away from the default, the options you are able to set can become overwhelming. This matrix will attempt to convey all properties in one place without relying on descriptions. 
+
+## Public YouTube Content 
+
+
+Notes:
+- Simply by using `/setmention` and setting `role` field, most content will be pinged with that role. Alternate roles only need be set if you want a different role pinged for certain content, as this table will represent.
+
+- Both the content type filter and specific enabled/disabled setting must be set for that content type to be posted, as a result:
+  - Disabling `publicVideos` will disable **this entire table**. Do not do this unless you want to have a channel with ONLY membership videos.
+  - Disabling `includeNonShorts` will disable **this entire table except for YouTube Shorts**. Do not do this unless you want to have a channel for ONLY shorts.
+
+| Content Type + Filters | Enabled/Disabled | Default | Role Pinged | Text Sent
+| ---          | ---              | ---     | ---         | ---  
+| Livestreams <br />`publicVideos`<br />`includeNonShorts` | /yt - `streams` | Yes | /setmention - `role` | /setmention - `text`
+| Premiere <br />`publicVideos`<br />`includeNonShorts`  | /yt - `premieres` | Yes | /setmention - `role` <br /> Overridden by `alternateuploadrole` if set<br />Overridden by `alternatepremiererole` if set | /setmention - `text`
+| Video Upload <br />`publicVideos`<br />`includeNonShorts`  | /yt - `uploads` | Yes | /setmention - `role` <br />Overridden by `alternateuploadrole` if set | /setmention - `text`
+| YouTube Shorts <br />`publicVideos`<br />`includeShorts`  | /yt - `uploads` | Yes | /setmention - `role` <br />Overridden by `alternateuploadrole` if set <br />Overridden by `alternateshortsrole` if set | /setmention - `text`
+| New Stream Scheduled <br />`publicVideos`<br />`includeNonShorts`  | /yt - `creation` | No | /setmention - `creationrole` | None
+| Live Stream Upcoming <br />`publicVideos`<br />`includeNonShorts` | /yt - `upcoming`<br />[(see /yt for info)](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#-youtube-tracker-configuration-with-yt) | No | /setmention - `upcomingrole` | None
+
+
+## Members-Only YouTube Content
+
+- Disabling `memberVideos` will disable **this entire table**. Do not do this unless you want to completely block membership videos in a channel.
+
+| Content Type | Enabled/Disabled | Default | Role Pinged | Text Sent
+| ---          | ---              | ---     | ---         | ---  
+| Livestreams <br />`memberVideos`<br />`includeNonShorts` | /yt - `streams` | Yes | /setmention - `membershiprole` | /setmention - `membershiptext`
+| Premiere <br />`memberVideos`<br />`includeNonShorts`  | /yt - `premieres` | Yes | /setmention - `membershiprole` | /setmention - `membershiptext`
+| Video Upload <br />`memberVideos`<br />`includeNonShorts`  | /yt - `uploads` | Yes | /setmention - `membershiprole` | /setmention - `membershiptext`
+| YouTube Shorts <br />`memberVideos`<br />`includeShorts`  | /yt - `uploads` | Yes | /setmention - `membershiprole` | /setmention - `membershiptext`
+| New Stream Scheduled <br />`memberVideos`<br />`includeNonShorts`  | /yt - `creation` | No | None | None
+| Live Stream Upcoming <br />`memberVideos`<br />`includeNonShorts` | /yt - `upcoming`<br />[(see /yt for info)](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker#-youtube-tracker-configuration-with-yt) | No | None | None
