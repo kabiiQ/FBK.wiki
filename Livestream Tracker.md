@@ -11,6 +11,8 @@
 
 - TwitCasting
 
+- Kick.com
+
 # User Commands
 
 > 🔒 By default, channel moderators (Manage Messages permission) can track streams. Tracking can be enabled for all users by running `feature lock disable`. You may want to disable the other tracker types (anime, twitter) using the `feature` command for this use-case.
@@ -60,7 +62,7 @@ Using `/setmention` will ALWAYS overwrite any existing roles/text/etc you have c
 
 This means that you can also **erase/clear** a channel to make it no longer mention any role on updates by simply running `/setmention` for the channel with no options provided.
 
-If you want to **add** more options to the mention configuration, you should use `/editmention` instead. `/editmention` will add/overwrite only the options you give to it.
+If you want to **add** more options to the mention configuration, you should use `/editmention` instead. `/editmention` will add/overwrite only the options you give to it. 
 
 For example, if you already have a YouTube channel set up to ping a role when it goes live and want to add text, you would use `/editmention` with the `text`option.
 
@@ -132,7 +134,7 @@ These settings are all of type `toggle` and allow you adjust the content include
 | videoUrl | If enabled, a link to the video will be sent as plain text outside the notification embed. This may be desired for compatibility with other bots picking up video links. | `Disabled`
 | pinLive | If enabled, active stream summaries will be pinned in the channel (bot must have Manage Messages permission) | `Disabled`
 | rename | Enables automatic channel renaming for live streams (described below). | `Disabled`
-| events | If this feature is enabled, a Discord "scheduled event" will be created for upcoming/live streams tracked in this channel. Experimental feature.| `Disabled`
+| events | If this feature is enabled, a Discord "scheduled event" will be created for upcoming/live streams tracked in this channel. This feature mostly functions as intended and is available for use.<br /><br />There are certain scenarios that will cause this feature to fail, especially involving when streams are rescheduled by the creator, which may cause an event to be missing. More seriously, if the bot fails to create an event due to missing permissions or hitting the maximum event limit in your server (50), this feature is automatically disabled in every channel as a penalty. This is done to immediately correct the problematic config and while it would be possible to handle this error more gracefully, it seems unreasonable that any servers are hitting this limit. You should only enable `events` in channels where you want events created for the specific streams tracked in that channel. | `Disabled`
 
 <hr />
 
