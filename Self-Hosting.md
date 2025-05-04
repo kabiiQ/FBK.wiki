@@ -1,9 +1,10 @@
 # Running FBK for Yourself
 
 
-Self-hosting FBK is much more practical as of version 2.2, but will not be fully supported.
+Self-hosting FBK is much more practical as of version 2.2. 
 
 It may be straightforward or have complex issues depending on your knowledge. If you are trying to run your own personal bot and keep it updated to my changes, it is possible that I will break something in the future that requires you to understand the tech.
+Self-hosting is not fully supported in this regard. 
 
 Basic understanding of git, Terminal, as well as a [Docker installation](https://www.docker.com/) and port forwarding is required to run a fully functional bot.
 Features such as the Twitter tracker may require additional steps.
@@ -49,7 +50,7 @@ I will include what *should* be all the steps and commands required for a basic 
     - Will take a few minutes on first startup, as it will download ~9GB of translation models for the internal translator.
       - These models will be saved into the bot folder so they are only fully downloaded on first start. 
       - If you definitely never want this feature and the download time is not worth it for you, you could remove the `libretranslate` service and dependency section from `compose.yaml` before running `docker compose up -d`.
-    - I did encounter some errors when launching the stack on a Linux system, due to more precise handling of host file permissions. I have noted some small changes you may need to make if you are using Linux in comments in `compose.yaml`. 
+    - I did encounter some errors when launching the stack on a Linux system, due to more precise handling of host file permissions. I have noted some changes you may need to make if you are using Linux in comments in `compose.yaml`. 
 
 
 From here, the containers should be running and should appear and logs can be viewed in your Docker Desktop installation by clicking the appropriate container.
@@ -63,7 +64,7 @@ If you are new to Docker: you do not need to be afraid of deleting the FBK conta
 
 7. (Optional?) Acquire/provide credentials for the external trackers you want the bot to be able to use.  
     - Edit `fbk/keys.toml`. Additional instructions can be found there.
-    - Note the comments in this file will disappear if/when the bot rewrites the file, so you may want to view the original file later.
+    - Note the comments in this file will disappear if/when the bot rewrites the file, so you may want to view the [original file](https://github.com/kabiiQ/FBK/blob/master/fbk/keys.toml) later.
 
 
 
