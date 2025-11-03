@@ -126,6 +126,7 @@ These settings are all of type `toggle` and allow you adjust the content include
 
 | Property Name | Description | Default Value
 | ---           | ---         | ---
+| embeds | DO NOT DISABLE UNLESS YOU DO NOT WANT ANY FBK EMBEDS. If enabled, FBK generates embeds when posting stream/video notifications. Otherwise, only the livestream link will be posted. | `Enabled`
 | thumbnail | If enabled, the stream announcement will feature a stream thumbnail. | `Enabled`
 | summary | If enabled, stream announcements will be changed to a stream summary when the stream ends. <br />If disabled, the announcement will be deleted when the stream ends. | `Enabled`
 | viewers | If enabled, the stream summary will include the peak and average viewer counts. <br /> **summary** must be enabled. | `Enabled`
@@ -192,7 +193,7 @@ The `/tracked` command will list all /track'ed targets (yt, twitch, myanimelist)
 
 <hr />
 
-# YouTube Configuration Matrix 
+# YouTube Configuration Matrix  
 
 If you are simply tracking a stream and setting a role to be pinged, you will **not** need to reference this chart.
 
