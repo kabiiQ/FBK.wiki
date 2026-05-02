@@ -1,16 +1,18 @@
 # 📭 Social Media Posts Tracker 
 
 #### ⚙️ Currently supported websites:
+- Bluesky
+
 - Twitter **(limited)**
 
-- Bluesky
+- Holoplus (Experimental, use auto-complete to track)
 
 
 # ❗️ TWITTER UPDATE - READ FIRST
 
 Due to changes made by Twitter (X) which make it ever-increasingly difficult to access the website, a very limited number of Twitter feeds (mostly high-visibility VTuber and some manually requested feeds) are currently enabled for tracking. 
 
-At this time, it does not seem likely that general feed tracking will be practical to enable again any time soon. If you have feeds tracked from before, they are recorded and would automatically begin working again if this functionality is ever restored.
+At this time, it does not seem likely that general feed tracking will be practical to enable again. If you have feeds tracked from before, they are recorded and would automatically begin working again if this functionality is ever restored.
 
 A list of feeds which are currently able to be tracked is generated at http://content.kabii.moe:8080/twitterfeeds.
 
@@ -25,7 +27,7 @@ The `/track` command can be used to track a social feed.
 
 | Command | Description
 | ---     | ---   
-| /track | Track a social media feed in the current channel. Include the @ to make sure Twitter is used instead of another site. `/track @irys_en`<br />Alternatively, select Twitter as the `site` option in Discord.<br /><br />For Bluesky feeds, either use the full profile URL (bsky.app/profile/name.bsky.social) or @name.bsky.social.
+| /track | Track a social media feed in the current channel. Include the @ to make sure Twitter is used instead of another site. `/track @uma_musu`<br />Alternatively, select Twitter as the `site` option in Discord.<br /><br />For Bluesky feeds, either use the full profile URL (bsky.app/profile/name.bsky.social) or @name.bsky.social.
 
 # Social Media Feed Notification Configuration
 

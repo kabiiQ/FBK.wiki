@@ -96,38 +96,9 @@ The convert command allows you to create a button role message in the current ch
 
 # Assigning a Role to Users Joining your Server
 
-A role can be automatically assigned to users joining your server. You can configure this to only give the role to users joining with a specific invite*, or to any user joining the server.
+# OBSOLETE FEATURE, can set roles on invites in Discord as of January 2026
 
-> ❓ For this type of rule, you will specify the role to be used, to integrate this feature into your existing permissions setup.
-
-# **Tasks** 
-
-## Adding a role assigned to all users who join the server
-
-Command: `/autorole join create <ROLE>`
-
-<hr />
-
-## Adding a role assigned to users who join the server with a specific invite code
-
-> ❗️ Discord does not provide exact data on the invite code a user used to join a server. If you are using the autorole feature for **specific invite codes**, FBK will assume which code was used by viewing the invite code "usage", but FBK and in fact **no Discord bot** can guarantee 100% which invite code was used. <br /> <br /> I have not seen this feature return an incorrect invite code, but if users are rapidly joining the server, this information may be delayed by Discord. If FBK can not safely assume which code was used, the autorole rule will be ignored, and only autoroles configured for "all" users will be assigned. <br /> <br /> Unfortunately then, you should not attempt to create an invite that assigns "moderator" perms with this or **any Discord bot**, however seperate roles for your "Twitch" and "YouTube" invites would be safe. 
-
-Command: `/autorole join create <ROLE> <INVITE>`
-
-Example: `/autorole join create [@Twitch Viewer] [ucVhtnh]`
-
-## Example 
-
-Role must already exist on server: 
-
-![](https://i.imgur.com/I9fQ9KH.png)
-
-<hr />
-
-
-## Removing an existing autorole rule
-
-You can remove an existing autorole by using an identical command to creation, but with the `remove` target instead of `create`.
+## Removing existing autorole rules
 
 Command: `/autorole join remove <ROLE> (INVITE)`
 
@@ -137,45 +108,6 @@ Command: `/autorole join remove <ROLE> (INVITE)`
 ## Listing existing join autorole rules
 
 Command: `/autorole join list`
-
-# Assigning a Role to Users in a Voice Channel
-
-A role can automatically be assigned to users who are in a voice channel, and removed when they leave the channel. This can be configured to only give the role to user's joining a specific voice channel, or to give a general role to users in any voice channel.
-
-For a common use case, this can be combined with basic Discord permissions to create text channels only visible for people in voice chat.
-
-> ❓ For type of autorole, the bot will create a role when an autorole rule is created. You can then rename or recolor this role as you wish.
-
-# **Tasks**
-
-## Adding a role assigned to users joining **any** voice channel
-
-Command usage: `/autorole voice create`
-
-### Removing the role that is assigned when joining **any** voice channel: 
-
-Command usage: `/autorole voice delete`
-
-
-## Example
-
-![](https://i.imgur.com/euzfDLg.png)
-
-<hr />
-
-## Adding a role assigned to users joining a **specific** voice channel
-
-Command: `/autorole voice create <channel=VOICE CHANNEL>`
-
-### Removing the role that is assigned when joining a specific voice channel:
-
-Example: `/autorole voice delete [channel=#Voice]`
-
-## Listing existing voice autorole rules
-
-Command: `/autorole voice list`
-
-<hr />
 
 # Assigning a Role to Users Reacting to a Specific Message
 

@@ -1,12 +1,16 @@
 <h1 style="text-align: center;">
-FBK (Fubuki) 
+FBK (Fubuki)
 </h1>
 
 ### Support the Developer
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1E5AF13X)
 
-FBK is a publicly-hosted chat bot for your [Discord](https://discord.com/) server. 
+FBK is a publicly-hosted chat bot for your [Discord](https://discord.com/) server.
+
+[Bot Status Page](https://fbk.instatus.com)
+
+Bot wiki (GitHub): [fbk.wiki](https://fbk.wiki)
 
 # Add FBK to your Discord server
 
@@ -23,7 +27,7 @@ FBK is now available for invite and public use. Feel free to use it or share it 
 # Features
 FBK has a variety of lightweight features which now focus heavily on the integration of notifications from other platforms (YouTube, Twitter, etc).
 
-FBK covers a pretty wide range of functionality, so not all features are necessarily featured here. 
+FBK covers a pretty wide range of functionality, so not all features are necessarily featured here.
 A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is available for all features.
 
 **Primary Features Include:**
@@ -63,12 +67,12 @@ A raw [**command list**](https://github.com/kabiiQ/FBK/wiki/Command-List) is ava
 <br />
 
 Overall, FBK is not intended to be focused on server moderation. However, some of her available **moderation utilites** include:
-  - [Basic join/leave logs](https://github.com/kabiiQ/FBK/wiki/Moderation-Logs)
-  - [Purging messages from a chat](https://github.com/kabiiQ/FBK/wiki/Purge-Messages)
-  - [Mass-move users between voice channels](https://github.com/kabiiQ/FBK/wiki/Moderation-Commands#mass-drag-users-in-voice-channels-with-drag)
+- [Basic join/leave logs](https://github.com/kabiiQ/FBK/wiki/Moderation-Logs)
+- [Purging messages from a chat](https://github.com/kabiiQ/FBK/wiki/Purge-Messages)
+- [Mass-move users between voice channels](https://github.com/kabiiQ/FBK/wiki/Moderation-Commands#mass-drag-users-in-voice-channels-with-drag)
 
 
-# Development 
+# Development
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.1.0-blue.svg?logo=Kotlin)
 ![Commit](https://img.shields.io/github/last-commit/kabiiQ/fbk)
 
@@ -93,9 +97,9 @@ The process for self-hosting is now documented on the wiki page here: **[Self-Ho
 
 This Discord bot is named after, but has no association to the virtual YouTuber [Shirakami Fubuki](https://www.youtube.com/channel/UCdn5BQ06XqgXoAxIhbqw5Rg), a streamer with [Hololive](https://hololive.hololivepro.com/en).
 
-FBK is licensed under the GPL 3.0 license, viewable in the [LICENSE](https://github.com/kabiiQ/FBK/blob/master/LICENSE) file. 
+FBK is licensed under the GPL 3.0 license, viewable in the [LICENSE](https://github.com/kabiiQ/FBK/blob/master/LICENSE) file.
 
- Some commands may echo user input. No user-created content should be considered as an opinion or statement from myself.
- 
- ## [Privacy Policy](https://github.com/kabiiQ/FBK/blob/master/PRIVACY.md)
- ## [Terms of Service](https://github.com/kabiiQ/FBK/blob/master/TERMS.md)
+Some commands may echo user input. No user-created content should be considered as an opinion or statement from myself.
+
+## [Privacy Policy](https://github.com/kabiiQ/FBK/blob/master/PRIVACY.md)
+## [Terms of Service](https://github.com/kabiiQ/FBK/blob/master/TERMS.md)
