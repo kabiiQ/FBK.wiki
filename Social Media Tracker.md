@@ -47,6 +47,7 @@ These settings are all of type `toggle` and allow you to adjust the content incl
 | reposts | If enabled, an update will be posted when tracked feeds repost/retweet other users.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | `Disabled`
 | mediaOnly | if enabled, ONLY posts containing media will send a notification. Text-only posts/tweets will be dropped completely. This applies to all posts automatically posted in the current channel, including reposts.                                                                                                                                                                                                                                                                                                                                                                                                                                      | `Disabled`
 | translate | If enabled, a translation will be automatically requested for notifications posted by the bot. See details on translator access below for restrictions.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | `Disabled`
+| oldstyle | If set, FBK will use Discord's embeds to generate Tweet notifications, rather than newer message styles. Videos will not be playable in embeds. | `Disabled` (for new channels)
 | customurl | If set, Tweets will be posted using this URL instead of x.com. Additionally, FBK will **not generate** a custom embed message for any Tweets, instead allowing the website you have set to make the embed. For example, you may set this field to `vxtwitter.com` or `fixupx.com` if you want to use their embeds instead. Note that you will be responsible for keeping up with the status of the site you choose, and it will not fall back onto FBK's embeds if that site does not embed properly. Additionally, features such as Tweet **translations** will not be available as you are overriding the embed where FBK would post these.<br /><br />Alternative usage for more advanced path setup: ex. to use a fixupx URL with their translation feature, set to: `fixupx.com/&tweet/en` |
 
 
@@ -68,11 +69,13 @@ The currently configured role/text can be checked using the `/getmention` comman
 
 The translator selected for posts when the `translate` feature flag is enabled is not simple, and uses the following priority:
 
-1. DeepL
+> As companies continue to tighten access to their services, the translator feature has lost access to translation services over time. 
+> The quality of translations has substancially degraded and is not at a level I am satisfied with, but there is not much to be done.
+
+1. ~~DeepL~~ (no longer offers free quota)
     - Limited language support, only used if language is detected as one DeepL supports.
     - Available until monthly quota expires (shared by all users).
-    - DeepL API Free key can be provided by your server in the `/apikeys` command to ensure DeepL is used. 
-2. Google
+2. Google (whitelisted)
     - Only if feed is whitelisted for Google Translator access
 3. Microsoft 
     - Available until monthly quota expires (shared by all users)
@@ -80,7 +83,6 @@ The translator selected for posts when the `translate` feature flag is enabled i
     - Local translation used as a last-resort with no monthly limitations (so at least SOME translation is always available).
     - Worst translations, especially with Japanese, and even worse with slang.
     - RETWEETS go straight to this translator by default to preserve other translator's quota for all users.
-      - Providing your own DeepL API key is the only way to bypass this limitation, otherwise it overrides normal translator priority.
       - Retweet translation can be alternatively disabled completely by enabling `/languagecfg noretweets`.
 
 

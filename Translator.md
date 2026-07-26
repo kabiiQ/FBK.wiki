@@ -1,5 +1,9 @@
 # 📚 Translation Commands 
 
+
+> ## As companies continue to tighten access to their services, the translator feature has lost access to translation services over time.
+> ## The quality of translations is not at a level I am satisfied with, but there is not much to be done.
+
 The `/translate` command can be used to translate text to/from other languages. 
 
 # Translating a Message in Discord
