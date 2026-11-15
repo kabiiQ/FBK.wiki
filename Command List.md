@@ -880,13 +880,6 @@ This page is an automatically generated list of all bot commands with a link to 
 | Option | Type | Description
 | ---    | ---  | ---
 | `value` | Integer | The new value for logs. Leave blank to check current value.
-#### -- `/feature music`
-
-- Music bot commands (if available)
-
-| Option | Type | Description
-| ---    | ---  | ---
-| `value` | Integer | The new value for music. Leave blank to check current value.
 #### -- `/feature tempvc`
 
 - Temporary voice channel creation
