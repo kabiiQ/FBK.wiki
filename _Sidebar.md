@@ -1,6 +1,7 @@
 # FBK Docs 
 * [Home](https://github.com/kabiiQ/FBK/wiki)
 * [List of All Commands](https://github.com/kabiiQ/FBK/wiki/Command-List)
+* [Migrating to the Verified FBK](https://github.com/kabiiQ/FBK/wiki/Migration)
 * [Self-Hosting FBK](https://github.com/kabiiQ/FBK/wiki/Self-Hosting)
 ## "Tracker" Commands
 * [Livestream trackers](https://github.com/kabiiQ/FBK/wiki/Livestream-Tracker)
