@@ -49,9 +49,7 @@ If you are comfortable administrating a Discord server, you likely do not need t
 
 4) Follow the embed instructions from the command to select the OLD bot and the NEW bot to transfer all data into.
 
-5) Button-based autorole messaages will need to be re-created by the new bot using `/autorole button repost` in any applicable channels. 
-
-6) After a successful transfer, you can remove the old bot from your server.
+5) After a successful transfer, you can remove the old bot from your server.
 
 ### Permissions
 
@@ -66,3 +64,13 @@ Hopefully you have a bot permission role that you can simply assign to the new b
 The "view server as role" feature in Discord is very helpful for troubleshooting where the bot role can and can not view or send messages. Again, if you do not care and this is not for a large public server you may want to simply give the bot role Administrator. 
 
 There is an [alternative Administrator invite link](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=8&scope=applications.commands%20bot) if this is desired, granting all permissions.
+
+### Complications
+
+All configurations transfer to the new bot.
+
+There are some complications where the bot would normally edit its own messages, as Discord will not allow the new bot to edit the old bot's messages.
+
+- Stream notifications that would get edited at the end of a stream will get stuck and the bot will abandon them. 
+
+- Any button-based autorole messaages will need to be re-created by the new bot using `/autorole button repost` in any applicable channels. 
