@@ -49,7 +49,9 @@ If you are comfortable administrating a Discord server, you likely do not need t
 
 4) Follow the embed instructions from the command to select the OLD bot and the NEW bot to transfer all data into.
 
-5) After a successful transfer, you can remove the old bot from your server.
+5) Button-based autorole messaages will need to be re-created by the new bot using `/autorole button repost` in any applicable channels. 
+
+6) After a successful transfer, you can remove the old bot from your server.
 
 ### Permissions
 
