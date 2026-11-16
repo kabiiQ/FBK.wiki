@@ -16,7 +16,7 @@ FBK is a publicly-hosted chat bot for your [Discord](https://discord.com/) serve
 
 FBK is now available for invite and public use. Feel free to use it or share it though I don't plan on putting it on any kind of bot list or advertising.
 
-#### [Invite link granting permissions necessary for ALL bot features](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=17875674262608&scope=applications.commands%20bot)
+#### [Invite link granting permissions necessary for most bot features](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=2269675756448848&scope=applications.commands%20bot)
 
 ##### [Invite link granting Administrator (all permissions+view all channels)](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=8&scope=applications.commands%20bot). For security, this is not recommended unless you have a small server and do not want to deal with permissions. However, in my experience many servers have many permissions set to "denied" and give their staff Administrator - you may just want to use this role.
 

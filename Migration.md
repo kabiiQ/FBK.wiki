@@ -1,6 +1,6 @@
 > ## After September 2026, please migrate to the FBK bot verified with Discord (FBK#9965). Some features are now longer functional on the legacy FBK instances after policy changes from Discord.
 
-> ## The short version: use [this invite link](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=17875674262608&scope=applications.commands%20bot) to add the verified bot and then run the `/transferdata` command. (!!) Ensure the new bot has sufficient permissions (!!) You can then remove the old bot.
+> ## The short version: use [this invite link](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=2269675756448848&scope=applications.commands%20bot) to add the verified bot and then run the `/transferdata` command. (!!) Ensure the new bot has sufficient permissions (!!) You can then remove the old bot.
 
 # Migrating from legacy FBK instances 
 
@@ -37,11 +37,11 @@ Migrating between FBK instances has already been possible and is fairly simple t
 
 ### Transferring All Data
 
-> The short version: use [this invite link](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=17875674262608&scope=applications.commands%20bot) to add the verified bot and then run the `/transferdata` command. (!!) Ensure the new bot has sufficient permissions (!!) You can then remove the old bot.
+> The short version: use [this invite link](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=2269675756448848&scope=applications.commands%20bot) to add the verified bot and then run the `/transferdata` command. (!!) Ensure the new bot has sufficient permissions (!!) You can then remove the old bot.
 
 If you are comfortable administrating a Discord server, you likely do not need to follow step by step. However, the full process is as follows:
 
-1) [Invite the verified bot FBK#9965](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=17875674262608&scope=applications.commands%20bot) to the server where you are currently using the legacy instance. You will need to keep both versions of the bot in the same server for a bit. Do not kick the old bot yet. 
+1) [Invite the verified bot FBK#9965](https://discord.com/oauth2/authorize?client_id=1113221032908693534&permissions=2269675756448848&scope=applications.commands%20bot) to the server where you are currently using the legacy instance. You will need to keep both versions of the bot in the same server for a bit. Do not kick the old bot yet. 
 
 2) Make sure the new bot has the same or more permissions. This is critically important, see the Permissions section below. 
 
