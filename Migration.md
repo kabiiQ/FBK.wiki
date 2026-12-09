@@ -27,7 +27,7 @@ The following features are no longer functioning:
 
 - Welcome Messages (working on verified instance)
   - Server join/leave logging 
-- Starboard (pending approval, not currently functional anywhere)
+- Starboard (working on verified instance)
 
 **Restoring functionality will require migrating to the verified FBK bot instance.** I realize this is inconvenient, but there is not much to be done at this point. The verified FBK has been around since 2023, but a number of servers added the legacy instances before this. 
 
